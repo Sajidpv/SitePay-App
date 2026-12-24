@@ -1,0 +1,56 @@
+<!doctype html><meta charset=utf-8><link rel=stylesheet href=common.css><style>
+body{width:1080px;height:1920px;background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.abs{position:absolute}
+.brand{left:72px;top:92px}
+.sc{position:absolute;inset:0;opacity:0}
+.big{left:72px;width:936px;font-size:92px;white-space:nowrap}
+.sub{left:72px;width:900px;font-size:44px;color:rgba(255,255,255,.8)}
+.lab{left:72px;top:210px;width:936px}
+.lab .ml{font-size:80px}.lab .en{font-size:42px;color:rgba(255,255,255,.8);margin-top:14px}
+.phone{left:190px;width:700px;height:1500px;top:560px}
+.chip{background:#fff;color:var(--ink);border-radius:28px;padding:26px 34px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.chip small{display:block;font-weight:600;font-size:28px;color:#4a6358}.chip b{font-size:64px;font-weight:800;color:var(--green)}
+.glow{left:-200px;top:1100px;width:1500px;height:1500px;border-radius:50%;background:radial-gradient(circle,rgba(20,104,75,.9),rgba(10,59,44,0) 65%)}
+.logo{width:200px;height:200px;border-radius:50px}
+</style>
+<div class="abs glow"></div>
+<div class="abs brand brand" id=brand><img src=assets/logo.png>SitePay</div>
+<div class=sc id=s1>
+ <div class="abs tag" id=h0 style="left:72px;top:430px">For contractors</div>
+ <div class="abs big ml" id=h1 style="top:540px">ശമ്പളക്കണക്ക്</div>
+ <div class="abs big ml" id=h2 style="top:680px">ഇനി നോട്ട്ബുക്കിൽ</div>
+ <div class="abs big ml" id=h3 style="top:820px">വേണ്ട</div>
+ <div class="abs sub en" id=h4 style="top:1000px">Attendance, wages and site accounts, in one app.</div>
+</div>
+<div class=sc id=s2><div class="abs lab"><div class=ml>ഹാജർ — ഒരു ടാപ്പ്</div><div class=en>Attendance in one tap</div></div><div class="abs phone" id=p2><img src=shots/att_ml_light.png></div></div>
+<div class=sc id=s3><div class="abs lab"><div class=ml>ആർക്ക് എത്ര കൊടുക്കണം?</div><div class=en>See exactly who to pay, and how much</div></div><div class="abs phone" id=p3><img src=shots/pay_ml_light.png></div>
+ <div class="abs chip" id=c3 style="left:520px;top:1500px"><small>Wages to pay</small><b id=n3>₹0</b></div></div>
+<div class=sc id=s4><div class="abs lab"><div class=ml>ഓരോ സൈറ്റിന്റെയും ലാഭം</div><div class=en>Profit for every site</div></div><div class="abs phone" id=p4><img src=shots/site1_ml_light.png></div></div>
+<div class=sc id=s5>
+ <img class="abs logo" id=l5 src=assets/logo.png style="left:440px;top:480px">
+ <div class="abs ml" id=e1 style="left:72px;width:936px;top:760px;font-size:58px;line-height:1.5;text-align:center">കോൺട്രാക്ടർമാർക്കായി ഒരു ആപ്പ്</div>
+ <div class="abs en" id=e2 style="left:72px;width:936px;top:1100px;font-size:48px;text-align:center;color:rgba(255,255,255,.85)">Sites · Staff · Wages · Quotations</div>
+ <div class="abs" id=e3 style="left:0;width:1080px;top:1280px;text-align:center"><span class=tag>Your data stays on your phone</span></div>
+</div>
+<script>
+const cl=(x)=>Math.max(0,Math.min(1,x)), pr=(t,a,b)=>cl((t-a)/(b-a)), eo=x=>1-Math.pow(1-x,3), eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const $=id=>document.getElementById(id);
+function put(el,o,y,sc,rot){el.style.opacity=o;el.style.transform=`translateY(${y}px) scale(${sc||1})`}
+function inout(t,a,b,fi=.5,fo=.4){return Math.min(eo(pr(t,a,a+fi)),1-eio(pr(t,b-fo,b)))}
+function scene(id,t,a,b){const v=inout(t,a,b,.01,.35);$(id).style.opacity=(t>=a&&t<=b)?(t<a+.01?0:v||0):0;return t>=a&&t<=b}
+function phone(el,t,a,b,zoom){const i=eo(pr(t,a,a+.8)),o=eio(pr(t,b-.4,b));el.style.transform=`translateY(${(1-i)*900+o*500}px) scale(${1+zoom*pr(t,a+.8,b)})`;el.style.transformOrigin='50% 0';el.style.opacity=1-o}
+function setT(t){
+ // brand
+ $('brand').style.opacity=eo(pr(t,.2,.8));
+ // S1 0-2.9
+ scene('s1',t,0,2.9);
+ [['h0',.2],['h1',.5],['h2',.8],['h3',1.1],['h4',1.6]].forEach(([id,s])=>{const k=eo(pr(t,s,s+.5));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*60}px)`});
+ // S2 2.6-6.4
+ if(scene('s2',t,2.6,6.4)){const k=eo(pr(t,2.8,3.4));document.querySelector('#s2 .lab').style.transform=`translateY(${(1-k)*40}px)`;phone($('p2'),t,2.9,6.4,.10)}
+ if(scene('s3',t,6.2,9.8)){const k=eo(pr(t,6.4,7));document.querySelector('#s3 .lab').style.transform=`translateY(${(1-k)*40}px)`;phone($('p3'),t,6.5,9.8,.08);
+   const c=eo(pr(t,7.6,8.2)),n=Math.round(136777*eo(pr(t,7.8,9.2)));$('n3').textContent='₹'+n.toLocaleString('en-IN');$('c3').style.opacity=c*(1-eio(pr(t,9.4,9.8)));$('c3').style.transform=`translateY(${(1-c)*60}px)`}
+ if(scene('s4',t,9.6,12.8)){const k=eo(pr(t,9.8,10.4));document.querySelector('#s4 .lab').style.transform=`translateY(${(1-k)*40}px)`;phone($('p4'),t,9.9,12.8,.08)}
+ if(scene('s5',t,12.6,15.0)){[['l5',12.8],['e1',13.1],['e2',13.5],['e3',13.9]].forEach(([id,s])=>{const k=eo(pr(t,s,s+.5));$(id).style.opacity=k;$(id).style.transform=`translateY(${(1-k)*50}px)`})}
+}
+setT(0);
+</script>

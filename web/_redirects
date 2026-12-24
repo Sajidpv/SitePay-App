@@ -1,0 +1,2 @@
+# Netlify / Cloudflare Pages: SPA fallback (deep links like /sites/abc must load index.html)
+/*    /index.html   200

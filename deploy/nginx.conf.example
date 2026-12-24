@@ -1,0 +1,48 @@
+# SitePay (Flutter web) – nginx server block example. Copy to /etc/nginx/conf.d/sitepay.conf and adjust.
+server {
+    listen 443 ssl http2;
+    server_name sitepay.example.com;
+    root /var/www/sitepay;            # = contents of build/web
+    index index.html;
+    charset utf-8;
+
+    gzip on;
+    gzip_types text/css application/javascript application/json application/manifest+json image/svg+xml application/wasm font/ttf font/otf;
+    # brotli on; brotli_types ...;   # if ngx_brotli is installed
+
+    types { application/wasm wasm; application/manifest+json webmanifest; }
+
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-Frame-Options DENY always;
+    add_header Referrer-Policy no-referrer always;
+    add_header Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()" always;
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; worker-src 'self' blob:; manifest-src 'self'; object-src 'self' blob:; frame-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" always;
+
+    # never serve dot-files (except /.well-known/), backups, sources, maps
+    location ~ /\.(?!well-known) { return 403; }
+    location ~* \.(bak|old|orig|swp|sql|log|dart|yaml|lock|map)$ { return 403; }
+
+    # entry files: always revalidate
+    location = /index.html            { add_header Cache-Control "no-cache"; }
+    location = /flutter_bootstrap.js  { add_header Cache-Control "no-cache"; }
+    location = /sitepay_sw.js         { add_header Cache-Control "no-cache, no-store, must-revalidate"; add_header Service-Worker-Allowed "/"; }
+    location = /version.json          { add_header Cache-Control "no-cache"; }
+    location = /manifest.json         { add_header Cache-Control "no-cache"; }
+    location ~ ^/main\.dart\.(js|wasm|mjs)$ { add_header Cache-Control "no-cache"; }
+    location ~ ^/(canvaskit|assets|icons)/  { add_header Cache-Control "public, max-age=2592000"; try_files $uri =404; }
+
+    error_page 403 /403.html;
+    error_page 404 /404.html;
+    error_page 500 502 503 504 /500.html;
+    location = /403.html { internal; }
+    location = /404.html { internal; }
+    location = /500.html { internal; }
+
+    # SPA fallback: unknown paths without a file extension -> the app (it shows its own 404 page)
+    location / {
+        try_files $uri $uri/ @spa;
+    }
+    location @spa {
+        rewrite ^ /index.html break;
+    }
+}

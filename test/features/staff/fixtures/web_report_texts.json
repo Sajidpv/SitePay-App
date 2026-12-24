@@ -1,0 +1,2325 @@
+[
+{
+"dataset": "st",
+"id": "e1",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 2, Total earned ₹1,600\nWages ₹1,600, Allowances ₹0, OT ₹0\nPaid so far ₹0\nWages to pay ₹1,600\n\nFlat Aluva: 1 day, ₹800\nVilla Kochi: 1 day, ₹800\n\nRecent days:\n16 Dec 2026 Flat Aluva ₹800\n14 Dec 2026 Villa Kochi ₹800",
+"tiles": [
+[
+"Days worked",
+"2"
+],
+[
+"Total earned",
+"₹1,600"
+],
+[
+"Wages",
+"₹1,600"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹0"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e1",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 2, Total earned ₹1,600\nWages ₹1,600, Allowances ₹0, OT ₹0\nPaid so far ₹0\nWages to pay ₹1,600\n\nFlat Aluva: 1 day, ₹800\nVilla Kochi: 1 day, ₹800\n\nRecent days:\n16 Dec 2026 Flat Aluva ₹800\n14 Dec 2026 Villa Kochi ₹800",
+"tiles": [
+[
+"Days worked",
+"2"
+],
+[
+"Total earned",
+"₹1,600"
+],
+[
+"Wages",
+"₹1,600"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹0"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e1",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 0, Total earned ₹0\nWages ₹0, Allowances ₹0, OT ₹0\nPaid so far ₹0\nWages to pay ₹1,600\n",
+"tiles": [
+[
+"Days worked",
+"0"
+],
+[
+"Total earned",
+"₹0"
+],
+[
+"Wages",
+"₹0"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹0"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e1",
+"f": {
+"period": "custom",
+"from": "2026-12-15",
+"to": "2026-12-31"
+},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\n15 Dec 2026 – 31 Dec 2026\nDays worked 1, Total earned ₹800\nWages ₹800, Allowances ₹0, OT ₹0\nPaid so far ₹0\nWages to pay ₹1,600\n\nFlat Aluva: 1 day, ₹800\n\nRecent days:\n16 Dec 2026 Flat Aluva ₹800",
+"tiles": [
+[
+"Days worked",
+"1"
+],
+[
+"Total earned",
+"₹800"
+],
+[
+"Wages",
+"₹800"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹0"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Biju\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 3, Total earned ₹2,275\nWages ₹2,100, Allowances ₹0, OT ₹175\nPaid so far ₹0\nWages to pay ₹2,275\n\nVilla Kochi: 1 day, ₹875\nFlat Aluva: 1 day, ₹700\nShop Thrissur: 1 day, ₹700\n\nRecent days:\n17 Dec 2026 Flat Aluva ₹700\n16 Dec 2026 Villa Kochi ₹875\n15 Dec 2026 Shop Thrissur ₹700",
+"tiles": [
+[
+"Days worked",
+"3"
+],
+[
+"Total earned",
+"₹2,275"
+],
+[
+"Wages",
+"₹2,100"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹175"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Biju\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 3, Total earned ₹2,275\nWages ₹2,100, Allowances ₹0, OT ₹175\nPaid so far ₹0\nWages to pay ₹2,275\n\nVilla Kochi: 1 day, ₹875\nFlat Aluva: 1 day, ₹700\nShop Thrissur: 1 day, ₹700\n\nRecent days:\n17 Dec 2026 Flat Aluva ₹700\n16 Dec 2026 Villa Kochi ₹875\n15 Dec 2026 Shop Thrissur ₹700",
+"tiles": [
+[
+"Days worked",
+"3"
+],
+[
+"Total earned",
+"₹2,275"
+],
+[
+"Wages",
+"₹2,100"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹175"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Biju\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 0, Total earned ₹0\nWages ₹0, Allowances ₹0, OT ₹0\nPaid so far ₹0\nWages to pay ₹2,275\n",
+"tiles": [
+[
+"Days worked",
+"0"
+],
+[
+"Total earned",
+"₹0"
+],
+[
+"Wages",
+"₹0"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹0"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {
+"period": "custom",
+"from": "2026-12-15",
+"to": "2026-12-31"
+},
+"lang": "en",
+"text": "SitePay – Employee: Biju\n\nGenerated 20 Dec 2026\n\n15 Dec 2026 – 31 Dec 2026\nDays worked 3, Total earned ₹2,275\nWages ₹2,100, Allowances ₹0, OT ₹175\nPaid so far ₹0\nWages to pay ₹2,275\n\nVilla Kochi: 1 day, ₹875\nFlat Aluva: 1 day, ₹700\nShop Thrissur: 1 day, ₹700\n\nRecent days:\n17 Dec 2026 Flat Aluva ₹700\n16 Dec 2026 Villa Kochi ₹875\n15 Dec 2026 Shop Thrissur ₹700",
+"tiles": [
+[
+"Days worked",
+"3"
+],
+[
+"Total earned",
+"₹2,275"
+],
+[
+"Wages",
+"₹2,100"
+],
+[
+"Allowances",
+"₹0"
+],
+[
+"Overtime",
+"₹175"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e1",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Raju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 2, ആകെ കൂലി ₹1,600\nകൂലി ₹1,600, അലവൻസ് ₹0, OT ₹0\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹1,600\n\nFlat Aluva: 1 ദിവസം, ₹800\nVilla Kochi: 1 ദിവസം, ₹800\n\nഅവസാന ദിവസങ്ങൾ:\n16 ഡിസം 2026 Flat Aluva ₹800\n14 ഡിസം 2026 Villa Kochi ₹800",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"2"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹1,600"
+],
+[
+"കൂലി",
+"₹1,600"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹0"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e1",
+"f": {
+"period": "month"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Raju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഈ മാസം\nജോലി ചെയ്ത ദിവസം 2, ആകെ കൂലി ₹1,600\nകൂലി ₹1,600, അലവൻസ് ₹0, OT ₹0\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹1,600\n\nFlat Aluva: 1 ദിവസം, ₹800\nVilla Kochi: 1 ദിവസം, ₹800\n\nഅവസാന ദിവസങ്ങൾ:\n16 ഡിസം 2026 Flat Aluva ₹800\n14 ഡിസം 2026 Villa Kochi ₹800",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"2"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹1,600"
+],
+[
+"കൂലി",
+"₹1,600"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹0"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e1",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Raju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 0, ആകെ കൂലി ₹0\nകൂലി ₹0, അലവൻസ് ₹0, OT ₹0\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹1,600\n",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"0"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹0"
+],
+[
+"കൂലി",
+"₹0"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹0"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e1",
+"f": {
+"period": "custom",
+"from": "2026-12-15",
+"to": "2026-12-31"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Raju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\n15 ഡിസം 2026 – 31 ഡിസം 2026\nജോലി ചെയ്ത ദിവസം 1, ആകെ കൂലി ₹800\nകൂലി ₹800, അലവൻസ് ₹0, OT ₹0\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹1,600\n\nFlat Aluva: 1 ദിവസം, ₹800\n\nഅവസാന ദിവസങ്ങൾ:\n16 ഡിസം 2026 Flat Aluva ₹800",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"1"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹800"
+],
+[
+"കൂലി",
+"₹800"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹0"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹1,600"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Biju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 3, ആകെ കൂലി ₹2,275\nകൂലി ₹2,100, അലവൻസ് ₹0, OT ₹175\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹2,275\n\nVilla Kochi: 1 ദിവസം, ₹875\nFlat Aluva: 1 ദിവസം, ₹700\nShop Thrissur: 1 ദിവസം, ₹700\n\nഅവസാന ദിവസങ്ങൾ:\n17 ഡിസം 2026 Flat Aluva ₹700\n16 ഡിസം 2026 Villa Kochi ₹875\n15 ഡിസം 2026 Shop Thrissur ₹700",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"3"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹2,275"
+],
+[
+"കൂലി",
+"₹2,100"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹175"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {
+"period": "month"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Biju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഈ മാസം\nജോലി ചെയ്ത ദിവസം 3, ആകെ കൂലി ₹2,275\nകൂലി ₹2,100, അലവൻസ് ₹0, OT ₹175\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹2,275\n\nVilla Kochi: 1 ദിവസം, ₹875\nFlat Aluva: 1 ദിവസം, ₹700\nShop Thrissur: 1 ദിവസം, ₹700\n\nഅവസാന ദിവസങ്ങൾ:\n17 ഡിസം 2026 Flat Aluva ₹700\n16 ഡിസം 2026 Villa Kochi ₹875\n15 ഡിസം 2026 Shop Thrissur ₹700",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"3"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹2,275"
+],
+[
+"കൂലി",
+"₹2,100"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹175"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Biju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 0, ആകെ കൂലി ₹0\nകൂലി ₹0, അലവൻസ് ₹0, OT ₹0\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹2,275\n",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"0"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹0"
+],
+[
+"കൂലി",
+"₹0"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹0"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "st",
+"id": "e2",
+"f": {
+"period": "custom",
+"from": "2026-12-15",
+"to": "2026-12-31"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Biju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\n15 ഡിസം 2026 – 31 ഡിസം 2026\nജോലി ചെയ്ത ദിവസം 3, ആകെ കൂലി ₹2,275\nകൂലി ₹2,100, അലവൻസ് ₹0, OT ₹175\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹2,275\n\nVilla Kochi: 1 ദിവസം, ₹875\nFlat Aluva: 1 ദിവസം, ₹700\nShop Thrissur: 1 ദിവസം, ₹700\n\nഅവസാന ദിവസങ്ങൾ:\n17 ഡിസം 2026 Flat Aluva ₹700\n16 ഡിസം 2026 Villa Kochi ₹875\n15 ഡിസം 2026 Shop Thrissur ₹700",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"3"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹2,275"
+],
+[
+"കൂലി",
+"₹2,100"
+],
+[
+"അലവൻസ്",
+"₹0"
+],
+[
+"ഓവർടൈം (OT)",
+"₹175"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹2,275"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e1",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Ajay 0\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 35, Total earned ₹16,619\nWages ₹11,667, Allowances ₹3,077, OT ₹1,875\nPaid so far ₹5,018, Advance ₹100\nWages to pay ₹11,601\n\nVilla A: 8 days, ₹3,976\nTemple D: 8 days, ₹3,464\nMall C: 4 days, ₹2,679\nClinic E: 5 days, ₹2,352\nSchool B-: 5 days, ₹1,988\nClinic F-: 4 days, ₹1,827\nNo site: 1 day, ₹333\n\nRecent days:\n22 Dec 2026 Villa A ₹633\n21 Dec 2026 School B- ₹359\n20 Dec 2026 Villa A ₹501\n19 Dec 2026 Villa A ₹459\n18 Dec 2026 Clinic F- ₹626\n16 Dec 2026 Mall C ₹1,179\n14 Dec 2026 Clinic E ₹333\n13 Dec 2026 Mall C ₹558\n12 Dec 2026 Clinic F- ₹408\n9 Dec 2026 Mall C ₹433\n8 Dec 2026 Temple D ₹359\n6 Dec 2026 School B- ₹509",
+"tiles": [
+[
+"Days worked",
+"35"
+],
+[
+"Total earned",
+"₹16,619"
+],
+[
+"Wages",
+"₹11,667"
+],
+[
+"Allowances",
+"₹3,077"
+],
+[
+"Overtime",
+"₹1,875"
+],
+[
+"Paid so far",
+"₹5,018"
+],
+[
+"Advance",
+"₹100"
+],
+[
+"Wages to pay now",
+"₹11,601"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e1",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Ajay 0\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 13, Total earned ₹6,792\nWages ₹4,333, Allowances ₹1,033, OT ₹1,425\nPaid so far ₹5,018, Advance ₹100\nWages to pay ₹11,601\n\nMall C: 3 days, ₹2,170\nVilla A: 3 days, ₹1,593\nClinic F-: 2 days, ₹1,035\nSchool B-: 2 days, ₹868\nClinic E: 2 days, ₹767\nTemple D: 1 day, ₹359\n\nRecent days:\n22 Dec 2026 Villa A ₹633\n21 Dec 2026 School B- ₹359\n20 Dec 2026 Villa A ₹501\n19 Dec 2026 Villa A ₹459\n18 Dec 2026 Clinic F- ₹626\n16 Dec 2026 Mall C ₹1,179\n14 Dec 2026 Clinic E ₹333\n13 Dec 2026 Mall C ₹558\n12 Dec 2026 Clinic F- ₹408\n9 Dec 2026 Mall C ₹433\n8 Dec 2026 Temple D ₹359\n6 Dec 2026 School B- ₹509",
+"tiles": [
+[
+"Days worked",
+"13"
+],
+[
+"Total earned",
+"₹6,792"
+],
+[
+"Wages",
+"₹4,333"
+],
+[
+"Allowances",
+"₹1,033"
+],
+[
+"Overtime",
+"₹1,425"
+],
+[
+"Paid so far",
+"₹5,018"
+],
+[
+"Advance",
+"₹100"
+],
+[
+"Wages to pay now",
+"₹11,601"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e2",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Suresh 1\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 37, Total earned ₹25,358\nWages ₹18,500, Allowances ₹4,726, OT ₹2,133\nPaid so far ₹16,035, Advance ₹1,500\nWages to pay ₹9,323\n\nTemple D: 9 days, ₹5,717\nSchool B-: 7 days, ₹4,326\nVilla A: 6 days, ₹4,318\nClinic E: 6 days, ₹4,297\nMall C: 4 days, ₹2,961\nNo site: 3 days, ₹2,248\nClinic F-: 2 days, ₹1,493\n\nRecent days:\n21 Dec 2026 Mall C ₹618\n20 Dec 2026 No site ₹663\n19 Dec 2026 Temple D ₹750\n18 Dec 2026 School B- ₹500\n17 Dec 2026 Temple D ₹650\n14 Dec 2026 School B- ₹600\n12 Dec 2026 No site ₹626\n11 Dec 2026 Clinic F- ₹793\n8 Dec 2026 Mall C ₹793\n7 Dec 2026 Clinic F- ₹701\n6 Dec 2026 Villa A ₹813\n5 Dec 2026 Villa A ₹776",
+"tiles": [
+[
+"Days worked",
+"37"
+],
+[
+"Total earned",
+"₹25,358"
+],
+[
+"Wages",
+"₹18,500"
+],
+[
+"Allowances",
+"₹4,726"
+],
+[
+"Overtime",
+"₹2,133"
+],
+[
+"Paid so far",
+"₹16,035"
+],
+[
+"Advance",
+"₹1,500"
+],
+[
+"Wages to pay now",
+"₹9,323"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e2",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Suresh 1\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 14, Total earned ₹9,405\nWages ₹7,000, Allowances ₹1,745, OT ₹660\nPaid so far ₹16,035, Advance ₹1,500\nWages to pay ₹9,323\n\nVilla A: 2 days, ₹1,589\nClinic F-: 2 days, ₹1,493\nMall C: 2 days, ₹1,410\nTemple D: 2 days, ₹1,400\nNo site: 2 days, ₹1,288\nClinic E: 2 days, ₹1,126\nSchool B-: 2 days, ₹1,100\n\nRecent days:\n21 Dec 2026 Mall C ₹618\n20 Dec 2026 No site ₹663\n19 Dec 2026 Temple D ₹750\n18 Dec 2026 School B- ₹500\n17 Dec 2026 Temple D ₹650\n14 Dec 2026 School B- ₹600\n12 Dec 2026 No site ₹626\n11 Dec 2026 Clinic F- ₹793\n8 Dec 2026 Mall C ₹793\n7 Dec 2026 Clinic F- ₹701\n6 Dec 2026 Villa A ₹813\n5 Dec 2026 Villa A ₹776",
+"tiles": [
+[
+"Days worked",
+"14"
+],
+[
+"Total earned",
+"₹9,405"
+],
+[
+"Wages",
+"₹7,000"
+],
+[
+"Allowances",
+"₹1,745"
+],
+[
+"Overtime",
+"₹660"
+],
+[
+"Paid so far",
+"₹16,035"
+],
+[
+"Advance",
+"₹1,500"
+],
+[
+"Wages to pay now",
+"₹9,323"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e3",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Ajay 2\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 33, Total earned ₹33,992\nWages ₹28,050, Allowances ₹3,686, OT ₹2,256\nPaid so far ₹5,075\nWages to pay ₹28,916\n\nSchool B-: 8 days, ₹8,892\nVilla A: 6 days, ₹5,971\nTemple D: 5 days, ₹4,985\nClinic F-: 5 days, ₹4,882\nMall C: 4 days, ₹4,136\nNo site: 3 days, ₹3,038\nClinic E: 2 days, ₹2,088\n\nRecent days:\n22 Dec 2026 School B- ₹850\n21 Dec 2026 Villa A ₹1,076\n20 Dec 2026 Clinic E ₹1,038\n17 Dec 2026 Temple D ₹950\n16 Dec 2026 Temple D ₹940\n14 Dec 2026 No site ₹876\n12 Dec 2026 Clinic F- ₹976\n11 Dec 2026 Villa A ₹976\n9 Dec 2026 Temple D ₹1,045\n7 Dec 2026 School B- ₹1,001\n6 Dec 2026 Mall C ₹850\n5 Dec 2026 School B- ₹951",
+"tiles": [
+[
+"Days worked",
+"33"
+],
+[
+"Total earned",
+"₹33,992"
+],
+[
+"Wages",
+"₹28,050"
+],
+[
+"Allowances",
+"₹3,686"
+],
+[
+"Overtime",
+"₹2,256"
+],
+[
+"Paid so far",
+"₹5,075"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹28,916"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e3",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Ajay 2\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 16, Total earned ₹15,829\nWages ₹13,600, Allowances ₹1,808, OT ₹421\nPaid so far ₹5,075\nWages to pay ₹28,916\n\nMall C: 3 days, ₹3,186\nTemple D: 3 days, ₹2,935\nSchool B-: 3 days, ₹2,801\nVilla A: 2 days, ₹2,051\nNo site: 2 days, ₹1,993\nClinic F-: 2 days, ₹1,826\nClinic E: 1 day, ₹1,038\n\nRecent days:\n22 Dec 2026 School B- ₹850\n21 Dec 2026 Villa A ₹1,076\n20 Dec 2026 Clinic E ₹1,038\n17 Dec 2026 Temple D ₹950\n16 Dec 2026 Temple D ₹940\n14 Dec 2026 No site ₹876\n12 Dec 2026 Clinic F- ₹976\n11 Dec 2026 Villa A ₹976\n9 Dec 2026 Temple D ₹1,045\n7 Dec 2026 School B- ₹1,001\n6 Dec 2026 Mall C ₹850\n5 Dec 2026 School B- ₹951",
+"tiles": [
+[
+"Days worked",
+"16"
+],
+[
+"Total earned",
+"₹15,829"
+],
+[
+"Wages",
+"₹13,600"
+],
+[
+"Allowances",
+"₹1,808"
+],
+[
+"Overtime",
+"₹421"
+],
+[
+"Paid so far",
+"₹5,075"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹28,916"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e4",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Zainu 3\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 35, Total earned ₹12,721\nWages ₹11,667, Allowances ₹313, OT ₹742\nPaid so far ₹0\nWages to pay ₹12,721\n\nTemple D: 8 days, ₹2,867\nClinic F-: 6 days, ₹2,263\nMall C: 6 days, ₹2,060\nClinic E: 3 days, ₹1,447\nSchool B-: 4 days, ₹1,417\nNo site: 4 days, ₹1,333\nVilla A: 4 days, ₹1,333\n\nRecent days:\n23 Dec 2026 No site ₹333\n22 Dec 2026 Clinic F- ₹333\n21 Dec 2026 Clinic F- ₹333\n20 Dec 2026 Villa A ₹333\n19 Dec 2026 School B- ₹333\n18 Dec 2026 No site ₹333\n15 Dec 2026 No site ₹333\n14 Dec 2026 School B- ₹417\n13 Dec 2026 Temple D ₹333\n12 Dec 2026 Temple D ₹333\n10 Dec 2026 Mall C ₹393\n9 Dec 2026 Mall C ₹333",
+"tiles": [
+[
+"Days worked",
+"35"
+],
+[
+"Total earned",
+"₹12,721"
+],
+[
+"Wages",
+"₹11,667"
+],
+[
+"Allowances",
+"₹313"
+],
+[
+"Overtime",
+"₹742"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹12,721"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e4",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Zainu 3\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 16, Total earned ₹6,052\nWages ₹5,333, Allowances ₹103, OT ₹617\nPaid so far ₹0\nWages to pay ₹12,721\n\nNo site: 4 days, ₹1,333\nTemple D: 3 days, ₹1,200\nMall C: 3 days, ₹1,060\nSchool B-: 2 days, ₹750\nClinic E: 1 day, ₹709\nClinic F-: 2 days, ₹667\nVilla A: 1 day, ₹333\n\nRecent days:\n23 Dec 2026 No site ₹333\n22 Dec 2026 Clinic F- ₹333\n21 Dec 2026 Clinic F- ₹333\n20 Dec 2026 Villa A ₹333\n19 Dec 2026 School B- ₹333\n18 Dec 2026 No site ₹333\n15 Dec 2026 No site ₹333\n14 Dec 2026 School B- ₹417\n13 Dec 2026 Temple D ₹333\n12 Dec 2026 Temple D ₹333\n10 Dec 2026 Mall C ₹393\n9 Dec 2026 Mall C ₹333",
+"tiles": [
+[
+"Days worked",
+"16"
+],
+[
+"Total earned",
+"₹6,052"
+],
+[
+"Wages",
+"₹5,333"
+],
+[
+"Allowances",
+"₹103"
+],
+[
+"Overtime",
+"₹617"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹12,721"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e5",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Anu 4\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 31, Total earned ₹16,055\nWages ₹12,400, Allowances ₹2,967, OT ₹688\nPaid so far ₹3,547\nWages to pay ₹12,507\n\nSchool B-: 8 days, ₹3,925\nTemple D: 6 days, ₹3,775\nVilla A: 7 days, ₹3,583\nMall C: 3 days, ₹1,575\nClinic E: 3 days, ₹1,325\nNo site: 2 days, ₹950\nClinic F-: 2 days, ₹923\n\nRecent days:\n23 Dec 2026 Villa A ₹668\n17 Dec 2026 Villa A ₹495\n16 Dec 2026 School B- ₹575\n15 Dec 2026 Clinic E ₹475\n14 Dec 2026 Villa A ₹400\n13 Dec 2026 Temple D ₹855\n11 Dec 2026 Villa A ₹500\n10 Dec 2026 School B- ₹400\n9 Dec 2026 No site ₹550\n4 Dec 2026 Mall C ₹400\n2 Dec 2026 School B- ₹500\n1 Dec 2026 Temple D ₹400",
+"tiles": [
+[
+"Days worked",
+"31"
+],
+[
+"Total earned",
+"₹16,055"
+],
+[
+"Wages",
+"₹12,400"
+],
+[
+"Allowances",
+"₹2,967"
+],
+[
+"Overtime",
+"₹688"
+],
+[
+"Paid so far",
+"₹3,547"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹12,507"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e5",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Anu 4\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 12, Total earned ₹6,218\nWages ₹4,800, Allowances ₹1,118, OT ₹300\nPaid so far ₹3,547\nWages to pay ₹12,507\n\nVilla A: 4 days, ₹2,063\nSchool B-: 3 days, ₹1,475\nTemple D: 2 days, ₹1,255\nNo site: 1 day, ₹550\nClinic E: 1 day, ₹475\nMall C: 1 day, ₹400\n\nRecent days:\n23 Dec 2026 Villa A ₹668\n17 Dec 2026 Villa A ₹495\n16 Dec 2026 School B- ₹575\n15 Dec 2026 Clinic E ₹475\n14 Dec 2026 Villa A ₹400\n13 Dec 2026 Temple D ₹855\n11 Dec 2026 Villa A ₹500\n10 Dec 2026 School B- ₹400\n9 Dec 2026 No site ₹550\n4 Dec 2026 Mall C ₹400\n2 Dec 2026 School B- ₹500\n1 Dec 2026 Temple D ₹400",
+"tiles": [
+[
+"Days worked",
+"12"
+],
+[
+"Total earned",
+"₹6,218"
+],
+[
+"Wages",
+"₹4,800"
+],
+[
+"Allowances",
+"₹1,118"
+],
+[
+"Overtime",
+"₹300"
+],
+[
+"Paid so far",
+"₹3,547"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹12,507"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e6",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 29, Total earned ₹15,186\nWages ₹13,050, Allowances ₹325, OT ₹1,811\nPaid so far ₹0\nWages to pay ₹15,186\n\nClinic E: 10 days, ₹5,745\nVilla A: 5 days, ₹2,610\nMall C: 4 days, ₹1,890\nClinic F-: 3 days, ₹1,550\nTemple D: 3 days, ₹1,501\nSchool B-: 3 days, ₹1,440\nNo site: 1 day, ₹450\n\nRecent days:\n21 Dec 2026 Villa A ₹450\n20 Dec 2026 Clinic E ₹450\n19 Dec 2026 Villa A ₹810\n18 Dec 2026 Mall C ₹450\n17 Dec 2026 Clinic F- ₹650\n15 Dec 2026 Clinic E ₹450\n14 Dec 2026 Mall C ₹450\n12 Dec 2026 Clinic F- ₹450\n11 Dec 2026 Temple D ₹450\n7 Dec 2026 School B- ₹540\n6 Dec 2026 Clinic E ₹450\n5 Dec 2026 School B- ₹450",
+"tiles": [
+[
+"Days worked",
+"29"
+],
+[
+"Total earned",
+"₹15,186"
+],
+[
+"Wages",
+"₹13,050"
+],
+[
+"Allowances",
+"₹325"
+],
+[
+"Overtime",
+"₹1,811"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹15,186"
+]
+]
+},
+{
+"dataset": "s2_mid",
+"id": "e6",
+"f": {
+"period": "month"
+},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\nThis month\nDays worked 15, Total earned ₹7,550\nWages ₹6,750, Allowances ₹150, OT ₹650\nPaid so far ₹0\nWages to pay ₹15,186\n\nVilla A: 4 days, ₹2,160\nClinic E: 4 days, ₹1,950\nClinic F-: 2 days, ₹1,100\nSchool B-: 2 days, ₹990\nMall C: 2 days, ₹900\nTemple D: 1 day, ₹450\n\nRecent days:\n21 Dec 2026 Villa A ₹450\n20 Dec 2026 Clinic E ₹450\n19 Dec 2026 Villa A ₹810\n18 Dec 2026 Mall C ₹450\n17 Dec 2026 Clinic F- ₹650\n15 Dec 2026 Clinic E ₹450\n14 Dec 2026 Mall C ₹450\n12 Dec 2026 Clinic F- ₹450\n11 Dec 2026 Temple D ₹450\n7 Dec 2026 School B- ₹540\n6 Dec 2026 Clinic E ₹450\n5 Dec 2026 School B- ₹450",
+"tiles": [
+[
+"Days worked",
+"15"
+],
+[
+"Total earned",
+"₹7,550"
+],
+[
+"Wages",
+"₹6,750"
+],
+[
+"Allowances",
+"₹150"
+],
+[
+"Overtime",
+"₹650"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹15,186"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e1",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 34, Total earned ₹33,297\nWages ₹28,900, Allowances ₹2,020, OT ₹2,377\nPaid so far ₹0\nWages to pay ₹33,297\n\nTemple F-: 6 days, ₹6,208\nPlaza H-: 5 days, ₹4,768\nPlaza G: 5 days, ₹4,763\nClinic E-: 4 days, ₹4,521\nHouse C: 4 days, ₹3,803\nTemple A: 4 days, ₹3,732\nTemple D: 2 days, ₹2,003\nHouse B: 2 days, ₹1,800\nNo site: 2 days, ₹1,700\n\nRecent days:\n23 Dec 2026 Plaza G ₹863\n20 Dec 2026 Plaza G ₹950\n16 Dec 2026 Temple A ₹1,063\n11 Dec 2026 Plaza H- ₹950\n10 Dec 2026 Temple F- ₹950\n9 Dec 2026 House C ₹950\n8 Dec 2026 Temple F- ₹1,000\n7 Dec 2026 House B ₹950\n1 Dec 2026 Plaza H- ₹850\n29 Nov 2026 No site ₹850\n26 Nov 2026 Temple D ₹1,000\n24 Nov 2026 Clinic E- ₹1,720",
+"tiles": [
+[
+"Days worked",
+"34"
+],
+[
+"Total earned",
+"₹33,297"
+],
+[
+"Wages",
+"₹28,900"
+],
+[
+"Allowances",
+"₹2,020"
+],
+[
+"Overtime",
+"₹2,377"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹33,297"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e1",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Raju\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 13, Total earned ₹12,561\nWages ₹11,050, Allowances ₹607, OT ₹903\nPaid so far ₹0\nWages to pay ₹33,297\n\nClinic E-: 3 days, ₹3,420\nTemple A: 3 days, ₹2,670\nNo site: 2 days, ₹1,700\nPlaza H-: 1 day, ₹1,068\nTemple D: 1 day, ₹1,000\nPlaza G: 1 day, ₹950\nHouse C: 1 day, ₹903\nTemple F-: 1 day, ₹850\n\nRecent days:\n29 Nov 2026 No site ₹850\n26 Nov 2026 Temple D ₹1,000\n24 Nov 2026 Clinic E- ₹1,720\n23 Nov 2026 Clinic E- ₹850\n22 Nov 2026 Temple F- ₹850\n21 Nov 2026 Temple A ₹950\n19 Nov 2026 Plaza G ₹950\n17 Nov 2026 Temple A ₹870\n15 Nov 2026 Plaza H- ₹1,068\n14 Nov 2026 Temple A ₹850\n7 Nov 2026 House C ₹903\n5 Nov 2026 No site ₹850",
+"tiles": [
+[
+"Days worked",
+"13"
+],
+[
+"Total earned",
+"₹12,561"
+],
+[
+"Wages",
+"₹11,050"
+],
+[
+"Allowances",
+"₹607"
+],
+[
+"Overtime",
+"₹903"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹33,297"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e2",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Siva\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 44, Total earned ₹42,366\nWages ₹37,400, Allowances ₹943, OT ₹4,024\nPaid so far ₹4,485, Balance owed ₹5,366\nWages to pay ₹37,881\n\nPlaza G: 9 days, ₹9,601\nTemple A: 6 days, ₹5,816\nPlaza H-: 6 days, ₹5,655\nTemple F-: 6 days, ₹5,206\nClinic E-: 5 days, ₹4,546\nPlaza I: 3 days, ₹3,633\nHouse B: 4 days, ₹3,453\nHouse C: 3 days, ₹2,756\nTemple D: 2 days, ₹1,700\n\nRecent days:\n21 Dec 2026 Temple F- ₹850\n19 Dec 2026 House B ₹850\n18 Dec 2026 Plaza G ₹1,001\n17 Dec 2026 House C ₹956\n16 Dec 2026 Plaza I ₹903\n12 Dec 2026 Plaza H- ₹863\n10 Dec 2026 Plaza H- ₹850\n9 Dec 2026 Plaza G ₹938\n8 Dec 2026 Plaza G ₹1,743\n6 Dec 2026 Plaza G ₹1,116\n5 Dec 2026 Temple F- ₹956\n4 Dec 2026 Temple A ₹1,000",
+"tiles": [
+[
+"Days worked",
+"44"
+],
+[
+"Total earned",
+"₹42,366"
+],
+[
+"Wages",
+"₹37,400"
+],
+[
+"Allowances",
+"₹943"
+],
+[
+"Overtime",
+"₹4,024"
+],
+[
+"Paid so far",
+"₹4,485"
+],
+[
+"Balance owed",
+"₹5,366"
+],
+[
+"Wages to pay now",
+"₹37,881"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e2",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Siva\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 18, Total earned ₹16,621\nWages ₹15,300, Allowances ₹210, OT ₹1,111\nPaid so far ₹0, Balance owed ₹5,366\nWages to pay ₹37,881\n\nPlaza G: 3 days, ₹2,970\nClinic E-: 3 days, ₹2,846\nPlaza H-: 2 days, ₹2,125\nHouse B: 2 days, ₹1,700\nTemple A: 2 days, ₹1,700\nTemple D: 2 days, ₹1,700\nTemple F-: 2 days, ₹1,700\nPlaza I: 1 day, ₹1,030\nHouse C: 1 day, ₹850\n\nRecent days:\n30 Nov 2026 Temple D ₹850\n29 Nov 2026 Plaza G ₹850\n28 Nov 2026 Clinic E- ₹1,063\n25 Nov 2026 Temple F- ₹850\n23 Nov 2026 Temple A ₹850\n22 Nov 2026 House C ₹850\n20 Nov 2026 Plaza H- ₹1,275\n19 Nov 2026 Clinic E- ₹880\n12 Nov 2026 Temple F- ₹850\n11 Nov 2026 Temple A ₹850\n10 Nov 2026 House B ₹850\n9 Nov 2026 House B ₹850",
+"tiles": [
+[
+"Days worked",
+"18"
+],
+[
+"Total earned",
+"₹16,621"
+],
+[
+"Wages",
+"₹15,300"
+],
+[
+"Allowances",
+"₹210"
+],
+[
+"Overtime",
+"₹1,111"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹5,366"
+],
+[
+"Wages to pay now",
+"₹37,881"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e3",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Anu 2\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 31, Total earned ₹29,001\nWages ₹26,350, Allowances ₹330, OT ₹2,321\nPaid so far ₹14,285, Advance ₹1,500\nWages to pay ₹14,716\n\nTemple A: 6 days, ₹5,100\nTemple F-: 5 days, ₹4,762\nPlaza H-: 4 days, ₹3,551\nPlaza I: 3 days, ₹3,161\nHouse B: 3 days, ₹2,750\nPlaza G: 3 days, ₹2,603\nNo site: 2 days, ₹2,138\nTemple D: 2 days, ₹1,963\nClinic E-: 2 days, ₹1,700\nHouse C: 1 day, ₹1,275\n\nRecent days:\n23 Dec 2026 House B ₹850\n21 Dec 2026 Temple D ₹950\n18 Dec 2026 Temple F- ₹850\n15 Dec 2026 Temple A ₹850\n14 Dec 2026 Plaza G ₹850\n13 Dec 2026 Temple A ₹850\n12 Dec 2026 Plaza I ₹1,195\n10 Dec 2026 House B ₹1,050\n8 Dec 2026 Plaza H- ₹850\n6 Dec 2026 No site ₹1,275\n4 Dec 2026 Plaza G ₹903\n1 Dec 2026 Plaza I ₹850",
+"tiles": [
+[
+"Days worked",
+"31"
+],
+[
+"Total earned",
+"₹29,001"
+],
+[
+"Wages",
+"₹26,350"
+],
+[
+"Allowances",
+"₹330"
+],
+[
+"Overtime",
+"₹2,321"
+],
+[
+"Paid so far",
+"₹14,285"
+],
+[
+"Advance",
+"₹1,500"
+],
+[
+"Wages to pay now",
+"₹14,716"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e3",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Anu 2\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 9, Total earned ₹8,399\nWages ₹7,650, Allowances ₹68, OT ₹682\nPaid so far ₹0, Advance ₹1,500\nWages to pay ₹14,716\n\nTemple F-: 2 days, ₹2,012\nTemple A: 2 days, ₹1,700\nHouse C: 1 day, ₹1,275\nNo site: 1 day, ₹863\nClinic E-: 1 day, ₹850\nPlaza G: 1 day, ₹850\nPlaza H-: 1 day, ₹850\n\nRecent days:\n30 Nov 2026 Plaza G ₹850\n28 Nov 2026 Plaza H- ₹850\n23 Nov 2026 No site ₹863\n20 Nov 2026 Temple F- ₹1,056\n14 Nov 2026 House C ₹1,275\n13 Nov 2026 Temple A ₹850 [Paid]\n12 Nov 2026 Temple F- ₹956 [Paid]\n11 Nov 2026 Temple A ₹850 [Paid]\n2 Nov 2026 Clinic E- ₹850 [Paid]",
+"tiles": [
+[
+"Days worked",
+"9"
+],
+[
+"Total earned",
+"₹8,399"
+],
+[
+"Wages",
+"₹7,650"
+],
+[
+"Allowances",
+"₹68"
+],
+[
+"Overtime",
+"₹682"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Advance",
+"₹1,500"
+],
+[
+"Wages to pay now",
+"₹14,716"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e4",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Vinod\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 36, Total earned ₹40,246\nWages ₹36,000, Allowances ₹2,107, OT ₹2,139\nPaid so far ₹30,991\nWages to pay ₹9,255\n\nTemple D: 7 days, ₹7,623\nHouse C: 6 days, ₹7,163\nPlaza I: 6 days, ₹6,112\nPlaza G: 4 days, ₹4,800\nClinic E-: 3 days, ₹3,575\nTemple F-: 3 days, ₹3,255\nHouse B: 3 days, ₹3,200\nNo site: 2 days, ₹2,317\nPlaza H-: 1 day, ₹1,100\nTemple A: 1 day, ₹1,100\n\nRecent days:\n23 Dec 2026 House B ₹1,000\n19 Dec 2026 Temple A ₹1,100 [Paid]\n17 Dec 2026 Clinic E- ₹1,075 [Paid]\n15 Dec 2026 Temple F- ₹1,125\n14 Dec 2026 Plaza G ₹1,600\n13 Dec 2026 Temple D ₹1,100 [Paid]\n12 Dec 2026 Plaza I ₹1,112 [Paid]\n9 Dec 2026 Plaza G ₹1,100\n8 Dec 2026 Temple D ₹1,100\n6 Dec 2026 House C ₹1,100\n5 Dec 2026 Plaza H- ₹1,100\n3 Dec 2026 Temple F- ₹1,000 [Paid]",
+"tiles": [
+[
+"Days worked",
+"36"
+],
+[
+"Total earned",
+"₹40,246"
+],
+[
+"Wages",
+"₹36,000"
+],
+[
+"Allowances",
+"₹2,107"
+],
+[
+"Overtime",
+"₹2,139"
+],
+[
+"Paid so far",
+"₹30,991"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹9,255"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e4",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Vinod\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 16, Total earned ₹17,961\nWages ₹16,000, Allowances ₹647, OT ₹1,314\nPaid so far ₹18,793\nWages to pay ₹9,255\n\nTemple D: 5 days, ₹5,423\nHouse C: 3 days, ₹3,838\nPlaza I: 3 days, ₹3,000\nClinic E-: 2 days, ₹2,500\nPlaza G: 2 days, ₹2,100\nHouse B: 1 day, ₹1,100\n\nRecent days:\n27 Nov 2026 Plaza I ₹1,000 [Paid]\n26 Nov 2026 Temple D ₹1,073 [Paid]\n25 Nov 2026 Plaza I ₹1,000 [Paid]\n22 Nov 2026 House B ₹1,100 [Paid]\n21 Nov 2026 House C ₹1,226 [Paid]\n19 Nov 2026 House C ₹1,413 [Paid]\n18 Nov 2026 Temple D ₹1,000 [Paid]\n17 Nov 2026 Temple D ₹1,000 [Paid]\n16 Nov 2026 Plaza G ₹1,000 [Paid]\n15 Nov 2026 Clinic E- ₹1,250 [Paid]\n13 Nov 2026 Temple D ₹1,350 [Paid]\n11 Nov 2026 House C ₹1,200 [Paid]",
+"tiles": [
+[
+"Days worked",
+"16"
+],
+[
+"Total earned",
+"₹17,961"
+],
+[
+"Wages",
+"₹16,000"
+],
+[
+"Allowances",
+"₹647"
+],
+[
+"Overtime",
+"₹1,314"
+],
+[
+"Paid so far",
+"₹18,793"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹9,255"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e5",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Vinod 4\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 38, Total earned ₹22,722\nWages ₹19,000, Allowances ₹450, OT ₹3,272\nPaid so far ₹125, Balance owed ₹375\nWages to pay ₹22,597\n\nHouse C: 6 days, ₹4,323\nPlaza G: 6 days, ₹3,414\nHouse B: 5 days, ₹3,125\nClinic E-: 5 days, ₹2,900\nPlaza I: 3 days, ₹2,182\nTemple D: 4 days, ₹2,173\nTemple F-: 3 days, ₹1,531\nTemple A: 3 days, ₹1,500\nPlaza H-: 2 days, ₹1,075\nNo site: 1 day, ₹500\n\nRecent days:\n23 Dec 2026 Plaza I ₹1,000\n22 Dec 2026 House C ₹1,000\n21 Dec 2026 House B ₹500\n18 Dec 2026 Temple D ₹500\n17 Dec 2026 Clinic E- ₹500\n13 Dec 2026 Temple D ₹500\n9 Dec 2026 House B ₹500\n7 Dec 2026 Temple A ₹500\n3 Dec 2026 Plaza G ₹703\n1 Dec 2026 Plaza G ₹531\n29 Nov 2026 Plaza G ₹500\n28 Nov 2026 Clinic E- ₹500",
+"tiles": [
+[
+"Days worked",
+"38"
+],
+[
+"Total earned",
+"₹22,722"
+],
+[
+"Wages",
+"₹19,000"
+],
+[
+"Allowances",
+"₹450"
+],
+[
+"Overtime",
+"₹3,272"
+],
+[
+"Paid so far",
+"₹125"
+],
+[
+"Balance owed",
+"₹375"
+],
+[
+"Wages to pay now",
+"₹22,597"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e5",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Vinod 4\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 16, Total earned ₹8,712\nWages ₹8,000, Allowances ₹205, OT ₹507\nPaid so far ₹0, Balance owed ₹375\nWages to pay ₹22,597\n\nPlaza G: 3 days, ₹1,555\nTemple F-: 3 days, ₹1,531\nClinic E-: 2 days, ₹1,400\nHouse C: 2 days, ₹1,000\nTemple A: 2 days, ₹1,000\nPlaza I: 1 day, ₹651\nPlaza H-: 1 day, ₹575\nHouse B: 1 day, ₹500\nNo site: 1 day, ₹500\n\nRecent days:\n29 Nov 2026 Plaza G ₹500\n28 Nov 2026 Clinic E- ₹500\n27 Nov 2026 Temple A ₹500\n26 Nov 2026 House C ₹500\n25 Nov 2026 Temple F- ₹531\n21 Nov 2026 Temple A ₹500\n17 Nov 2026 Clinic E- ₹900\n16 Nov 2026 Plaza G ₹500\n15 Nov 2026 Temple F- ₹500\n13 Nov 2026 House C ₹500\n7 Nov 2026 Plaza H- ₹575\n5 Nov 2026 No site ₹500",
+"tiles": [
+[
+"Days worked",
+"16"
+],
+[
+"Total earned",
+"₹8,712"
+],
+[
+"Wages",
+"₹8,000"
+],
+[
+"Allowances",
+"₹205"
+],
+[
+"Overtime",
+"₹507"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹375"
+],
+[
+"Wages to pay now",
+"₹22,597"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e6",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Anu 5\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 37, Total earned ₹25,370\nWages ₹24,050, Allowances ₹415, OT ₹905\nPaid so far ₹4,753\nWages to pay ₹20,617\n\nHouse C: 6 days, ₹3,975\nTemple A: 5 days, ₹3,573\nTemple F-: 4 days, ₹2,939\nPlaza I: 4 days, ₹2,803\nHouse B: 4 days, ₹2,775\nPlaza G: 4 days, ₹2,630\nPlaza H-: 4 days, ₹2,600\nTemple D: 3 days, ₹2,125\nClinic E-: 3 days, ₹1,950\n\nRecent days:\n23 Dec 2026 Plaza H- ₹650\n22 Dec 2026 Temple A ₹813\n19 Dec 2026 House C ₹650\n18 Dec 2026 Temple D ₹738\n17 Dec 2026 House C ₹650\n15 Dec 2026 House B ₹725\n13 Dec 2026 Temple A ₹750\n10 Dec 2026 Clinic E- ₹650\n7 Dec 2026 Clinic E- ₹650\n5 Dec 2026 Temple D ₹650\n4 Dec 2026 Plaza G ₹650\n3 Dec 2026 Plaza G ₹650",
+"tiles": [
+[
+"Days worked",
+"37"
+],
+[
+"Total earned",
+"₹25,370"
+],
+[
+"Wages",
+"₹24,050"
+],
+[
+"Allowances",
+"₹415"
+],
+[
+"Overtime",
+"₹905"
+],
+[
+"Paid so far",
+"₹4,753"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹20,617"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e6",
+"f": {
+"period": "lastmonth"
+},
+"lang": "en",
+"text": "SitePay – Employee: Anu 5\n\nGenerated 20 Dec 2026\n\nLast month\nDays worked 11, Total earned ₹7,385\nWages ₹7,150, Allowances ₹60, OT ₹175\nPaid so far ₹0\nWages to pay ₹20,617\n\nHouse B: 2 days, ₹1,400\nHouse C: 2 days, ₹1,375\nTemple A: 2 days, ₹1,360\nPlaza H-: 2 days, ₹1,300\nPlaza G: 1 day, ₹650\nPlaza I: 1 day, ₹650\nTemple F-: 1 day, ₹650\n\nRecent days:\n29 Nov 2026 Temple F- ₹650\n28 Nov 2026 House C ₹650\n19 Nov 2026 Plaza I ₹650\n16 Nov 2026 Plaza G ₹650\n14 Nov 2026 House C ₹725\n13 Nov 2026 Plaza H- ₹650\n11 Nov 2026 Plaza H- ₹650\n9 Nov 2026 Temple A ₹650\n4 Nov 2026 House B ₹750\n3 Nov 2026 House B ₹650\n2 Nov 2026 Temple A ₹710",
+"tiles": [
+[
+"Days worked",
+"11"
+],
+[
+"Total earned",
+"₹7,385"
+],
+[
+"Wages",
+"₹7,150"
+],
+[
+"Allowances",
+"₹60"
+],
+[
+"Overtime",
+"₹175"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹20,617"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e1",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Raju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 34, ആകെ കൂലി ₹33,297\nകൂലി ₹28,900, അലവൻസ് ₹2,020, OT ₹2,377\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹33,297\n\nTemple F-: 6 ദിവസം, ₹6,208\nPlaza H-: 5 ദിവസം, ₹4,768\nPlaza G: 5 ദിവസം, ₹4,763\nClinic E-: 4 ദിവസം, ₹4,521\nHouse C: 4 ദിവസം, ₹3,803\nTemple A: 4 ദിവസം, ₹3,732\nTemple D: 2 ദിവസം, ₹2,003\nHouse B: 2 ദിവസം, ₹1,800\nസൈറ്റ് ഇല്ല: 2 ദിവസം, ₹1,700\n\nഅവസാന ദിവസങ്ങൾ:\n23 ഡിസം 2026 Plaza G ₹863\n20 ഡിസം 2026 Plaza G ₹950\n16 ഡിസം 2026 Temple A ₹1,063\n11 ഡിസം 2026 Plaza H- ₹950\n10 ഡിസം 2026 Temple F- ₹950\n9 ഡിസം 2026 House C ₹950\n8 ഡിസം 2026 Temple F- ₹1,000\n7 ഡിസം 2026 House B ₹950\n1 ഡിസം 2026 Plaza H- ₹850\n29 നവം 2026 സൈറ്റ് ഇല്ല ₹850\n26 നവം 2026 Temple D ₹1,000\n24 നവം 2026 Clinic E- ₹1,720",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"34"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹33,297"
+],
+[
+"കൂലി",
+"₹28,900"
+],
+[
+"അലവൻസ്",
+"₹2,020"
+],
+[
+"ഓവർടൈം (OT)",
+"₹2,377"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹33,297"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e1",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Raju\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 13, ആകെ കൂലി ₹12,561\nകൂലി ₹11,050, അലവൻസ് ₹607, OT ₹903\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹33,297\n\nClinic E-: 3 ദിവസം, ₹3,420\nTemple A: 3 ദിവസം, ₹2,670\nസൈറ്റ് ഇല്ല: 2 ദിവസം, ₹1,700\nPlaza H-: 1 ദിവസം, ₹1,068\nTemple D: 1 ദിവസം, ₹1,000\nPlaza G: 1 ദിവസം, ₹950\nHouse C: 1 ദിവസം, ₹903\nTemple F-: 1 ദിവസം, ₹850\n\nഅവസാന ദിവസങ്ങൾ:\n29 നവം 2026 സൈറ്റ് ഇല്ല ₹850\n26 നവം 2026 Temple D ₹1,000\n24 നവം 2026 Clinic E- ₹1,720\n23 നവം 2026 Clinic E- ₹850\n22 നവം 2026 Temple F- ₹850\n21 നവം 2026 Temple A ₹950\n19 നവം 2026 Plaza G ₹950\n17 നവം 2026 Temple A ₹870\n15 നവം 2026 Plaza H- ₹1,068\n14 നവം 2026 Temple A ₹850\n7 നവം 2026 House C ₹903\n5 നവം 2026 സൈറ്റ് ഇല്ല ₹850",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"13"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹12,561"
+],
+[
+"കൂലി",
+"₹11,050"
+],
+[
+"അലവൻസ്",
+"₹607"
+],
+[
+"ഓവർടൈം (OT)",
+"₹903"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹33,297"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e2",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Siva\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 44, ആകെ കൂലി ₹42,366\nകൂലി ₹37,400, അലവൻസ് ₹943, OT ₹4,024\nഇതുവരെ കൊടുത്തത് ₹4,485, കൊടുക്കാൻ ബാക്കി ₹5,366\nകൊടുക്കാനുള്ള കൂലി ₹37,881\n\nPlaza G: 9 ദിവസം, ₹9,601\nTemple A: 6 ദിവസം, ₹5,816\nPlaza H-: 6 ദിവസം, ₹5,655\nTemple F-: 6 ദിവസം, ₹5,206\nClinic E-: 5 ദിവസം, ₹4,546\nPlaza I: 3 ദിവസം, ₹3,633\nHouse B: 4 ദിവസം, ₹3,453\nHouse C: 3 ദിവസം, ₹2,756\nTemple D: 2 ദിവസം, ₹1,700\n\nഅവസാന ദിവസങ്ങൾ:\n21 ഡിസം 2026 Temple F- ₹850\n19 ഡിസം 2026 House B ₹850\n18 ഡിസം 2026 Plaza G ₹1,001\n17 ഡിസം 2026 House C ₹956\n16 ഡിസം 2026 Plaza I ₹903\n12 ഡിസം 2026 Plaza H- ₹863\n10 ഡിസം 2026 Plaza H- ₹850\n9 ഡിസം 2026 Plaza G ₹938\n8 ഡിസം 2026 Plaza G ₹1,743\n6 ഡിസം 2026 Plaza G ₹1,116\n5 ഡിസം 2026 Temple F- ₹956\n4 ഡിസം 2026 Temple A ₹1,000",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"44"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹42,366"
+],
+[
+"കൂലി",
+"₹37,400"
+],
+[
+"അലവൻസ്",
+"₹943"
+],
+[
+"ഓവർടൈം (OT)",
+"₹4,024"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹4,485"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹5,366"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹37,881"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e2",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Siva\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 18, ആകെ കൂലി ₹16,621\nകൂലി ₹15,300, അലവൻസ് ₹210, OT ₹1,111\nഇതുവരെ കൊടുത്തത് ₹0, കൊടുക്കാൻ ബാക്കി ₹5,366\nകൊടുക്കാനുള്ള കൂലി ₹37,881\n\nPlaza G: 3 ദിവസം, ₹2,970\nClinic E-: 3 ദിവസം, ₹2,846\nPlaza H-: 2 ദിവസം, ₹2,125\nHouse B: 2 ദിവസം, ₹1,700\nTemple A: 2 ദിവസം, ₹1,700\nTemple D: 2 ദിവസം, ₹1,700\nTemple F-: 2 ദിവസം, ₹1,700\nPlaza I: 1 ദിവസം, ₹1,030\nHouse C: 1 ദിവസം, ₹850\n\nഅവസാന ദിവസങ്ങൾ:\n30 നവം 2026 Temple D ₹850\n29 നവം 2026 Plaza G ₹850\n28 നവം 2026 Clinic E- ₹1,063\n25 നവം 2026 Temple F- ₹850\n23 നവം 2026 Temple A ₹850\n22 നവം 2026 House C ₹850\n20 നവം 2026 Plaza H- ₹1,275\n19 നവം 2026 Clinic E- ₹880\n12 നവം 2026 Temple F- ₹850\n11 നവം 2026 Temple A ₹850\n10 നവം 2026 House B ₹850\n9 നവം 2026 House B ₹850",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"18"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹16,621"
+],
+[
+"കൂലി",
+"₹15,300"
+],
+[
+"അലവൻസ്",
+"₹210"
+],
+[
+"ഓവർടൈം (OT)",
+"₹1,111"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹5,366"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹37,881"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e3",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Anu 2\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 31, ആകെ കൂലി ₹29,001\nകൂലി ₹26,350, അലവൻസ് ₹330, OT ₹2,321\nഇതുവരെ കൊടുത്തത് ₹14,285, അഡ്വാൻസ് ₹1,500\nകൊടുക്കാനുള്ള കൂലി ₹14,716\n\nTemple A: 6 ദിവസം, ₹5,100\nTemple F-: 5 ദിവസം, ₹4,762\nPlaza H-: 4 ദിവസം, ₹3,551\nPlaza I: 3 ദിവസം, ₹3,161\nHouse B: 3 ദിവസം, ₹2,750\nPlaza G: 3 ദിവസം, ₹2,603\nസൈറ്റ് ഇല്ല: 2 ദിവസം, ₹2,138\nTemple D: 2 ദിവസം, ₹1,963\nClinic E-: 2 ദിവസം, ₹1,700\nHouse C: 1 ദിവസം, ₹1,275\n\nഅവസാന ദിവസങ്ങൾ:\n23 ഡിസം 2026 House B ₹850\n21 ഡിസം 2026 Temple D ₹950\n18 ഡിസം 2026 Temple F- ₹850\n15 ഡിസം 2026 Temple A ₹850\n14 ഡിസം 2026 Plaza G ₹850\n13 ഡിസം 2026 Temple A ₹850\n12 ഡിസം 2026 Plaza I ₹1,195\n10 ഡിസം 2026 House B ₹1,050\n8 ഡിസം 2026 Plaza H- ₹850\n6 ഡിസം 2026 സൈറ്റ് ഇല്ല ₹1,275\n4 ഡിസം 2026 Plaza G ₹903\n1 ഡിസം 2026 Plaza I ₹850",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"31"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹29,001"
+],
+[
+"കൂലി",
+"₹26,350"
+],
+[
+"അലവൻസ്",
+"₹330"
+],
+[
+"ഓവർടൈം (OT)",
+"₹2,321"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹14,285"
+],
+[
+"മുൻകൂർ",
+"₹1,500"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹14,716"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e3",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Anu 2\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 9, ആകെ കൂലി ₹8,399\nകൂലി ₹7,650, അലവൻസ് ₹68, OT ₹682\nഇതുവരെ കൊടുത്തത് ₹0, അഡ്വാൻസ് ₹1,500\nകൊടുക്കാനുള്ള കൂലി ₹14,716\n\nTemple F-: 2 ദിവസം, ₹2,012\nTemple A: 2 ദിവസം, ₹1,700\nHouse C: 1 ദിവസം, ₹1,275\nസൈറ്റ് ഇല്ല: 1 ദിവസം, ₹863\nClinic E-: 1 ദിവസം, ₹850\nPlaza G: 1 ദിവസം, ₹850\nPlaza H-: 1 ദിവസം, ₹850\n\nഅവസാന ദിവസങ്ങൾ:\n30 നവം 2026 Plaza G ₹850\n28 നവം 2026 Plaza H- ₹850\n23 നവം 2026 സൈറ്റ് ഇല്ല ₹863\n20 നവം 2026 Temple F- ₹1,056\n14 നവം 2026 House C ₹1,275\n13 നവം 2026 Temple A ₹850 [കൊടുത്തു]\n12 നവം 2026 Temple F- ₹956 [കൊടുത്തു]\n11 നവം 2026 Temple A ₹850 [കൊടുത്തു]\n2 നവം 2026 Clinic E- ₹850 [കൊടുത്തു]",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"9"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹8,399"
+],
+[
+"കൂലി",
+"₹7,650"
+],
+[
+"അലവൻസ്",
+"₹68"
+],
+[
+"ഓവർടൈം (OT)",
+"₹682"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"മുൻകൂർ",
+"₹1,500"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹14,716"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e4",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Vinod\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 36, ആകെ കൂലി ₹40,246\nകൂലി ₹36,000, അലവൻസ് ₹2,107, OT ₹2,139\nഇതുവരെ കൊടുത്തത് ₹30,991\nകൊടുക്കാനുള്ള കൂലി ₹9,255\n\nTemple D: 7 ദിവസം, ₹7,623\nHouse C: 6 ദിവസം, ₹7,163\nPlaza I: 6 ദിവസം, ₹6,112\nPlaza G: 4 ദിവസം, ₹4,800\nClinic E-: 3 ദിവസം, ₹3,575\nTemple F-: 3 ദിവസം, ₹3,255\nHouse B: 3 ദിവസം, ₹3,200\nസൈറ്റ് ഇല്ല: 2 ദിവസം, ₹2,317\nPlaza H-: 1 ദിവസം, ₹1,100\nTemple A: 1 ദിവസം, ₹1,100\n\nഅവസാന ദിവസങ്ങൾ:\n23 ഡിസം 2026 House B ₹1,000\n19 ഡിസം 2026 Temple A ₹1,100 [കൊടുത്തു]\n17 ഡിസം 2026 Clinic E- ₹1,075 [കൊടുത്തു]\n15 ഡിസം 2026 Temple F- ₹1,125\n14 ഡിസം 2026 Plaza G ₹1,600\n13 ഡിസം 2026 Temple D ₹1,100 [കൊടുത്തു]\n12 ഡിസം 2026 Plaza I ₹1,112 [കൊടുത്തു]\n9 ഡിസം 2026 Plaza G ₹1,100\n8 ഡിസം 2026 Temple D ₹1,100\n6 ഡിസം 2026 House C ₹1,100\n5 ഡിസം 2026 Plaza H- ₹1,100\n3 ഡിസം 2026 Temple F- ₹1,000 [കൊടുത്തു]",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"36"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹40,246"
+],
+[
+"കൂലി",
+"₹36,000"
+],
+[
+"അലവൻസ്",
+"₹2,107"
+],
+[
+"ഓവർടൈം (OT)",
+"₹2,139"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹30,991"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹9,255"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e4",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Vinod\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 16, ആകെ കൂലി ₹17,961\nകൂലി ₹16,000, അലവൻസ് ₹647, OT ₹1,314\nഇതുവരെ കൊടുത്തത് ₹18,793\nകൊടുക്കാനുള്ള കൂലി ₹9,255\n\nTemple D: 5 ദിവസം, ₹5,423\nHouse C: 3 ദിവസം, ₹3,838\nPlaza I: 3 ദിവസം, ₹3,000\nClinic E-: 2 ദിവസം, ₹2,500\nPlaza G: 2 ദിവസം, ₹2,100\nHouse B: 1 ദിവസം, ₹1,100\n\nഅവസാന ദിവസങ്ങൾ:\n27 നവം 2026 Plaza I ₹1,000 [കൊടുത്തു]\n26 നവം 2026 Temple D ₹1,073 [കൊടുത്തു]\n25 നവം 2026 Plaza I ₹1,000 [കൊടുത്തു]\n22 നവം 2026 House B ₹1,100 [കൊടുത്തു]\n21 നവം 2026 House C ₹1,226 [കൊടുത്തു]\n19 നവം 2026 House C ₹1,413 [കൊടുത്തു]\n18 നവം 2026 Temple D ₹1,000 [കൊടുത്തു]\n17 നവം 2026 Temple D ₹1,000 [കൊടുത്തു]\n16 നവം 2026 Plaza G ₹1,000 [കൊടുത്തു]\n15 നവം 2026 Clinic E- ₹1,250 [കൊടുത്തു]\n13 നവം 2026 Temple D ₹1,350 [കൊടുത്തു]\n11 നവം 2026 House C ₹1,200 [കൊടുത്തു]",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"16"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹17,961"
+],
+[
+"കൂലി",
+"₹16,000"
+],
+[
+"അലവൻസ്",
+"₹647"
+],
+[
+"ഓവർടൈം (OT)",
+"₹1,314"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹18,793"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹9,255"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e5",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Vinod 4\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 38, ആകെ കൂലി ₹22,722\nകൂലി ₹19,000, അലവൻസ് ₹450, OT ₹3,272\nഇതുവരെ കൊടുത്തത് ₹125, കൊടുക്കാൻ ബാക്കി ₹375\nകൊടുക്കാനുള്ള കൂലി ₹22,597\n\nHouse C: 6 ദിവസം, ₹4,323\nPlaza G: 6 ദിവസം, ₹3,414\nHouse B: 5 ദിവസം, ₹3,125\nClinic E-: 5 ദിവസം, ₹2,900\nPlaza I: 3 ദിവസം, ₹2,182\nTemple D: 4 ദിവസം, ₹2,173\nTemple F-: 3 ദിവസം, ₹1,531\nTemple A: 3 ദിവസം, ₹1,500\nPlaza H-: 2 ദിവസം, ₹1,075\nസൈറ്റ് ഇല്ല: 1 ദിവസം, ₹500\n\nഅവസാന ദിവസങ്ങൾ:\n23 ഡിസം 2026 Plaza I ₹1,000\n22 ഡിസം 2026 House C ₹1,000\n21 ഡിസം 2026 House B ₹500\n18 ഡിസം 2026 Temple D ₹500\n17 ഡിസം 2026 Clinic E- ₹500\n13 ഡിസം 2026 Temple D ₹500\n9 ഡിസം 2026 House B ₹500\n7 ഡിസം 2026 Temple A ₹500\n3 ഡിസം 2026 Plaza G ₹703\n1 ഡിസം 2026 Plaza G ₹531\n29 നവം 2026 Plaza G ₹500\n28 നവം 2026 Clinic E- ₹500",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"38"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹22,722"
+],
+[
+"കൂലി",
+"₹19,000"
+],
+[
+"അലവൻസ്",
+"₹450"
+],
+[
+"ഓവർടൈം (OT)",
+"₹3,272"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹125"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹375"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹22,597"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e5",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Vinod 4\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 16, ആകെ കൂലി ₹8,712\nകൂലി ₹8,000, അലവൻസ് ₹205, OT ₹507\nഇതുവരെ കൊടുത്തത് ₹0, കൊടുക്കാൻ ബാക്കി ₹375\nകൊടുക്കാനുള്ള കൂലി ₹22,597\n\nPlaza G: 3 ദിവസം, ₹1,555\nTemple F-: 3 ദിവസം, ₹1,531\nClinic E-: 2 ദിവസം, ₹1,400\nHouse C: 2 ദിവസം, ₹1,000\nTemple A: 2 ദിവസം, ₹1,000\nPlaza I: 1 ദിവസം, ₹651\nPlaza H-: 1 ദിവസം, ₹575\nHouse B: 1 ദിവസം, ₹500\nസൈറ്റ് ഇല്ല: 1 ദിവസം, ₹500\n\nഅവസാന ദിവസങ്ങൾ:\n29 നവം 2026 Plaza G ₹500\n28 നവം 2026 Clinic E- ₹500\n27 നവം 2026 Temple A ₹500\n26 നവം 2026 House C ₹500\n25 നവം 2026 Temple F- ₹531\n21 നവം 2026 Temple A ₹500\n17 നവം 2026 Clinic E- ₹900\n16 നവം 2026 Plaza G ₹500\n15 നവം 2026 Temple F- ₹500\n13 നവം 2026 House C ₹500\n7 നവം 2026 Plaza H- ₹575\n5 നവം 2026 സൈറ്റ് ഇല്ല ₹500",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"16"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹8,712"
+],
+[
+"കൂലി",
+"₹8,000"
+],
+[
+"അലവൻസ്",
+"₹205"
+],
+[
+"ഓവർടൈം (OT)",
+"₹507"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹375"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹22,597"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e6",
+"f": {},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Anu 5\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nഎല്ലാ കാലവും\nജോലി ചെയ്ത ദിവസം 37, ആകെ കൂലി ₹25,370\nകൂലി ₹24,050, അലവൻസ് ₹415, OT ₹905\nഇതുവരെ കൊടുത്തത് ₹4,753\nകൊടുക്കാനുള്ള കൂലി ₹20,617\n\nHouse C: 6 ദിവസം, ₹3,975\nTemple A: 5 ദിവസം, ₹3,573\nTemple F-: 4 ദിവസം, ₹2,939\nPlaza I: 4 ദിവസം, ₹2,803\nHouse B: 4 ദിവസം, ₹2,775\nPlaza G: 4 ദിവസം, ₹2,630\nPlaza H-: 4 ദിവസം, ₹2,600\nTemple D: 3 ദിവസം, ₹2,125\nClinic E-: 3 ദിവസം, ₹1,950\n\nഅവസാന ദിവസങ്ങൾ:\n23 ഡിസം 2026 Plaza H- ₹650\n22 ഡിസം 2026 Temple A ₹813\n19 ഡിസം 2026 House C ₹650\n18 ഡിസം 2026 Temple D ₹738\n17 ഡിസം 2026 House C ₹650\n15 ഡിസം 2026 House B ₹725\n13 ഡിസം 2026 Temple A ₹750\n10 ഡിസം 2026 Clinic E- ₹650\n7 ഡിസം 2026 Clinic E- ₹650\n5 ഡിസം 2026 Temple D ₹650\n4 ഡിസം 2026 Plaza G ₹650\n3 ഡിസം 2026 Plaza G ₹650",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"37"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹25,370"
+],
+[
+"കൂലി",
+"₹24,050"
+],
+[
+"അലവൻസ്",
+"₹415"
+],
+[
+"ഓവർടൈം (OT)",
+"₹905"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹4,753"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹20,617"
+]
+]
+},
+{
+"dataset": "s7_mixed",
+"id": "e6",
+"f": {
+"period": "lastmonth"
+},
+"lang": "ml",
+"text": "SitePay – ജോലിക്കാരൻ: Anu 5\n\nതയ്യാറാക്കിയത് 20 ഡിസം 2026\n\nകഴിഞ്ഞ മാസം\nജോലി ചെയ്ത ദിവസം 11, ആകെ കൂലി ₹7,385\nകൂലി ₹7,150, അലവൻസ് ₹60, OT ₹175\nഇതുവരെ കൊടുത്തത് ₹0\nകൊടുക്കാനുള്ള കൂലി ₹20,617\n\nHouse B: 2 ദിവസം, ₹1,400\nHouse C: 2 ദിവസം, ₹1,375\nTemple A: 2 ദിവസം, ₹1,360\nPlaza H-: 2 ദിവസം, ₹1,300\nPlaza G: 1 ദിവസം, ₹650\nPlaza I: 1 ദിവസം, ₹650\nTemple F-: 1 ദിവസം, ₹650\n\nഅവസാന ദിവസങ്ങൾ:\n29 നവം 2026 Temple F- ₹650\n28 നവം 2026 House C ₹650\n19 നവം 2026 Plaza I ₹650\n16 നവം 2026 Plaza G ₹650\n14 നവം 2026 House C ₹725\n13 നവം 2026 Plaza H- ₹650\n11 നവം 2026 Plaza H- ₹650\n9 നവം 2026 Temple A ₹650\n4 നവം 2026 House B ₹750\n3 നവം 2026 House B ₹650\n2 നവം 2026 Temple A ₹710",
+"tiles": [
+[
+"ജോലി ചെയ്ത ദിവസം",
+"11"
+],
+[
+"ആകെ കിട്ടിയ കൂലി",
+"₹7,385"
+],
+[
+"കൂലി",
+"₹7,150"
+],
+[
+"അലവൻസ്",
+"₹60"
+],
+[
+"ഓവർടൈം (OT)",
+"₹175"
+],
+[
+"ഇതുവരെ കൊടുത്തത്",
+"₹0"
+],
+[
+"കൊടുക്കാൻ ബാക്കി",
+"₹0"
+],
+[
+"ഇപ്പോൾ കൊടുക്കാനുള്ള കൂലി",
+"₹20,617"
+]
+]
+},
+{
+"dataset": "s3_big",
+"id": "e1",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Vinod 0\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 58, Total earned ₹31,169\nWages ₹23,200, Allowances ₹3,436, OT ₹4,533\nPaid so far ₹5,537, Balance owed ₹11,468\nWages to pay ₹25,633\n\nTemple A: 10 days, ₹6,259\nTemple K: 8 days, ₹4,344\nSchool L: 7 days, ₹4,031\nMall G: 7 days, ₹3,450\nVilla F: 4 days, ₹2,157\nHouse E-: 3 days, ₹2,111\nPlaza C: 4 days, ₹1,951\nClinic D: 4 days, ₹1,751\nPlaza J: 3 days, ₹1,594\nVilla I: 3 days, ₹1,326\nClinic B: 3 days, ₹1,226\nPlaza H: 1 day, ₹523\nNo site: 1 day, ₹450\n\nRecent days:\n23 Dec 2026 Clinic B ₹400\n22 Dec 2026 Temple A ₹760\n20 Dec 2026 School L ₹400\n18 Dec 2026 House E- ₹1,196\n17 Dec 2026 Villa F ₹555\n14 Dec 2026 Temple A ₹630\n13 Dec 2026 House E- ₹486\n12 Dec 2026 Mall G ₹556\n8 Dec 2026 Villa I ₹476\n5 Dec 2026 Temple K ₹693\n4 Dec 2026 Temple K ₹476\n3 Dec 2026 Villa F ₹576",
+"tiles": [
+[
+"Days worked",
+"58"
+],
+[
+"Total earned",
+"₹31,169"
+],
+[
+"Wages",
+"₹23,200"
+],
+[
+"Allowances",
+"₹3,436"
+],
+[
+"Overtime",
+"₹4,533"
+],
+[
+"Paid so far",
+"₹5,537"
+],
+[
+"Balance owed",
+"₹11,468"
+],
+[
+"Wages to pay now",
+"₹25,633"
+]
+]
+},
+{
+"dataset": "s3_big",
+"id": "e2",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Joy 1\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 64, Total earned ₹56,330\nWages ₹44,800, Allowances ₹7,198, OT ₹4,333\nPaid so far ₹0\nWages to pay ₹56,330\n\nMall G: 8 days, ₹7,484\nVilla I: 9 days, ₹6,872\nVilla F: 8 days, ₹6,689\nTemple K: 6 days, ₹5,614\nClinic D: 5 days, ₹4,626\nPlaza J: 5 days, ₹4,546\nPlaza H: 5 days, ₹4,466\nHouse E-: 5 days, ₹4,445\nSchool L: 4 days, ₹4,126\nClinic B: 4 days, ₹2,876\nTemple A: 3 days, ₹2,714\nNo site: 1 day, ₹1,075\nPlaza C: 1 day, ₹800\n\nRecent days:\n23 Dec 2026 House E- ₹876\n19 Dec 2026 Villa I ₹800\n18 Dec 2026 Villa F ₹900\n16 Dec 2026 School L ₹750\n15 Dec 2026 Mall G ₹730\n14 Dec 2026 No site ₹1,075\n10 Dec 2026 Mall G ₹906\n9 Dec 2026 Temple K ₹1,013\n7 Dec 2026 Plaza C ₹800\n6 Dec 2026 Villa I ₹700\n5 Dec 2026 House E- ₹930\n3 Dec 2026 Villa I ₹700",
+"tiles": [
+[
+"Days worked",
+"64"
+],
+[
+"Total earned",
+"₹56,330"
+],
+[
+"Wages",
+"₹44,800"
+],
+[
+"Allowances",
+"₹7,198"
+],
+[
+"Overtime",
+"₹4,333"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹56,330"
+]
+]
+},
+{
+"dataset": "s3_big",
+"id": "e3",
+"f": {},
+"lang": "en",
+"text": "SitePay – Employee: Joy 2\n\nGenerated 20 Dec 2026\n\nAll time\nDays worked 54, Total earned ₹44,101\nWages ₹37,800, Allowances ₹373, OT ₹5,929\nPaid so far ₹0\nWages to pay ₹44,101\n\nClinic D: 10 days, ₹8,013\nPlaza C: 5 days, ₹5,153\nSchool L: 6 days, ₹4,244\nTemple K: 4 days, ₹4,200\nMall G: 5 days, ₹3,985\nTemple A: 4 days, ₹3,600\nPlaza J: 4 days, ₹3,216\nPlaza H: 4 days, ₹3,084\nHouse E-: 4 days, ₹2,800\nClinic B: 3 days, ₹2,144\nVilla F: 2 days, ₹1,551\nVilla I: 2 days, ₹1,413\nNo site: 1 day, ₹700\n\nRecent days:\n23 Dec 2026 Clinic D ₹700\n21 Dec 2026 Temple A ₹1,400\n19 Dec 2026 School L ₹700\n15 Dec 2026 School L ₹700\n14 Dec 2026 Temple K ₹1,400\n12 Dec 2026 Clinic B ₹700\n11 Dec 2026 Plaza J ₹788\n9 Dec 2026 Villa I ₹700\n6 Dec 2026 Plaza C ₹700\n4 Dec 2026 Clinic D ₹875\n3 Dec 2026 Clinic D ₹700\n2 Dec 2026 Plaza H ₹984",
+"tiles": [
+[
+"Days worked",
+"54"
+],
+[
+"Total earned",
+"₹44,101"
+],
+[
+"Wages",
+"₹37,800"
+],
+[
+"Allowances",
+"₹373"
+],
+[
+"Overtime",
+"₹5,929"
+],
+[
+"Paid so far",
+"₹0"
+],
+[
+"Balance owed",
+"₹0"
+],
+[
+"Wages to pay now",
+"₹44,101"
+]
+]
+}
+]

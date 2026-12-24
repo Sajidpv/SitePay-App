@@ -1,0 +1,142 @@
+# ---------------------------------------------------------------------------------------------
+# SitePay (Flutter web) – Apache .htaccess
+# Upload the CONTENTS of build/web/ to your web root (or a sub-folder: see HOSTING.md for --base-href).
+# Needs: mod_rewrite (required), mod_headers / mod_mime / mod_expires / mod_deflate (optional, guarded).
+# ---------------------------------------------------------------------------------------------
+
+# No directory listings, no content negotiation surprises (MultiViews breaks the SPA fallback)
+Options -Indexes -MultiViews
+DirectoryIndex index.html
+AddDefaultCharset UTF-8
+
+# ---- Branded error pages (static files in this folder) --------------------------------------
+# 404 here is only for missing FILES (e.g. /assets/nothing.png). Unknown APP routes such as
+# /sites/abc or /nope are served index.html by the SPA fallback below and Flutter shows its own
+# 404 / "not found" page.
+ErrorDocument 403 /403.html
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html
+ErrorDocument 503 /500.html
+
+# ---- HTTPS ------------------------------------------------------------------------------------
+# Uncomment to force HTTPS (service workers, installable PWA and Web Share need HTTPS).
+# <IfModule mod_rewrite.c>
+#   RewriteEngine On
+#   RewriteCond %{HTTPS} !=on
+#   RewriteCond %{HTTP:X-Forwarded-Proto} !https
+#   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
+
+# ---- Block sensitive / source files (403) ------------------------------------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # dot-files and dot-folders (.git, .env, .htpasswd ...) – but allow /.well-known/ (App Links, ACME)
+  RewriteRule "(^|/)\.(?!well-known(/|$))" - [F,L]
+  # backups, sources, build junk
+  RewriteRule "\.(bak|old|orig|save|swp|swo|sql|log|ini|sh|yaml|yml|lock|dart|md|map)$" - [F,L,NC]
+  RewriteRule "(^|/)(pubspec|analysis_options)\." - [F,L,NC]
+  RewriteRule "~$" - [F,L]
+</IfModule>
+# If a source map must be served for debugging, remove "map" from the first rule above.
+<FilesMatch "(^#.*#|\.(bak|old|orig|save|swp|sql|log)|~)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# ---- SPA fallback: deep URLs (/sites/abc, /pay/history, /estimates/new …) → index.html -------------
+# Required because the app uses path URLs (no #). Real files and folders are served as they are.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  # missing STATIC files (js, png, wasm …) should 404 instead of returning HTML. Only known asset
+  # extensions are excluded, because route params may contain dots (/pay/supplier/Nair%20Hardware%20Co.)
+  RewriteCond %{REQUEST_URI} !\.(js|mjs|wasm|json|css|png|jpe?g|gif|webp|svg|ico|ttf|otf|woff2?|txt|html|map)$ [NC]
+  RewriteRule ^ index.html [L]
+</IfModule>
+
+# ---- MIME types -----------------------------------------------------------------------------------
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType application/wasm .wasm
+  AddType application/json .json
+  AddType application/manifest+json .webmanifest
+  AddType font/woff2 .woff2
+  AddType font/woff .woff
+  AddType font/otf .otf
+  AddType font/ttf .ttf
+  AddType image/png .png
+  AddType image/svg+xml .svg
+  AddType image/x-icon .ico
+  AddType text/plain .txt
+</IfModule>
+
+# ---- Compression ---------------------------------------------------------------------------------------
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/plain application/javascript application/json application/manifest+json image/svg+xml application/wasm font/ttf font/otf
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript application/json application/manifest+json image/svg+xml application/wasm font/ttf font/otf application/x-font-ttf
+</IfModule>
+
+# ---- Caching ------------------------------------------------------------------------------------------------
+# Entry files must always be revalidated so a new deploy is picked up; hashed / versioned assets are immutable.
+<IfModule mod_headers.c>
+  <FilesMatch "^(index\.html|flutter_bootstrap\.js|flutter_service_worker\.js|sitepay_sw\.js|version\.json|manifest\.json|precache_manifest\.json|403\.html|404\.html|500\.html)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  # main.dart.js is NOT content-hashed unless built with --web-content-hash: revalidate it too.
+  <FilesMatch "^main\.dart(\.[A-Za-z0-9_-]+)?\.(js|wasm|mjs)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(?:[0-9a-f]{8,})\.(js|mjs|wasm|css|png|jpg|webp)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 0 seconds"
+  # icons, fonts, images, canvaskit (self-hosted renderer: path is versioned with the Flutter engine) …
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresByType font/otf "access plus 1 year"
+  ExpiresByType application/wasm "access plus 1 year"
+</IfModule>
+<IfModule mod_headers.c>
+  # re-assert "revalidate" for the entry files (Expires above would otherwise win for json/js)
+  <FilesMatch "^(index\.html|flutter_bootstrap\.js|flutter_service_worker\.js|sitepay_sw\.js|version\.json|manifest\.json|precache_manifest\.json)$">
+    Header set Cache-Control "no-cache, must-revalidate"
+    Header unset Expires
+  </FilesMatch>
+  # canvaskit/ and assets/: long cache, but allow revalidation (not "immutable": file names are not hashed)
+  <FilesMatch "^(canvaskit|assets|icons)/">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
+
+# ---- Security headers ----------------------------------------------------------------------------------------------
+<IfModule mod_headers.c>
+  # the service worker script must never be cached (browsers re-check it on every start anyway)
+  <FilesMatch "^sitepay_sw\.js$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Service-Worker-Allowed "/"
+  </FilesMatch>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "no-referrer"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  Header always set X-Permitted-Cross-Domain-Policies "none"
+  # Same policy as the <meta> tag in index.html, plus frame-ancestors (header-only).
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; worker-src 'self' blob:; manifest-src 'self'; media-src 'self' blob: data:; object-src 'self' blob:; frame-src 'self' blob:; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+  # Only after you are sure the whole site (and sub-domains) work over HTTPS:
+  # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
+</IfModule>

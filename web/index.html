@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SitePay – Jobs, Staff &amp; Wages</title>
+  <meta name="description" content="Track sites, staff attendance, wages and money. Works offline. English and Malayalam.">
+
+  <!--
+    Content-Security-Policy: Flutter web (CanvasKit) needs 'wasm-unsafe-eval' to compile its WebAssembly
+    renderer and blob:/data: for images and workers. No third-party origin is contacted by the app:
+    WhatsApp is opened via a normal link (url_launcher / wa.me), never fetched.
+    The same policy is sent as an HTTP header by .htaccess / _headers; this meta tag is the fallback
+    for hosts that cannot set headers. (frame-ancestors only works as a header.)
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; worker-src 'self' blob:; manifest-src 'self'; media-src 'self' blob: data:; object-src 'self' blob:; frame-src 'self' blob:; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+
+  <meta name="theme-color" content="#eef6f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a1a16" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="application-name" content="SitePay">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="SitePay">
+  <meta name="format-detection" content="telephone=no">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/Icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- 1. Theme decided before the first paint: the user's saved choice wins over the OS setting. -->
+  <script>
+    (function () {
+      var m = null;
+      try { m = localStorage.getItem('sitepay_theme'); } catch (e) {}
+      var dark = m === 'dark' || (m !== 'light' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+      var r = document.documentElement;
+      r.setAttribute('data-theme', dark ? 'dark' : 'light');
+      var l = null;
+      try { l = localStorage.getItem('sitepay_lang'); } catch (e) {}
+      if (l === 'ml') r.setAttribute('lang', 'ml');
+      var tc = document.querySelectorAll('meta[name="theme-color"]');
+      for (var i = 0; i < tc.length; i++) tc[i].setAttribute('content', dark ? '#0a1a16' : '#eef6f2'), tc[i].removeAttribute('media');
+      /* the install prompt can fire before Flutter has started: keep it for the app */
+      window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); window.__installEvt = e; });
+    })();
+  </script>
+
+  <!-- 2. Loader splash: pure inline CSS, same colours as the Flutter theme, so there is never a white frame. -->
+  <style>
+    html, body { margin: 0; height: 100%; background: #eef6f2; }
+    html[data-theme="dark"], html[data-theme="dark"] body { background: #0a1a16; }
+    body { overflow: hidden; }
+    #sp-loader {
+      position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: linear-gradient(180deg, #e4f3ec 0%, #eef6f2 40%, #f3f8f5 100%); color: #10241c;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Malayalam", sans-serif;
+      opacity: 1; transition: opacity .32s cubic-bezier(.22, 1, .36, 1);
+    }
+    html[data-theme="dark"] #sp-loader { background: linear-gradient(180deg, #0c1f19 0%, #0a1a16 40%, #08150f 100%); color: #e8f5ee; }
+    #sp-loader.sp-hide { opacity: 0; pointer-events: none; }
+    #sp-mark {
+      width: 76px; height: 76px; border-radius: 22px; display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(150deg, #177050, #0a4631); color: #fff; font: 800 46px/1 -apple-system, "Segoe UI", Roboto, sans-serif;
+      box-shadow: 0 18px 34px -14px rgba(15, 92, 63, .65); animation: sp-pop .7s cubic-bezier(.22, 1, .36, 1) both, sp-breathe 2.4s ease-in-out .7s infinite;
+    }
+    html[data-theme="dark"] #sp-mark { background: linear-gradient(150deg, #1b7a57, #0d4533); box-shadow: 0 18px 34px -14px rgba(0, 0, 0, .8); }
+    #sp-name { margin-top: 18px; font-weight: 800; font-size: 26px; letter-spacing: -.4px; color: #0f5c3f; animation: sp-rise .6s .12s cubic-bezier(.22, 1, .36, 1) both; }
+    html[data-theme="dark"] #sp-name { color: #4ade9a; }
+    #sp-tag { margin-top: 4px; font-size: 13.5px; opacity: .7; animation: sp-rise .6s .2s cubic-bezier(.22, 1, .36, 1) both; }
+    #sp-bar { margin-top: 28px; width: 132px; height: 4px; border-radius: 4px; overflow: hidden; background: rgba(15, 92, 63, .14); animation: sp-rise .6s .28s both; }
+    html[data-theme="dark"] #sp-bar { background: rgba(160, 230, 200, .16); }
+    #sp-bar i { display: block; height: 100%; width: 44%; border-radius: 4px; background: #0f5c3f; animation: sp-slide 1.15s cubic-bezier(.45, 0, .25, 1) infinite; }
+    html[data-theme="dark"] #sp-bar i { background: #4ade9a; }
+    #sp-err { display: none; margin: 22px 24px 0; max-width: 340px; text-align: center; font-size: 15px; line-height: 1.45; }
+    #sp-err b { display: block; font-size: 17px; margin-bottom: 4px; }
+    #sp-err button {
+      margin-top: 14px; min-height: 48px; padding: 0 26px; border: 0; border-radius: 14px; font: 700 16px/1 inherit; color: #fff; background: #0f5c3f; cursor: pointer;
+    }
+    html[data-theme="dark"] #sp-err button { background: #4ade9a; color: #05241a; }
+    #sp-loader.sp-failed #sp-bar { display: none; }
+    #sp-loader.sp-failed #sp-err { display: block; }
+    @keyframes sp-pop { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
+    @keyframes sp-rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    @keyframes sp-breathe { 50% { transform: scale(1.045); } }
+    @keyframes sp-slide { from { transform: translateX(-110%); } to { transform: translateX(330%); } }
+    @media (prefers-reduced-motion: reduce) { #sp-mark, #sp-name, #sp-tag, #sp-bar, #sp-bar i { animation: none !important; } #sp-bar i { width: 100%; opacity: .5; } #sp-loader { transition: none; } }
+  </style>
+</head>
+<body>
+  <div id="sp-loader" role="status" aria-live="polite">
+    <div id="sp-mark" aria-hidden="true">₹</div>
+    <div id="sp-name">SitePay</div>
+    <div id="sp-tag">Jobs, Staff &amp; Wages</div>
+    <div id="sp-bar" aria-hidden="true"><i></i></div>
+    <div id="sp-err" role="alert">
+      <b>SitePay could not start</b>
+      <span id="sp-err-text">The app files did not load. Check your internet connection and try again. Your data is safe on this device.</span><br>
+      <button type="button" id="sp-reload">Reload</button>
+    </div>
+  </div>
+
+  <noscript>
+    <div style="position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:#eef6f2;color:#10241c;font:16px/1.5 sans-serif">
+      <div><b style="font-size:20px">SitePay needs JavaScript</b><br>Please turn on JavaScript in your browser settings and reload this page.<br><br>
+      SitePay-ന് JavaScript ആവശ്യമാണ്. ബ്രൗസർ സെറ്റിംഗ്സിൽ JavaScript ഓൺ ചെയ്ത് പേജ് റീലോഡ് ചെയ്യുക.</div>
+    </div>
+  </noscript>
+
+  <script>
+    (function () {
+      var L = document.getElementById('sp-loader'), done = false;
+      function hide() {
+        if (done) return; done = true;
+        L.classList.add('sp-hide');
+        setTimeout(function () { if (L.parentNode) L.parentNode.removeChild(L); }, 420);
+      }
+      /* removed ONLY after Flutter painted its first frame (never before: that is the white-gap bug) */
+      window.addEventListener('flutter-first-frame', function () {
+        /* two rAFs: let the compositor present the frame before the fade starts */
+        requestAnimationFrame(function () { requestAnimationFrame(hide); });
+      });
+      function fail(msg) {
+        if (done) return;
+        L.classList.add('sp-failed');
+        if (msg) document.getElementById('sp-err-text').textContent = msg;
+      }
+      document.getElementById('sp-reload').addEventListener('click', function () { location.reload(); });
+      /* a script (flutter_bootstrap.js / main.dart.js / canvaskit) that fails to load */
+      window.addEventListener('error', function (e) {
+        var t = e.target;
+        if (t && t.tagName === 'SCRIPT' && t.src) fail();
+      }, true);
+      window.addEventListener('unhandledrejection', function () { if (window.__spStage && window.__spStage.v < 3) fail(); });
+      /* slow start: keep the splash, but offer a reload after 20 s */
+      setTimeout(function () { if (!done) fail('This is taking longer than usual. Wait a little, or reload.'); }, 20000);
+      /* stages reported by flutter_bootstrap.js */
+      window.__spStage = function (n) { window.__spStage.v = n; };
+      window.__spStage.v = 0;
+      window.__spFail = fail;
+    })();
+  </script>
+
+  <!-- 3. Offline / fast start: register OUR service worker only after the first Flutter frame (never delays boot).
+          An updated worker waits; the Flutter app shows "New version available – Reload" (platform/update_service_web.dart)
+          and calls __spSW.apply() – only then is the new worker activated and the page reloaded. -->
+  <script>
+    (function () {
+      var sw = window.__spSW = {
+        waiting: false, controlled: false, version: null, reg: null, _l: [],
+        on: function (f) { sw._l.push(f); if (sw.waiting) f(true); },
+        _emit: function () { for (var i = 0; i < sw._l.length; i++) { try { sw._l[i](sw.waiting); } catch (e) {} } },
+        apply: function () {
+          var w = sw.reg && sw.reg.waiting;
+          if (!w) { location.reload(); return; }
+          var reloaded = false;
+          navigator.serviceWorker.addEventListener('controllerchange', function () { if (!reloaded) { reloaded = true; location.reload(); } });
+          w.postMessage({ type: 'SKIP_WAITING' });
+        },
+        check: function () { if (sw.reg) { try { sw.reg.update(); } catch (e) {} } }
+      };
+      if (!('serviceWorker' in navigator) || !window.isSecureContext) return;
+      function track(reg) {
+        sw.reg = reg;
+        function seen(w) {
+          if (!w) return;
+          function chk() { if (w.state === 'installed' && navigator.serviceWorker.controller) { sw.waiting = true; sw._emit(); } }
+          w.addEventListener('statechange', chk); chk();
+        }
+        if (reg.waiting && navigator.serviceWorker.controller) { sw.waiting = true; sw._emit(); }
+        seen(reg.installing);
+        reg.addEventListener('updatefound', function () { seen(reg.installing); });
+        document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') sw.check(); });
+        setInterval(sw.check, 30 * 60 * 1000);
+      }
+      function start() {
+        navigator.serviceWorker.register('sitepay_sw.js').then(track).catch(function () {});
+      }
+      var started = false;
+      function go() { if (started) return; started = true; (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(start); }
+      window.addEventListener('flutter-first-frame', go);
+      setTimeout(go, 15000); /* if the first-frame event was missed */
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

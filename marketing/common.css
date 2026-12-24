@@ -1,0 +1,15 @@
+@font-face{font-family:M;src:url(assets/Manrope-800.ttf);font-weight:800}
+@font-face{font-family:M;src:url(assets/Manrope-600.ttf);font-weight:600}
+@font-face{font-family:M;src:url(assets/Manrope-500.ttf);font-weight:500}
+@font-face{font-family:ML;src:url(assets/NotoSansMalayalam-700.ttf);font-weight:700}
+@font-face{font-family:ML;src:url(assets/NotoSansMalayalam-500.ttf);font-weight:500}
+:root{--deep:#0A3B2C;--green:#14684B;--mint:#E6F3EC;--ink:#0D1F18;--sun:#F4B400}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:M,ML,sans-serif;-webkit-font-smoothing:antialiased}
+.ml{font-family:ML,M,sans-serif;font-weight:700;line-height:1.28}
+.en{font-family:M,sans-serif;font-weight:600;line-height:1.25}
+.brand{display:flex;align-items:center;gap:16px;font-weight:800;font-size:34px}
+.brand img{width:56px;height:56px;border-radius:14px}
+.phone{position:absolute;border-radius:70px;background:#101a15;padding:14px;box-shadow:0 40px 90px rgba(0,0,0,.38),0 0 0 2px rgba(255,255,255,.08) inset}
+.phone img{display:block;width:100%;height:100%;border-radius:58px;object-fit:cover;object-position:top}
+.tag{display:inline-block;background:var(--sun);color:#1b1500;font-weight:800;font-size:28px;padding:10px 26px;border-radius:99px}

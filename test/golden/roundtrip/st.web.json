@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "s1",
+      "name": "Villa Kochi",
+      "type": "contract",
+      "contractAmount": 100000,
+      "createdAt": "2026-12-01",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "Mr Thomas",
+      "clientPhone": "9999999999",
+      "location": "Kochi",
+      "materialIncluded": true
+    },
+    {
+      "id": "s2",
+      "name": "Shop Thrissur",
+      "type": "normal",
+      "contractAmount": null,
+      "createdAt": "2026-12-02",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "",
+      "clientPhone": "",
+      "location": ""
+    },
+    {
+      "id": "s3",
+      "name": "Flat Aluva",
+      "type": "contract",
+      "contractAmount": 60000,
+      "createdAt": "2026-12-03",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "",
+      "clientPhone": "",
+      "location": "",
+      "materialIncluded": false
+    }
+  ],
+  "siteReceipts": [
+    {
+      "id": "r1",
+      "siteId": "s1",
+      "amount": 25000,
+      "date": "2026-12-10",
+      "note": "advance",
+      "kind": "contract"
+    },
+    {
+      "id": "r2",
+      "siteId": "s2",
+      "amount": 4000,
+      "date": "2026-12-12",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r3",
+      "siteId": "s3",
+      "amount": 30000,
+      "date": "2026-12-11",
+      "note": "",
+      "kind": "contract"
+    }
+  ],
+  "employees": [
+    {
+      "id": "e1",
+      "name": "Raju",
+      "role": "",
+      "phone": "",
+      "active": true,
+      "dailyWage": 800,
+      "otRate": null,
+      "allowances": [],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e2",
+      "name": "Biju",
+      "role": "",
+      "phone": "",
+      "active": true,
+      "dailyWage": 700,
+      "otRate": null,
+      "allowances": [],
+      "leftOn": "",
+      "leftNote": ""
+    }
+  ],
+  "attendance": [
+    {
+      "id": "2026-12-14_e1",
+      "date": "2026-12-14",
+      "employeeId": "e1",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e2",
+      "date": "2026-12-15",
+      "employeeId": "e2",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e1",
+      "date": "2026-12-16",
+      "employeeId": "e1",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e2",
+      "date": "2026-12-16",
+      "employeeId": "e2",
+      "siteId": "s1",
+      "otHours": 2,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e2",
+      "date": "2026-12-17",
+      "employeeId": "e2",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    }
+  ],
+  "leaves": [],
+  "payouts": [],
+  "expenses": [
+    {
+      "id": "x1",
+      "siteId": "s1",
+      "category": "material",
+      "amount": 12000,
+      "date": "2026-12-12",
+      "note": "",
+      "billable": false,
+      "supplier": "Sharma Traders",
+      "payMode": "credit"
+    },
+    {
+      "id": "x2",
+      "siteId": "s2",
+      "category": "material",
+      "amount": 5000,
+      "date": "2026-12-12",
+      "note": "",
+      "billable": true,
+      "supplier": "Nair Hardware",
+      "payMode": "cash"
+    },
+    {
+      "id": "x3",
+      "siteId": "s3",
+      "category": "vehicle",
+      "amount": 3000,
+      "date": "2026-12-16",
+      "note": "",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x4",
+      "siteId": "s3",
+      "category": "material",
+      "amount": 9000,
+      "date": "2026-12-12",
+      "note": "",
+      "billable": true,
+      "supplier": "Sharma Traders",
+      "payMode": "credit"
+    }
+  ],
+  "supplierPayments": [
+    {
+      "id": "p1",
+      "supplier": "Sharma Traders",
+      "amount": 5000,
+      "date": "2026-12-15",
+      "note": ""
+    }
+  ],
+  "estimates": []
+}

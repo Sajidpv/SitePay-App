@@ -1,0 +1,8177 @@
+{
+  "version": 1,
+  "sites": [
+    {
+      "id": "s1",
+      "name": "Plaza A",
+      "type": "normal",
+      "contractAmount": null,
+      "createdAt": "2026-09-04",
+      "status": "completed",
+      "statusDate": "2026-12-04",
+      "statusReason": "monsoon",
+      "clientName": "Mrs Devi",
+      "clientPhone": "",
+      "location": "",
+      "materialIncluded": false
+    },
+    {
+      "id": "s2",
+      "name": "Villa B",
+      "type": "contract",
+      "contractAmount": 75000.5,
+      "createdAt": "2026-08-30",
+      "status": "completed",
+      "statusDate": "2026-12-02",
+      "statusReason": "monsoon",
+      "clientName": "Mr Thomas",
+      "clientPhone": "9999999999",
+      "location": "Thrissur, near temple",
+      "materialIncluded": true
+    },
+    {
+      "id": "s3",
+      "name": "Mall C-",
+      "type": "normal",
+      "contractAmount": null,
+      "createdAt": "2026-08-30",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "",
+      "clientPhone": "9999999999",
+      "location": "Kochi"
+    },
+    {
+      "id": "s4",
+      "name": "Mall D",
+      "type": "normal",
+      "contractAmount": null,
+      "createdAt": "2026-09-12",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "",
+      "clientPhone": "",
+      "location": "Thrissur, near temple"
+    },
+    {
+      "id": "s5",
+      "name": "Villa E-",
+      "type": "contract",
+      "contractAmount": 120000,
+      "createdAt": "2026-08-27",
+      "status": "cancelled",
+      "statusDate": "2026-11-21",
+      "statusReason": "monsoon",
+      "clientName": "Mrs Devi",
+      "clientPhone": "9999999999",
+      "location": "",
+      "materialIncluded": false
+    },
+    {
+      "id": "s6",
+      "name": "Villa F-",
+      "type": "normal",
+      "contractAmount": null,
+      "createdAt": "2026-10-25",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "Mr Thomas",
+      "clientPhone": "9999999999",
+      "location": "Kochi"
+    },
+    {
+      "id": "s7",
+      "name": "School G",
+      "type": "contract",
+      "contractAmount": 1000000,
+      "createdAt": "2026-09-17",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "Mrs Devi",
+      "clientPhone": "9999999999",
+      "location": "Thrissur, near temple",
+      "materialIncluded": true
+    },
+    {
+      "id": "cons",
+      "name": "Odd status",
+      "type": "normal",
+      "contractAmount": null,
+      "createdAt": "",
+      "status": "active",
+      "statusDate": "",
+      "statusReason": "",
+      "clientName": "",
+      "clientPhone": "",
+      "location": ""
+    }
+  ],
+  "siteReceipts": [
+    {
+      "id": "r1",
+      "siteId": "s2",
+      "amount": 10000,
+      "date": "2026-12-02",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r2",
+      "siteId": "s7",
+      "amount": 10000,
+      "date": "2026-11-26",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r4",
+      "siteId": "s5",
+      "amount": 25000,
+      "date": "2026-11-17",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r5",
+      "siteId": "s1",
+      "amount": 10000,
+      "date": "2026-12-04",
+      "note": "",
+      "kind": "extra"
+    },
+    {
+      "id": "r6",
+      "siteId": "s7",
+      "amount": 3333.33,
+      "date": "2026-11-05",
+      "note": "",
+      "kind": "extra"
+    },
+    {
+      "id": "r8",
+      "siteId": "s1",
+      "amount": 40000,
+      "date": "2026-11-11",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r9",
+      "siteId": "s4",
+      "amount": 25000,
+      "date": "2026-12-01",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r10",
+      "siteId": "s2",
+      "amount": 40000,
+      "date": "2026-12-16",
+      "note": "",
+      "kind": "extra"
+    },
+    {
+      "id": "r12",
+      "siteId": "s2",
+      "amount": 3333.33,
+      "date": "2026-11-18",
+      "note": "",
+      "kind": "extra"
+    },
+    {
+      "id": "r13",
+      "siteId": "s6",
+      "amount": 25000,
+      "date": "2026-11-23",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r14",
+      "siteId": "s3",
+      "amount": 5000,
+      "date": "2026-11-25",
+      "note": "",
+      "kind": "extra"
+    },
+    {
+      "id": "r15",
+      "siteId": "s2",
+      "amount": 5000,
+      "date": "2026-11-10",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r16",
+      "siteId": "s5",
+      "amount": 25000,
+      "date": "2026-11-27",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r17",
+      "siteId": "s1",
+      "amount": 25000,
+      "date": "2026-11-11",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r18",
+      "siteId": "s3",
+      "amount": 10000,
+      "date": "2026-12-15",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r19",
+      "siteId": "s7",
+      "amount": 5000,
+      "date": "2026-11-28",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r20",
+      "siteId": "s2",
+      "amount": 40000,
+      "date": "2026-12-18",
+      "note": "",
+      "kind": "contract"
+    },
+    {
+      "id": "r21",
+      "siteId": "s3",
+      "amount": 10000,
+      "date": "2026-12-07",
+      "note": "",
+      "kind": "extra"
+    }
+  ],
+  "employees": [
+    {
+      "id": "e1",
+      "name": "Édith",
+      "role": "",
+      "phone": "",
+      "active": true,
+      "dailyWage": 1200,
+      "otRate": null,
+      "allowances": [],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e2",
+      "name": "Latha 1",
+      "role": "Carpenter",
+      "phone": "",
+      "active": true,
+      "dailyWage": 400,
+      "otRate": null,
+      "allowances": [
+        {
+          "id": "al1_0",
+          "label": "Tools",
+          "amount": 25.5
+        }
+      ],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e3",
+      "name": "Ajay",
+      "role": "",
+      "phone": "",
+      "active": true,
+      "dailyWage": 500,
+      "otRate": 150.75,
+      "allowances": [
+        {
+          "id": "al2_0",
+          "label": "Food",
+          "amount": 75
+        },
+        {
+          "id": "al2_1",
+          "label": "Night",
+          "amount": 25.5
+        }
+      ],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e4",
+      "name": "Rahim 3",
+      "role": "Carpenter",
+      "phone": "",
+      "active": true,
+      "dailyWage": 450,
+      "otRate": null,
+      "allowances": [
+        {
+          "id": "al3_0",
+          "label": "Night",
+          "amount": 150
+        },
+        {
+          "id": "al3_1",
+          "label": "Night",
+          "amount": 50
+        },
+        {
+          "id": "al3_2",
+          "label": "Tools",
+          "amount": 150
+        }
+      ],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e5",
+      "name": "Ajay",
+      "role": "Mason",
+      "phone": "",
+      "active": true,
+      "dailyWage": 333.33,
+      "otRate": null,
+      "allowances": [
+        {
+          "id": "al4_0",
+          "label": "Night",
+          "amount": 150
+        }
+      ],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e6",
+      "name": "Siva 5",
+      "role": "Carpenter",
+      "phone": "",
+      "active": false,
+      "dailyWage": 450,
+      "otRate": 90,
+      "allowances": [
+        {
+          "id": "al5_0",
+          "label": "Tools",
+          "amount": 100
+        }
+      ],
+      "leftOn": "2026-12-03",
+      "leftNote": "left"
+    },
+    {
+      "id": "e7",
+      "name": "Rahim 6",
+      "role": "Carpenter",
+      "phone": "",
+      "active": true,
+      "dailyWage": 800,
+      "otRate": null,
+      "allowances": [
+        {
+          "id": "al6_0",
+          "label": "Tools",
+          "amount": 150
+        },
+        {
+          "id": "al6_1",
+          "label": "Other",
+          "amount": 25.5
+        }
+      ],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e8",
+      "name": "Joy 7",
+      "role": "Carpenter",
+      "phone": "",
+      "active": true,
+      "dailyWage": 850,
+      "otRate": null,
+      "allowances": [
+        {
+          "id": "al7_0",
+          "label": "Night",
+          "amount": 100
+        }
+      ],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e9",
+      "name": "Raju 8",
+      "role": "",
+      "phone": "",
+      "active": true,
+      "dailyWage": 333.33,
+      "otRate": null,
+      "allowances": [
+        {
+          "id": "al8_0",
+          "label": "Night",
+          "amount": 75
+        },
+        {
+          "id": "al8_1",
+          "label": "Other",
+          "amount": 25.5
+        }
+      ],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e10",
+      "name": "Vinod",
+      "role": "Helper",
+      "phone": "",
+      "active": false,
+      "dailyWage": 1200,
+      "otRate": 150.75,
+      "allowances": [],
+      "leftOn": "2026-12-16",
+      "leftNote": "left"
+    },
+    {
+      "id": "e10-e8e7f357-13d7-495c-8c25-5ebffdfc9dc8",
+      "name": "Evil",
+      "role": "",
+      "phone": "",
+      "active": true,
+      "dailyWage": 500,
+      "otRate": null,
+      "allowances": [],
+      "leftOn": "",
+      "leftNote": ""
+    },
+    {
+      "id": "e11-01d420fa-9fcd-4f49-ab62-087444d8e95c",
+      "name": "No id",
+      "role": "",
+      "phone": "",
+      "active": true,
+      "dailyWage": 650,
+      "otRate": null,
+      "allowances": [],
+      "leftOn": "",
+      "leftNote": ""
+    }
+  ],
+  "attendance": [
+    {
+      "id": "2026-12-22_e1",
+      "date": "2026-12-22",
+      "employeeId": "e1",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-21_e1",
+      "date": "2026-12-21",
+      "employeeId": "e1",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-20_e1",
+      "date": "2026-12-20",
+      "employeeId": "e1",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e1",
+      "date": "2026-12-16",
+      "employeeId": "e1",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-13_e1",
+      "date": "2026-12-13",
+      "employeeId": "e1",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-11_e1",
+      "date": "2026-12-11",
+      "employeeId": "e1",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-09_e1",
+      "date": "2026-12-09",
+      "employeeId": "e1",
+      "siteId": "s4",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-08_e1",
+      "date": "2026-12-08",
+      "employeeId": "e1",
+      "siteId": "s5",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e1",
+      "date": "2026-12-06",
+      "employeeId": "e1",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-05_e1",
+      "date": "2026-12-05",
+      "employeeId": "e1",
+      "siteId": "s4",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-04_e1",
+      "date": "2026-12-04",
+      "employeeId": "e1",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Vehicle",
+          "amount": 30
+        },
+        {
+          "label": "Vehicle",
+          "amount": 12.5
+        },
+        {
+          "label": "Food",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-03_e1",
+      "date": "2026-12-03",
+      "employeeId": "e1",
+      "siteId": "s3",
+      "otHours": 8,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-28_e1",
+      "date": "2026-11-28",
+      "employeeId": "e1",
+      "siteId": "s7",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-27_e1",
+      "date": "2026-11-27",
+      "employeeId": "e1",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-26_e1",
+      "date": "2026-11-26",
+      "employeeId": "e1",
+      "siteId": "s4",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p2",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-25_e1",
+      "date": "2026-11-25",
+      "employeeId": "e1",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p2",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-21_e1",
+      "date": "2026-11-21",
+      "employeeId": "e1",
+      "siteId": "s7",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 75,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e1",
+      "date": "2026-11-15",
+      "employeeId": "e1",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 100,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-13_e1",
+      "date": "2026-11-13",
+      "employeeId": "e1",
+      "siteId": "s7",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 75,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-12_e1",
+      "date": "2026-11-12",
+      "employeeId": "e1",
+      "siteId": "s1",
+      "otHours": 1,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-10_e1",
+      "date": "2026-11-10",
+      "employeeId": "e1",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-09_e1",
+      "date": "2026-11-09",
+      "employeeId": "e1",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-08_e1",
+      "date": "2026-11-08",
+      "employeeId": "e1",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-05_e1",
+      "date": "2026-11-05",
+      "employeeId": "e1",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-04_e1",
+      "date": "2026-11-04",
+      "employeeId": "e1",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p1",
+      "wage": 1200,
+      "otRateUsed": 150,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-23_e2",
+      "date": "2026-12-23",
+      "employeeId": "e2",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 75
+        },
+        {
+          "label": "Vehicle",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-21_e2",
+      "date": "2026-12-21",
+      "employeeId": "e2",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e2",
+      "date": "2026-12-17",
+      "employeeId": "e2",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e2",
+      "date": "2026-12-15",
+      "employeeId": "e2",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-13_e2",
+      "date": "2026-12-13",
+      "employeeId": "e2",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-08_e2",
+      "date": "2026-12-08",
+      "employeeId": "e2",
+      "siteId": null,
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al1_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e2",
+      "date": "2026-12-06",
+      "employeeId": "e2",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-03_e2",
+      "date": "2026-12-03",
+      "employeeId": "e2",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al1_0": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-30_e2",
+      "date": "2026-11-30",
+      "employeeId": "e2",
+      "siteId": "s1",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-29_e2",
+      "date": "2026-11-29",
+      "employeeId": "e2",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-27_e2",
+      "date": "2026-11-27",
+      "employeeId": "e2",
+      "siteId": "s6",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-25_e2",
+      "date": "2026-11-25",
+      "employeeId": "e2",
+      "siteId": null,
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-22_e2",
+      "date": "2026-11-22",
+      "employeeId": "e2",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al1_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-19_e2",
+      "date": "2026-11-19",
+      "employeeId": "e2",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-17_e2",
+      "date": "2026-11-17",
+      "employeeId": "e2",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 75
+        },
+        {
+          "label": "Other",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-16_e2",
+      "date": "2026-11-16",
+      "employeeId": "e2",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e2",
+      "date": "2026-11-15",
+      "employeeId": "e2",
+      "siteId": "s1",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-14_e2",
+      "date": "2026-11-14",
+      "employeeId": "e2",
+      "siteId": "s2",
+      "otHours": 8,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 75
+        },
+        {
+          "label": "Food",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-13_e2",
+      "date": "2026-11-13",
+      "employeeId": "e2",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-11_e2",
+      "date": "2026-11-11",
+      "employeeId": "e2",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-10_e2",
+      "date": "2026-11-10",
+      "employeeId": "e2",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-09_e2",
+      "date": "2026-11-09",
+      "employeeId": "e2",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": "p3",
+      "wage": 400,
+      "otRateUsed": 50,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al1_0": 25.5
+      }
+    },
+    {
+      "id": "2026-11-08_e2",
+      "date": "2026-11-08",
+      "employeeId": "e2",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p3",
+      "wage": 400,
+      "otRateUsed": 50,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-06_e2",
+      "date": "2026-11-06",
+      "employeeId": "e2",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": "p3",
+      "wage": 400,
+      "otRateUsed": 50,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al1_0": 25.5
+      }
+    },
+    {
+      "id": "2026-11-05_e2",
+      "date": "2026-11-05",
+      "employeeId": "e2",
+      "siteId": "s7",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al1_0"
+      ],
+      "payoutId": "p3",
+      "wage": 400,
+      "otRateUsed": 50,
+      "otAmountPaid": 125,
+      "allowanceAmts": {
+        "al1_0": 25.5
+      }
+    },
+    {
+      "id": "2026-11-04_e2",
+      "date": "2026-11-04",
+      "employeeId": "e2",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p3",
+      "wage": 400,
+      "otRateUsed": 50,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-23_e3",
+      "date": "2026-12-23",
+      "employeeId": "e3",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_0": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-19_e3",
+      "date": "2026-12-19",
+      "employeeId": "e3",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e3",
+      "date": "2026-12-17",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_0": 20
+      },
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e3",
+      "date": "2026-12-16",
+      "employeeId": "e3",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-14_e3",
+      "date": "2026-12-14",
+      "employeeId": "e3",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-11_e3",
+      "date": "2026-12-11",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-10_e3",
+      "date": "2026-12-10",
+      "employeeId": "e3",
+      "siteId": "s6",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-09_e3",
+      "date": "2026-12-09",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 8,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-07_e3",
+      "date": "2026-12-07",
+      "employeeId": "e3",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e3",
+      "date": "2026-12-06",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_0": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-04_e3",
+      "date": "2026-12-04",
+      "employeeId": "e3",
+      "siteId": "s6",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-03_e3",
+      "date": "2026-12-03",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 2,
+      "otMode": "amount",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-01_e3",
+      "date": "2026-12-01",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-30_e3",
+      "date": "2026-11-30",
+      "employeeId": "e3",
+      "siteId": null,
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-29_e3",
+      "date": "2026-11-29",
+      "employeeId": "e3",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-27_e3",
+      "date": "2026-11-27",
+      "employeeId": "e3",
+      "siteId": "s4",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-26_e3",
+      "date": "2026-11-26",
+      "employeeId": "e3",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-25_e3",
+      "date": "2026-11-25",
+      "employeeId": "e3",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-24_e3",
+      "date": "2026-11-24",
+      "employeeId": "e3",
+      "siteId": "s2",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-23_e3",
+      "date": "2026-11-23",
+      "employeeId": "e3",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-22_e3",
+      "date": "2026-11-22",
+      "employeeId": "e3",
+      "siteId": null,
+      "otHours": 1,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-21_e3",
+      "date": "2026-11-21",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-19_e3",
+      "date": "2026-11-19",
+      "employeeId": "e3",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-18_e3",
+      "date": "2026-11-18",
+      "employeeId": "e3",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e3",
+      "date": "2026-11-15",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-12_e3",
+      "date": "2026-11-12",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_1": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-11_e3",
+      "date": "2026-11-11",
+      "employeeId": "e3",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-10_e3",
+      "date": "2026-11-10",
+      "employeeId": "e3",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-08_e3",
+      "date": "2026-11-08",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_1": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-07_e3",
+      "date": "2026-11-07",
+      "employeeId": "e3",
+      "siteId": "s3",
+      "otHours": 2,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0",
+        "al2_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-06_e3",
+      "date": "2026-11-06",
+      "employeeId": "e3",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al2_0": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al2_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-23_e4",
+      "date": "2026-12-23",
+      "employeeId": "e4",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_0": 20
+      },
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 75
+        },
+        {
+          "label": "Custom",
+          "amount": 30
+        },
+        {
+          "label": "Other",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [
+        "al3_0",
+        "al3_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-22_e4",
+      "date": "2026-12-22",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-21_e4",
+      "date": "2026-12-21",
+      "employeeId": "e4",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 30
+        },
+        {
+          "label": "Vehicle",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-20_e4",
+      "date": "2026-12-20",
+      "employeeId": "e4",
+      "siteId": "s5",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {
+        "al3_0": 20
+      },
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e4",
+      "date": "2026-12-17",
+      "employeeId": "e4",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-13_e4",
+      "date": "2026-12-13",
+      "employeeId": "e4",
+      "siteId": "s5",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {
+        "al3_1": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-12_e4",
+      "date": "2026-12-12",
+      "employeeId": "e4",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_0": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-11_e4",
+      "date": "2026-12-11",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-07_e4",
+      "date": "2026-12-07",
+      "employeeId": "e4",
+      "siteId": "s5",
+      "otHours": 2,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e4",
+      "date": "2026-12-06",
+      "employeeId": "e4",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-05_e4",
+      "date": "2026-12-05",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-03_e4",
+      "date": "2026-12-03",
+      "employeeId": "e4",
+      "siteId": "s1",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-01_e4",
+      "date": "2026-12-01",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 1,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-30_e4",
+      "date": "2026-11-30",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_0": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-29_e4",
+      "date": "2026-11-29",
+      "employeeId": "e4",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-28_e4",
+      "date": "2026-11-28",
+      "employeeId": "e4",
+      "siteId": "s5",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-27_e4",
+      "date": "2026-11-27",
+      "employeeId": "e4",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_0": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-26_e4",
+      "date": "2026-11-26",
+      "employeeId": "e4",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-25_e4",
+      "date": "2026-11-25",
+      "employeeId": "e4",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_1": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-24_e4",
+      "date": "2026-11-24",
+      "employeeId": "e4",
+      "siteId": "s7",
+      "otHours": 4,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_1": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-22_e4",
+      "date": "2026-11-22",
+      "employeeId": "e4",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_1": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-19_e4",
+      "date": "2026-11-19",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 75
+        },
+        {
+          "label": "Vehicle",
+          "amount": 75
+        },
+        {
+          "label": "Other",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [
+        "al3_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-17_e4",
+      "date": "2026-11-17",
+      "employeeId": "e4",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-16_e4",
+      "date": "2026-11-16",
+      "employeeId": "e4",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e4",
+      "date": "2026-11-15",
+      "employeeId": "e4",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-14_e4",
+      "date": "2026-11-14",
+      "employeeId": "e4",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-13_e4",
+      "date": "2026-11-13",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-12_e4",
+      "date": "2026-11-12",
+      "employeeId": "e4",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-11_e4",
+      "date": "2026-11-11",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_1",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-10_e4",
+      "date": "2026-11-10",
+      "employeeId": "e4",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-08_e4",
+      "date": "2026-11-08",
+      "employeeId": "e4",
+      "siteId": "s6",
+      "otHours": 4,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-05_e4",
+      "date": "2026-11-05",
+      "employeeId": "e4",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-04_e4",
+      "date": "2026-11-04",
+      "employeeId": "e4",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al3_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al3_0",
+        "al3_2"
+      ],
+      "payoutId": "p4",
+      "wage": 450,
+      "otRateUsed": 56.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al3_0": 0,
+        "al3_2": 150
+      }
+    },
+    {
+      "id": "2026-12-23_e5",
+      "date": "2026-12-23",
+      "employeeId": "e5",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-22_e5",
+      "date": "2026-12-22",
+      "employeeId": "e5",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al4_0": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-18_e5",
+      "date": "2026-12-18",
+      "employeeId": "e5",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e5",
+      "date": "2026-12-17",
+      "employeeId": "e5",
+      "siteId": "s6",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e5",
+      "date": "2026-12-16",
+      "employeeId": "e5",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 12.5
+        },
+        {
+          "label": "Food",
+          "amount": 30
+        },
+        {
+          "label": "Custom",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e5",
+      "date": "2026-12-15",
+      "employeeId": "e5",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-14_e5",
+      "date": "2026-12-14",
+      "employeeId": "e5",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {
+        "al4_0": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-12_e5",
+      "date": "2026-12-12",
+      "employeeId": "e5",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-10_e5",
+      "date": "2026-12-10",
+      "employeeId": "e5",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e5",
+      "date": "2026-12-06",
+      "employeeId": "e5",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 30
+        },
+        {
+          "label": "Other",
+          "amount": 12.5
+        },
+        {
+          "label": "Other",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-03_e5",
+      "date": "2026-12-03",
+      "employeeId": "e5",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-02_e5",
+      "date": "2026-12-02",
+      "employeeId": "e5",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-30_e5",
+      "date": "2026-11-30",
+      "employeeId": "e5",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-28_e5",
+      "date": "2026-11-28",
+      "employeeId": "e5",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al4_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-24_e5",
+      "date": "2026-11-24",
+      "employeeId": "e5",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-23_e5",
+      "date": "2026-11-23",
+      "employeeId": "e5",
+      "siteId": "s5",
+      "otHours": 8,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-22_e5",
+      "date": "2026-11-22",
+      "employeeId": "e5",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-21_e5",
+      "date": "2026-11-21",
+      "employeeId": "e5",
+      "siteId": "s7",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-20_e5",
+      "date": "2026-11-20",
+      "employeeId": "e5",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-19_e5",
+      "date": "2026-11-19",
+      "employeeId": "e5",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-17_e5",
+      "date": "2026-11-17",
+      "employeeId": "e5",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e5",
+      "date": "2026-11-15",
+      "employeeId": "e5",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-14_e5",
+      "date": "2026-11-14",
+      "employeeId": "e5",
+      "siteId": "s6",
+      "otHours": 1,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-13_e5",
+      "date": "2026-11-13",
+      "employeeId": "e5",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-12_e5",
+      "date": "2026-11-12",
+      "employeeId": "e5",
+      "siteId": "s5",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-10_e5",
+      "date": "2026-11-10",
+      "employeeId": "e5",
+      "siteId": "s5",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-09_e5",
+      "date": "2026-11-09",
+      "employeeId": "e5",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-08_e5",
+      "date": "2026-11-08",
+      "employeeId": "e5",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-07_e5",
+      "date": "2026-11-07",
+      "employeeId": "e5",
+      "siteId": "s7",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 30
+        },
+        {
+          "label": "Vehicle",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-06_e5",
+      "date": "2026-11-06",
+      "employeeId": "e5",
+      "siteId": null,
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-05_e5",
+      "date": "2026-11-05",
+      "employeeId": "e5",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 100,
+      "allowanceAmounts": {
+        "al4_0": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al4_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-21_e6",
+      "date": "2026-12-21",
+      "employeeId": "e6",
+      "siteId": "s2",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-19_e6",
+      "date": "2026-12-19",
+      "employeeId": "e6",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al5_0": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e6",
+      "date": "2026-12-17",
+      "employeeId": "e6",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e6",
+      "date": "2026-12-16",
+      "employeeId": "e6",
+      "siteId": null,
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e6",
+      "date": "2026-12-15",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {
+        "al5_0": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-12_e6",
+      "date": "2026-12-12",
+      "employeeId": "e6",
+      "siteId": "s1",
+      "otHours": 1,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-10_e6",
+      "date": "2026-12-10",
+      "employeeId": "e6",
+      "siteId": "s6",
+      "otHours": 2,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-09_e6",
+      "date": "2026-12-09",
+      "employeeId": "e6",
+      "siteId": "s6",
+      "otHours": 8,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al5_0": 0
+      },
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 75
+        },
+        {
+          "label": "Food",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-08_e6",
+      "date": "2026-12-08",
+      "employeeId": "e6",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-07_e6",
+      "date": "2026-12-07",
+      "employeeId": "e6",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e6",
+      "date": "2026-12-06",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-04_e6",
+      "date": "2026-12-04",
+      "employeeId": "e6",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-03_e6",
+      "date": "2026-12-03",
+      "employeeId": "e6",
+      "siteId": "s2",
+      "otHours": 2,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {
+        "al5_0": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-02_e6",
+      "date": "2026-12-02",
+      "employeeId": "e6",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al5_0": 20
+      },
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 30
+        },
+        {
+          "label": "Other",
+          "amount": 12.5
+        },
+        {
+          "label": "Food",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-01_e6",
+      "date": "2026-12-01",
+      "employeeId": "e6",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-30_e6",
+      "date": "2026-11-30",
+      "employeeId": "e6",
+      "siteId": null,
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-29_e6",
+      "date": "2026-11-29",
+      "employeeId": "e6",
+      "siteId": "s3",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-25_e6",
+      "date": "2026-11-25",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-24_e6",
+      "date": "2026-11-24",
+      "employeeId": "e6",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-23_e6",
+      "date": "2026-11-23",
+      "employeeId": "e6",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-22_e6",
+      "date": "2026-11-22",
+      "employeeId": "e6",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-18_e6",
+      "date": "2026-11-18",
+      "employeeId": "e6",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e6",
+      "date": "2026-11-15",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-14_e6",
+      "date": "2026-11-14",
+      "employeeId": "e6",
+      "siteId": "s7",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-13_e6",
+      "date": "2026-11-13",
+      "employeeId": "e6",
+      "siteId": "s1",
+      "otHours": 2,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 75
+        },
+        {
+          "label": "Food",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-12_e6",
+      "date": "2026-11-12",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-10_e6",
+      "date": "2026-11-10",
+      "employeeId": "e6",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-09_e6",
+      "date": "2026-11-09",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-08_e6",
+      "date": "2026-11-08",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-06_e6",
+      "date": "2026-11-06",
+      "employeeId": "e6",
+      "siteId": "s4",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al5_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-05_e6",
+      "date": "2026-11-05",
+      "employeeId": "e6",
+      "siteId": "s5",
+      "otHours": 1,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-22_e7",
+      "date": "2026-12-22",
+      "employeeId": "e7",
+      "siteId": "s7",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al6_0": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-20_e7",
+      "date": "2026-12-20",
+      "employeeId": "e7",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-19_e7",
+      "date": "2026-12-19",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e7",
+      "date": "2026-12-17",
+      "employeeId": "e7",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0",
+        "al6_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e7",
+      "date": "2026-12-16",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0",
+        "al6_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e7",
+      "date": "2026-12-15",
+      "employeeId": "e7",
+      "siteId": "s2",
+      "otHours": 2.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-13_e7",
+      "date": "2026-12-13",
+      "employeeId": "e7",
+      "siteId": "s2",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-12_e7",
+      "date": "2026-12-12",
+      "employeeId": "e7",
+      "siteId": null,
+      "otHours": 8,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-11_e7",
+      "date": "2026-12-11",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-10_e7",
+      "date": "2026-12-10",
+      "employeeId": "e7",
+      "siteId": "s3",
+      "otHours": 1,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0",
+        "al6_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-09_e7",
+      "date": "2026-12-09",
+      "employeeId": "e7",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al6_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-08_e7",
+      "date": "2026-12-08",
+      "employeeId": "e7",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e7",
+      "date": "2026-12-06",
+      "employeeId": "e7",
+      "siteId": "s3",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-05_e7",
+      "date": "2026-12-05",
+      "employeeId": "e7",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 200,
+      "allowanceAmounts": {
+        "al6_0": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-04_e7",
+      "date": "2026-12-04",
+      "employeeId": "e7",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-02_e7",
+      "date": "2026-12-02",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-01_e7",
+      "date": "2026-12-01",
+      "employeeId": "e7",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-30_e7",
+      "date": "2026-11-30",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-28_e7",
+      "date": "2026-11-28",
+      "employeeId": "e7",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-25_e7",
+      "date": "2026-11-25",
+      "employeeId": "e7",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-24_e7",
+      "date": "2026-11-24",
+      "employeeId": "e7",
+      "siteId": "s6",
+      "otHours": 3.25,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-21_e7",
+      "date": "2026-11-21",
+      "employeeId": "e7",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0"
+      ],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al6_0": 150
+      }
+    },
+    {
+      "id": "2026-11-20_e7",
+      "date": "2026-11-20",
+      "employeeId": "e7",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-19_e7",
+      "date": "2026-11-19",
+      "employeeId": "e7",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-17_e7",
+      "date": "2026-11-17",
+      "employeeId": "e7",
+      "siteId": "s1",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 400,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-16_e7",
+      "date": "2026-11-16",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0"
+      ],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al6_0": 150
+      }
+    },
+    {
+      "id": "2026-11-15_e7",
+      "date": "2026-11-15",
+      "employeeId": "e7",
+      "siteId": "s3",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_0",
+        "al6_1"
+      ],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 400,
+      "allowanceAmts": {
+        "al6_0": 150,
+        "al6_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-13_e7",
+      "date": "2026-11-13",
+      "employeeId": "e7",
+      "siteId": "s5",
+      "otHours": 4,
+      "otMode": "amount",
+      "otAmount": 75,
+      "allowanceAmounts": {
+        "al6_1": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 75,
+      "allowanceAmts": {
+        "al6_1": 20
+      }
+    },
+    {
+      "id": "2026-11-12_e7",
+      "date": "2026-11-12",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al6_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-10_e7",
+      "date": "2026-11-10",
+      "employeeId": "e7",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al6_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-09_e7",
+      "date": "2026-11-09",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al6_1": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al6_1"
+      ],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al6_1": 99.99
+      }
+    },
+    {
+      "id": "2026-11-08_e7",
+      "date": "2026-11-08",
+      "employeeId": "e7",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-06_e7",
+      "date": "2026-11-06",
+      "employeeId": "e7",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 30
+        },
+        {
+          "label": "Vehicle",
+          "amount": 75
+        },
+        {
+          "label": "Food",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-04_e7",
+      "date": "2026-11-04",
+      "employeeId": "e7",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p6",
+      "wage": 800,
+      "otRateUsed": 100,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-23_e8",
+      "date": "2026-12-23",
+      "employeeId": "e8",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-22_e8",
+      "date": "2026-12-22",
+      "employeeId": "e8",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-21_e8",
+      "date": "2026-12-21",
+      "employeeId": "e8",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-19_e8",
+      "date": "2026-12-19",
+      "employeeId": "e8",
+      "siteId": "s4",
+      "otHours": 1,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-18_e8",
+      "date": "2026-12-18",
+      "employeeId": "e8",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e8",
+      "date": "2026-12-17",
+      "employeeId": "e8",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al7_0": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e8",
+      "date": "2026-12-16",
+      "employeeId": "e8",
+      "siteId": "s2",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e8",
+      "date": "2026-12-15",
+      "employeeId": "e8",
+      "siteId": "s7",
+      "otHours": 3.25,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-13_e8",
+      "date": "2026-12-13",
+      "employeeId": "e8",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-12_e8",
+      "date": "2026-12-12",
+      "employeeId": "e8",
+      "siteId": "s2",
+      "otHours": 8,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-08_e8",
+      "date": "2026-12-08",
+      "employeeId": "e8",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-07_e8",
+      "date": "2026-12-07",
+      "employeeId": "e8",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al7_0": 150
+      },
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 12.5
+        },
+        {
+          "label": "Custom",
+          "amount": 12.5
+        },
+        {
+          "label": "Other",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e8",
+      "date": "2026-12-06",
+      "employeeId": "e8",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {
+        "al7_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 0
+      }
+    },
+    {
+      "id": "2026-12-05_e8",
+      "date": "2026-12-05",
+      "employeeId": "e8",
+      "siteId": "s5",
+      "otHours": 1,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p9",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 106.25,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-12-02_e8",
+      "date": "2026-12-02",
+      "employeeId": "e8",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al7_0": 150
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 150
+      }
+    },
+    {
+      "id": "2026-12-01_e8",
+      "date": "2026-12-01",
+      "employeeId": "e8",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-11-30_e8",
+      "date": "2026-11-30",
+      "employeeId": "e8",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 75
+        },
+        {
+          "label": "Vehicle",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-27_e8",
+      "date": "2026-11-27",
+      "employeeId": "e8",
+      "siteId": "s7",
+      "otHours": 2,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 212.5,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-11-26_e8",
+      "date": "2026-11-26",
+      "employeeId": "e8",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-25_e8",
+      "date": "2026-11-25",
+      "employeeId": "e8",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 100,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-22_e8",
+      "date": "2026-11-22",
+      "employeeId": "e8",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p8",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-20_e8",
+      "date": "2026-11-20",
+      "employeeId": "e8",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-11-18_e8",
+      "date": "2026-11-18",
+      "employeeId": "e8",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 30
+        },
+        {
+          "label": "Food",
+          "amount": 30
+        },
+        {
+          "label": "Other",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-17_e8",
+      "date": "2026-11-17",
+      "employeeId": "e8",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-11-16_e8",
+      "date": "2026-11-16",
+      "employeeId": "e8",
+      "siteId": "s3",
+      "otHours": 8,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 850,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e8",
+      "date": "2026-11-15",
+      "employeeId": "e8",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-11-13_e8",
+      "date": "2026-11-13",
+      "employeeId": "e8",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-11-11_e8",
+      "date": "2026-11-11",
+      "employeeId": "e8",
+      "siteId": "s7",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 265.62,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-09_e8",
+      "date": "2026-11-09",
+      "employeeId": "e8",
+      "siteId": "s1",
+      "otHours": 3.25,
+      "otMode": "amount",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 75,
+      "allowanceAmts": {
+        "al7_0": 100
+      }
+    },
+    {
+      "id": "2026-11-08_e8",
+      "date": "2026-11-08",
+      "employeeId": "e8",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-07_e8",
+      "date": "2026-11-07",
+      "employeeId": "e8",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-06_e8",
+      "date": "2026-11-06",
+      "employeeId": "e8",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al7_0": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al7_0"
+      ],
+      "payoutId": "p7",
+      "wage": 850,
+      "otRateUsed": 106.25,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al7_0": 99.99
+      }
+    },
+    {
+      "id": "2026-12-23_e9",
+      "date": "2026-12-23",
+      "employeeId": "e9",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-21_e9",
+      "date": "2026-12-21",
+      "employeeId": "e9",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0",
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-19_e9",
+      "date": "2026-12-19",
+      "employeeId": "e9",
+      "siteId": "s2",
+      "otHours": 1,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al8_1": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-18_e9",
+      "date": "2026-12-18",
+      "employeeId": "e9",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e9",
+      "date": "2026-12-17",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 2,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-16_e9",
+      "date": "2026-12-16",
+      "employeeId": "e9",
+      "siteId": "s1",
+      "otHours": 1,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 12.5
+        },
+        {
+          "label": "Custom",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e9",
+      "date": "2026-12-15",
+      "employeeId": "e9",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-14_e9",
+      "date": "2026-12-14",
+      "employeeId": "e9",
+      "siteId": "s5",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0",
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-13_e9",
+      "date": "2026-12-13",
+      "employeeId": "e9",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [
+        "al8_0",
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-12_e9",
+      "date": "2026-12-12",
+      "employeeId": "e9",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al8_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-10_e9",
+      "date": "2026-12-10",
+      "employeeId": "e9",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-07_e9",
+      "date": "2026-12-07",
+      "employeeId": "e9",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-06_e9",
+      "date": "2026-12-06",
+      "employeeId": "e9",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-05_e9",
+      "date": "2026-12-05",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {
+        "al8_0": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 99.99
+      }
+    },
+    {
+      "id": "2026-12-03_e9",
+      "date": "2026-12-03",
+      "employeeId": "e9",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 12.5
+        },
+        {
+          "label": "Vehicle",
+          "amount": 30
+        },
+        {
+          "label": "Vehicle",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 75
+      }
+    },
+    {
+      "id": "2026-11-29_e9",
+      "date": "2026-11-29",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 104.17,
+      "allowanceAmts": {
+        "al8_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-28_e9",
+      "date": "2026-11-28",
+      "employeeId": "e9",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al8_1": 99.99
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-27_e9",
+      "date": "2026-11-27",
+      "employeeId": "e9",
+      "siteId": "s6",
+      "otHours": 2,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 83.33,
+      "allowanceAmts": {
+        "al8_0": 75
+      }
+    },
+    {
+      "id": "2026-11-24_e9",
+      "date": "2026-11-24",
+      "employeeId": "e9",
+      "siteId": "s5",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 150.5,
+      "allowanceAmounts": {
+        "al8_0": 20
+      },
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 12.5
+        },
+        {
+          "label": "Vehicle",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 150.5,
+      "allowanceAmts": {
+        "al8_0": 20
+      }
+    },
+    {
+      "id": "2026-11-23_e9",
+      "date": "2026-11-23",
+      "employeeId": "e9",
+      "siteId": "s7",
+      "otHours": 0.5,
+      "otMode": "hours",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Custom",
+          "amount": 75
+        },
+        {
+          "label": "Other",
+          "amount": 75
+        },
+        {
+          "label": "Other",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 20.83,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-22_e9",
+      "date": "2026-11-22",
+      "employeeId": "e9",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al8_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0",
+        "al8_1"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 0,
+        "al8_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-18_e9",
+      "date": "2026-11-18",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 150.5,
+      "allowanceAmts": {
+        "al8_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-16_e9",
+      "date": "2026-11-16",
+      "employeeId": "e9",
+      "siteId": "s4",
+      "otHours": 2.5,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 104.17,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e9",
+      "date": "2026-11-15",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 75
+      }
+    },
+    {
+      "id": "2026-11-13_e9",
+      "date": "2026-11-13",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al8_0": 0
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 0
+      }
+    },
+    {
+      "id": "2026-11-11_e9",
+      "date": "2026-11-11",
+      "employeeId": "e9",
+      "siteId": "s2",
+      "otHours": 2.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {
+        "al8_0": 20
+      },
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 20
+      }
+    },
+    {
+      "id": "2026-11-10_e9",
+      "date": "2026-11-10",
+      "employeeId": "e9",
+      "siteId": "s2",
+      "otHours": 2.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 12.5
+        },
+        {
+          "label": "Food",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [
+        "al8_0"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 75
+      }
+    },
+    {
+      "id": "2026-11-09_e9",
+      "date": "2026-11-09",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_0",
+        "al8_1"
+      ],
+      "payoutId": "p11",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_0": 75,
+        "al8_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-06_e9",
+      "date": "2026-11-06",
+      "employeeId": "e9",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": "p10",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-05_e9",
+      "date": "2026-11-05",
+      "employeeId": "e9",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [
+        "al8_1"
+      ],
+      "payoutId": "p10",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {
+        "al8_1": 25.5
+      }
+    },
+    {
+      "id": "2026-11-04_e9",
+      "date": "2026-11-04",
+      "employeeId": "e9",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p10",
+      "wage": 333.33,
+      "otRateUsed": 41.67,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-22_e10",
+      "date": "2026-12-22",
+      "employeeId": "e10",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-21_e10",
+      "date": "2026-12-21",
+      "employeeId": "e10",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-20_e10",
+      "date": "2026-12-20",
+      "employeeId": "e10",
+      "siteId": "s3",
+      "otHours": 8,
+      "otMode": "amount",
+      "otAmount": 100,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-19_e10",
+      "date": "2026-12-19",
+      "employeeId": "e10",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p14",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-18_e10",
+      "date": "2026-12-18",
+      "employeeId": "e10",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p14",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-17_e10",
+      "date": "2026-12-17",
+      "employeeId": "e10",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 200,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-15_e10",
+      "date": "2026-12-15",
+      "employeeId": "e10",
+      "siteId": "s7",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-13_e10",
+      "date": "2026-12-13",
+      "employeeId": "e10",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": null,
+      "wage": null,
+      "otRateUsed": null,
+      "otAmountPaid": null,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-10_e10",
+      "date": "2026-12-10",
+      "employeeId": "e10",
+      "siteId": "s5",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p14",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 489.94,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-05_e10",
+      "date": "2026-12-05",
+      "employeeId": "e10",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p14",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-12-01_e10",
+      "date": "2026-12-01",
+      "employeeId": "e10",
+      "siteId": "s1",
+      "otHours": 8,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p13",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 1206,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-30_e10",
+      "date": "2026-11-30",
+      "employeeId": "e10",
+      "siteId": "s2",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p14",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-27_e10",
+      "date": "2026-11-27",
+      "employeeId": "e10",
+      "siteId": "s3",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-21_e10",
+      "date": "2026-11-21",
+      "employeeId": "e10",
+      "siteId": "s6",
+      "otHours": 0.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Vehicle",
+          "amount": 30
+        },
+        {
+          "label": "Food",
+          "amount": 12.5
+        },
+        {
+          "label": "Food",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-19_e10",
+      "date": "2026-11-19",
+      "employeeId": "e10",
+      "siteId": "s5",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 489.94,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-17_e10",
+      "date": "2026-11-17",
+      "employeeId": "e10",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 75
+        },
+        {
+          "label": "Other",
+          "amount": 12.5
+        },
+        {
+          "label": "Custom",
+          "amount": 30
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-16_e10",
+      "date": "2026-11-16",
+      "employeeId": "e10",
+      "siteId": "s2",
+      "otHours": 1,
+      "otMode": "amount",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 12.5
+        },
+        {
+          "label": "Other",
+          "amount": 12.5
+        },
+        {
+          "label": "Other",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 150.5,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-15_e10",
+      "date": "2026-11-15",
+      "employeeId": "e10",
+      "siteId": "s5",
+      "otHours": 4,
+      "otMode": "hours",
+      "otAmount": 75,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 603,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-14_e10",
+      "date": "2026-11-14",
+      "employeeId": "e10",
+      "siteId": "s2",
+      "otHours": 2.5,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-13_e10",
+      "date": "2026-11-13",
+      "employeeId": "e10",
+      "siteId": "s1",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-10_e10",
+      "date": "2026-11-10",
+      "employeeId": "e10",
+      "siteId": "s7",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-09_e10",
+      "date": "2026-11-09",
+      "employeeId": "e10",
+      "siteId": "s6",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-08_e10",
+      "date": "2026-11-08",
+      "employeeId": "e10",
+      "siteId": "s5",
+      "otHours": 3.25,
+      "otMode": "hours",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Other",
+          "amount": 75
+        },
+        {
+          "label": "Vehicle",
+          "amount": 75
+        },
+        {
+          "label": "Vehicle",
+          "amount": 75
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 489.94,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-06_e10",
+      "date": "2026-11-06",
+      "employeeId": "e10",
+      "siteId": "s4",
+      "otHours": 0,
+      "otMode": "hours",
+      "otAmount": 150.5,
+      "allowanceAmounts": {},
+      "extraAllowances": [],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    },
+    {
+      "id": "2026-11-04_e10",
+      "date": "2026-11-04",
+      "employeeId": "e10",
+      "siteId": "s5",
+      "otHours": 0,
+      "otMode": "amount",
+      "otAmount": 0,
+      "allowanceAmounts": {},
+      "extraAllowances": [
+        {
+          "label": "Food",
+          "amount": 75
+        },
+        {
+          "label": "Custom",
+          "amount": 30
+        },
+        {
+          "label": "Custom",
+          "amount": 12.5
+        }
+      ],
+      "allowanceIds": [],
+      "payoutId": "p12",
+      "wage": 1200,
+      "otRateUsed": 150.75,
+      "otAmountPaid": 0,
+      "allowanceAmts": {}
+    }
+  ],
+  "leaves": [
+    {
+      "id": "lv_2026-12-18_e1",
+      "employeeId": "e1",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "lv_2026-12-17_e1",
+      "employeeId": "e1",
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17"
+    },
+    {
+      "id": "lv_2026-12-15_e1",
+      "employeeId": "e1",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": "lv_2026-12-12_e1",
+      "employeeId": "e1",
+      "date": "2026-12-12",
+      "createdAt": "2026-12-12"
+    },
+    {
+      "id": "lv_2026-12-07_e1",
+      "employeeId": "e1",
+      "date": "2026-12-07",
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": "lv_2026-12-02_e1",
+      "employeeId": "e1",
+      "date": "2026-12-02",
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": "lv_2026-12-01_e1",
+      "employeeId": "e1",
+      "date": "2026-12-01",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": "lv_2026-11-30_e1",
+      "employeeId": "e1",
+      "date": "2026-11-30",
+      "createdAt": "2026-11-30"
+    },
+    {
+      "id": "lv_2026-11-24_e1",
+      "employeeId": "e1",
+      "date": "2026-11-24",
+      "createdAt": "2026-11-24"
+    },
+    {
+      "id": "lv_2026-11-22_e1",
+      "employeeId": "e1",
+      "date": "2026-11-22",
+      "createdAt": "2026-11-22"
+    },
+    {
+      "id": "lv_2026-11-18_e1",
+      "employeeId": "e1",
+      "date": "2026-11-18",
+      "createdAt": "2026-11-18"
+    },
+    {
+      "id": "lv_2026-11-17_e1",
+      "employeeId": "e1",
+      "date": "2026-11-17",
+      "createdAt": "2026-11-17"
+    },
+    {
+      "id": "lv_2026-11-14_e1",
+      "employeeId": "e1",
+      "date": "2026-11-14",
+      "createdAt": "2026-11-14"
+    },
+    {
+      "id": "lv_2026-11-07_e1",
+      "employeeId": "e1",
+      "date": "2026-11-07",
+      "createdAt": "2026-11-07"
+    },
+    {
+      "id": "lv_2026-12-19_e2",
+      "employeeId": "e2",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": "lv_2026-12-10_e2",
+      "employeeId": "e2",
+      "date": "2026-12-10",
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "lv_2026-12-07_e2",
+      "employeeId": "e2",
+      "date": "2026-12-07",
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": "lv_2026-11-26_e2",
+      "employeeId": "e2",
+      "date": "2026-11-26",
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": "lv_2026-11-23_e2",
+      "employeeId": "e2",
+      "date": "2026-11-23",
+      "createdAt": "2026-11-23"
+    },
+    {
+      "id": "lv_2026-11-21_e2",
+      "employeeId": "e2",
+      "date": "2026-11-21",
+      "createdAt": "2026-11-21"
+    },
+    {
+      "id": "lv_2026-12-22_e3",
+      "employeeId": "e3",
+      "date": "2026-12-22",
+      "createdAt": "2026-12-22"
+    },
+    {
+      "id": "lv_2026-12-13_e3",
+      "employeeId": "e3",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13"
+    },
+    {
+      "id": "lv_2026-12-08_e3",
+      "employeeId": "e3",
+      "date": "2026-12-08",
+      "createdAt": "2026-12-08"
+    },
+    {
+      "id": "lv_2026-12-05_e3",
+      "employeeId": "e3",
+      "date": "2026-12-05",
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": "lv_2026-11-16_e3",
+      "employeeId": "e3",
+      "date": "2026-11-16",
+      "createdAt": "2026-11-16"
+    },
+    {
+      "id": "lv_2026-12-18_e4",
+      "employeeId": "e4",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-18"
+    },
+    {
+      "id": "lv_2026-11-18_e4",
+      "employeeId": "e4",
+      "date": "2026-11-18",
+      "createdAt": "2026-11-18"
+    },
+    {
+      "id": "lv_2026-12-20_e5",
+      "employeeId": "e5",
+      "date": "2026-12-20",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": "lv_2026-12-19_e5",
+      "employeeId": "e5",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-19"
+    },
+    {
+      "id": "lv_2026-12-11_e5",
+      "employeeId": "e5",
+      "date": "2026-12-11",
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "lv_2026-12-04_e5",
+      "employeeId": "e5",
+      "date": "2026-12-04",
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": "lv_2026-11-18_e5",
+      "employeeId": "e5",
+      "date": "2026-11-18",
+      "createdAt": "2026-11-18"
+    },
+    {
+      "id": "lv_2026-11-16_e5",
+      "employeeId": "e5",
+      "date": "2026-11-16",
+      "createdAt": "2026-11-16"
+    },
+    {
+      "id": "lv_2026-11-11_e5",
+      "employeeId": "e5",
+      "date": "2026-11-11",
+      "createdAt": "2026-11-11"
+    },
+    {
+      "id": "lv_2026-11-04_e5",
+      "employeeId": "e5",
+      "date": "2026-11-04",
+      "createdAt": "2026-11-04"
+    },
+    {
+      "id": "lv_2026-12-23_e6",
+      "employeeId": "e6",
+      "date": "2026-12-23",
+      "createdAt": "2026-12-23"
+    },
+    {
+      "id": "lv_2026-12-22_e6",
+      "employeeId": "e6",
+      "date": "2026-12-22",
+      "createdAt": "2026-12-22"
+    },
+    {
+      "id": "lv_2026-12-13_e6",
+      "employeeId": "e6",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13"
+    },
+    {
+      "id": "lv_2026-11-20_e6",
+      "employeeId": "e6",
+      "date": "2026-11-20",
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "lv_2026-11-11_e6",
+      "employeeId": "e6",
+      "date": "2026-11-11",
+      "createdAt": "2026-11-11"
+    },
+    {
+      "id": "lv_2026-11-07_e6",
+      "employeeId": "e6",
+      "date": "2026-11-07",
+      "createdAt": "2026-11-07"
+    },
+    {
+      "id": "lv_2026-12-14_e7",
+      "employeeId": "e7",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": "lv_2026-11-27_e7",
+      "employeeId": "e7",
+      "date": "2026-11-27",
+      "createdAt": "2026-11-27"
+    },
+    {
+      "id": "lv_2026-11-07_e7",
+      "employeeId": "e7",
+      "date": "2026-11-07",
+      "createdAt": "2026-11-07"
+    },
+    {
+      "id": "lv_2026-12-14_e8",
+      "employeeId": "e8",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14"
+    },
+    {
+      "id": "lv_2026-12-10_e8",
+      "employeeId": "e8",
+      "date": "2026-12-10",
+      "createdAt": "2026-12-10"
+    },
+    {
+      "id": "lv_2026-11-29_e8",
+      "employeeId": "e8",
+      "date": "2026-11-29",
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "lv_2026-11-14_e8",
+      "employeeId": "e8",
+      "date": "2026-11-14",
+      "createdAt": "2026-11-14"
+    },
+    {
+      "id": "lv_2026-11-12_e8",
+      "employeeId": "e8",
+      "date": "2026-11-12",
+      "createdAt": "2026-11-12"
+    },
+    {
+      "id": "lv_2026-11-04_e8",
+      "employeeId": "e8",
+      "date": "2026-11-04",
+      "createdAt": "2026-11-04"
+    },
+    {
+      "id": "lv_2026-12-20_e9",
+      "employeeId": "e9",
+      "date": "2026-12-20",
+      "createdAt": "2026-12-20"
+    },
+    {
+      "id": "lv_2026-12-02_e9",
+      "employeeId": "e9",
+      "date": "2026-12-02",
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": "lv_2026-11-14_e9",
+      "employeeId": "e9",
+      "date": "2026-11-14",
+      "createdAt": "2026-11-14"
+    },
+    {
+      "id": "lv_2026-11-12_e9",
+      "employeeId": "e9",
+      "date": "2026-11-12",
+      "createdAt": "2026-11-12"
+    },
+    {
+      "id": "lv_2026-12-16_e10",
+      "employeeId": "e10",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "id": "lv_2026-12-11_e10",
+      "employeeId": "e10",
+      "date": "2026-12-11",
+      "createdAt": "2026-12-11"
+    },
+    {
+      "id": "lv_2026-12-07_e10",
+      "employeeId": "e10",
+      "date": "2026-12-07",
+      "createdAt": "2026-12-07"
+    },
+    {
+      "id": "lv_2026-12-06_e10",
+      "employeeId": "e10",
+      "date": "2026-12-06",
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": "lv_2026-11-29_e10",
+      "employeeId": "e10",
+      "date": "2026-11-29",
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": "lv_2026-11-25_e10",
+      "employeeId": "e10",
+      "date": "2026-11-25",
+      "createdAt": "2026-11-25"
+    },
+    {
+      "id": "lv_2026-11-23_e10",
+      "employeeId": "e10",
+      "date": "2026-11-23",
+      "createdAt": "2026-11-23"
+    },
+    {
+      "id": "lv_2026-11-20_e10",
+      "employeeId": "e10",
+      "date": "2026-11-20",
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": "lv_2026-11-12_e10",
+      "employeeId": "e10",
+      "date": "2026-11-12",
+      "createdAt": "2026-11-12"
+    },
+    {
+      "id": "lv_2026-11-11_e10",
+      "employeeId": "e10",
+      "date": "2026-11-11",
+      "createdAt": "2026-11-11"
+    },
+    {
+      "id": "lv_2026-11-07_e10",
+      "employeeId": "e10",
+      "date": "2026-11-07",
+      "createdAt": "2026-11-07"
+    },
+    {
+      "id": "lv_2026-11-05_e10",
+      "employeeId": "e10",
+      "date": "2026-11-05",
+      "createdAt": "2026-11-05"
+    }
+  ],
+  "payouts": [
+    {
+      "id": "p1",
+      "employeeId": "e1",
+      "from": "2026-11-04",
+      "to": "2026-11-21",
+      "createdAt": "2026-12-07",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-04_e1",
+        "2026-11-05_e1",
+        "2026-11-08_e1",
+        "2026-11-09_e1",
+        "2026-11-10_e1",
+        "2026-11-12_e1",
+        "2026-11-13_e1",
+        "2026-11-15_e1",
+        "2026-11-21_e1"
+      ],
+      "days": 9,
+      "wages": 10800,
+      "allowances": 0,
+      "ot": 250,
+      "total": 11050,
+      "due": 11050,
+      "amount": 12550,
+      "carry": -1500
+    },
+    {
+      "id": "p2",
+      "employeeId": "e1",
+      "from": "2026-11-25",
+      "to": "2026-11-26",
+      "createdAt": "2026-12-05",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-25_e1",
+        "2026-11-26_e1"
+      ],
+      "days": 2,
+      "wages": 2400,
+      "allowances": 0,
+      "ot": 0,
+      "total": 2400,
+      "due": 900,
+      "amount": 1400,
+      "carry": -500
+    },
+    {
+      "id": "p3",
+      "employeeId": "e2",
+      "from": "2026-11-04",
+      "to": "2026-11-09",
+      "createdAt": "2026-12-12",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-04_e2",
+        "2026-11-05_e2",
+        "2026-11-06_e2",
+        "2026-11-08_e2",
+        "2026-11-09_e2"
+      ],
+      "days": 5,
+      "wages": 2000,
+      "allowances": 76.5,
+      "ot": 125,
+      "total": 2201.5,
+      "due": 2201.5,
+      "amount": 2701.5,
+      "carry": -500
+    },
+    {
+      "id": "p4",
+      "employeeId": "e4",
+      "from": "2026-11-04",
+      "to": "2026-11-04",
+      "createdAt": "2026-12-09",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-04_e4"
+      ],
+      "days": 1,
+      "wages": 450,
+      "allowances": 150,
+      "ot": 0,
+      "total": 600,
+      "due": 600,
+      "amount": 600,
+      "carry": 0
+    },
+    {
+      "id": "p5",
+      "employeeId": "e7",
+      "from": "2026-12-20",
+      "to": "2026-12-20",
+      "createdAt": "2026-12-20",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [],
+      "days": 0,
+      "wages": 0,
+      "allowances": 0,
+      "ot": 0,
+      "total": 0,
+      "due": 0,
+      "amount": 0,
+      "carry": 0
+    },
+    {
+      "id": "p6",
+      "employeeId": "e7",
+      "from": "2026-11-04",
+      "to": "2026-11-21",
+      "createdAt": "2026-12-09",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-04_e7",
+        "2026-11-06_e7",
+        "2026-11-08_e7",
+        "2026-11-09_e7",
+        "2026-11-10_e7",
+        "2026-11-12_e7",
+        "2026-11-13_e7",
+        "2026-11-15_e7",
+        "2026-11-16_e7",
+        "2026-11-17_e7",
+        "2026-11-19_e7",
+        "2026-11-20_e7",
+        "2026-11-21_e7"
+      ],
+      "days": 13,
+      "wages": 10400,
+      "allowances": 781.49,
+      "ot": 875,
+      "total": 12056.49,
+      "due": 12056.49,
+      "amount": 0,
+      "carry": 12056.49
+    },
+    {
+      "id": "p7",
+      "employeeId": "e8",
+      "from": "2026-11-06",
+      "to": "2026-11-20",
+      "createdAt": "2026-12-07",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-06_e8",
+        "2026-11-07_e8",
+        "2026-11-08_e8",
+        "2026-11-09_e8",
+        "2026-11-11_e8",
+        "2026-11-13_e8",
+        "2026-11-15_e8",
+        "2026-11-16_e8",
+        "2026-11-17_e8",
+        "2026-11-18_e8",
+        "2026-11-20_e8"
+      ],
+      "days": 11,
+      "wages": 9350,
+      "allowances": 689.99,
+      "ot": 1190.62,
+      "total": 11230.61,
+      "due": 11230.61,
+      "amount": 2807.65,
+      "carry": 8422.96
+    },
+    {
+      "id": "p8",
+      "employeeId": "e8",
+      "from": "2026-11-22",
+      "to": "2026-12-06",
+      "createdAt": "2026-12-14",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-22_e8",
+        "2026-11-25_e8",
+        "2026-11-26_e8",
+        "2026-11-27_e8",
+        "2026-11-30_e8",
+        "2026-12-01_e8",
+        "2026-12-02_e8",
+        "2026-12-06_e8"
+      ],
+      "days": 8,
+      "wages": 6800,
+      "allowances": 437.5,
+      "ot": 312.5,
+      "total": 7550,
+      "due": 15972.96,
+      "amount": 15972.96,
+      "carry": 0
+    },
+    {
+      "id": "p9",
+      "employeeId": "e8",
+      "from": "2026-12-05",
+      "to": "2026-12-05",
+      "createdAt": "2026-12-02",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-12-05_e8"
+      ],
+      "days": 1,
+      "wages": 850,
+      "allowances": 100,
+      "ot": 106.25,
+      "total": 1056.25,
+      "due": 1056.25,
+      "amount": 1056.25,
+      "carry": 0
+    },
+    {
+      "id": "p10",
+      "employeeId": "e9",
+      "from": "2026-11-04",
+      "to": "2026-11-06",
+      "createdAt": "2026-12-06",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-04_e9",
+        "2026-11-05_e9",
+        "2026-11-06_e9"
+      ],
+      "days": 3,
+      "wages": 999.99,
+      "allowances": 51,
+      "ot": 0,
+      "total": 1050.99,
+      "due": 1050.99,
+      "amount": 1050.99,
+      "carry": 0
+    },
+    {
+      "id": "p11",
+      "employeeId": "e9",
+      "from": "2026-11-09",
+      "to": "2026-12-05",
+      "createdAt": "2026-12-11",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-09_e9",
+        "2026-11-10_e9",
+        "2026-11-11_e9",
+        "2026-11-13_e9",
+        "2026-11-15_e9",
+        "2026-11-16_e9",
+        "2026-11-18_e9",
+        "2026-11-22_e9",
+        "2026-11-23_e9",
+        "2026-11-24_e9",
+        "2026-11-27_e9",
+        "2026-11-29_e9",
+        "2026-12-03_e9",
+        "2026-12-05_e9"
+      ],
+      "days": 14,
+      "wages": 4666.62,
+      "allowances": 1071.99,
+      "ot": 613.5,
+      "total": 6352.11,
+      "due": 6352.11,
+      "amount": 1588.03,
+      "carry": 4764.08
+    },
+    {
+      "id": "p12",
+      "employeeId": "e10",
+      "from": "2026-11-04",
+      "to": "2026-11-27",
+      "createdAt": "2026-12-10",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-04_e10",
+        "2026-11-06_e10",
+        "2026-11-08_e10",
+        "2026-11-09_e10",
+        "2026-11-10_e10",
+        "2026-11-13_e10",
+        "2026-11-14_e10",
+        "2026-11-15_e10",
+        "2026-11-16_e10",
+        "2026-11-17_e10",
+        "2026-11-19_e10",
+        "2026-11-21_e10",
+        "2026-11-27_e10"
+      ],
+      "days": 13,
+      "wages": 15600,
+      "allowances": 615,
+      "ot": 1733.38,
+      "total": 17948.38,
+      "due": 17948.38,
+      "amount": 17948.38,
+      "carry": 0
+    },
+    {
+      "id": "p13",
+      "employeeId": "e10",
+      "from": "2026-12-01",
+      "to": "2026-12-01",
+      "createdAt": "2026-12-06",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-12-01_e10"
+      ],
+      "days": 1,
+      "wages": 1200,
+      "allowances": 0,
+      "ot": 1206,
+      "total": 2406,
+      "due": 2406,
+      "amount": 0,
+      "carry": 2406
+    },
+    {
+      "id": "p14",
+      "employeeId": "e10",
+      "from": "2026-11-30",
+      "to": "2026-12-19",
+      "createdAt": "2026-12-11",
+      "siteIds": [],
+      "filterNote": "All sites",
+      "attendanceIds": [
+        "2026-11-30_e10",
+        "2026-12-05_e10",
+        "2026-12-10_e10",
+        "2026-12-18_e10",
+        "2026-12-19_e10"
+      ],
+      "days": 5,
+      "wages": 6000,
+      "allowances": 0,
+      "ot": 489.94,
+      "total": 6489.94,
+      "due": 8895.94,
+      "amount": 8895.94,
+      "carry": 0
+    },
+    {
+      "id": "old1",
+      "employeeId": "e1",
+      "from": "2026-11-01",
+      "to": "2026-11-03",
+      "createdAt": "2026-11-03",
+      "siteIds": [],
+      "filterNote": "",
+      "attendanceIds": [],
+      "days": 0,
+      "wages": 0,
+      "allowances": 0,
+      "ot": 0,
+      "total": 1500,
+      "due": 1500,
+      "amount": 1500,
+      "carry": 0
+    },
+    {
+      "id": "old2",
+      "employeeId": "e2",
+      "from": "2026-11-01",
+      "to": "2026-11-03",
+      "createdAt": "2026-11-03",
+      "siteIds": [],
+      "filterNote": "",
+      "attendanceIds": [],
+      "days": 0,
+      "wages": 0,
+      "allowances": 0,
+      "ot": 0,
+      "total": 100,
+      "due": 100,
+      "amount": 40,
+      "carry": 60
+    }
+  ],
+  "expenses": [
+    {
+      "id": "x1",
+      "siteId": "s3",
+      "category": "other",
+      "amount": 4500.75,
+      "date": "2026-11-09",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x2",
+      "siteId": "s1",
+      "category": "material",
+      "amount": 3000,
+      "date": "2026-11-17",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x3",
+      "siteId": "s3",
+      "category": "other",
+      "amount": 99.5,
+      "date": "2026-12-01",
+      "note": "cement bags",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x4",
+      "siteId": "s3",
+      "category": "other",
+      "amount": 25000,
+      "date": "2026-11-10",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "Kerala Steel",
+      "payMode": "credit"
+    },
+    {
+      "id": "x5",
+      "siteId": null,
+      "category": "utility",
+      "amount": 500,
+      "date": "2026-12-08",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "City Sand",
+      "payMode": "credit"
+    },
+    {
+      "id": "x6",
+      "siteId": "s2",
+      "category": "utility",
+      "amount": 25000,
+      "date": "2026-11-08",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "Kerala Steel",
+      "payMode": "credit"
+    },
+    {
+      "id": "x7",
+      "siteId": "s2",
+      "category": "material",
+      "amount": 1200,
+      "date": "2026-11-27",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x8",
+      "siteId": null,
+      "category": "material",
+      "amount": 25000,
+      "date": "2026-11-09",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x9",
+      "siteId": "s4",
+      "category": "vehicle",
+      "amount": 500,
+      "date": "2026-11-17",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "Nair Hardware",
+      "payMode": "credit"
+    },
+    {
+      "id": "x10",
+      "siteId": null,
+      "category": "material",
+      "amount": 4500.75,
+      "date": "2026-11-18",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x11",
+      "siteId": "gone1",
+      "category": "utility",
+      "amount": 3000,
+      "date": "2026-11-21",
+      "note": "",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x12",
+      "siteId": "s6",
+      "category": "rent",
+      "amount": 99.5,
+      "date": "2026-11-29",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x13",
+      "siteId": "s7",
+      "category": "utility",
+      "amount": 1200,
+      "date": "2026-11-28",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x14",
+      "siteId": "gone1",
+      "category": "other",
+      "amount": 500,
+      "date": "2026-11-22",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "payMode": "credit"
+    },
+    {
+      "id": "x15",
+      "siteId": "s1",
+      "category": "rent",
+      "amount": 12000,
+      "date": "2026-11-27",
+      "note": "",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x16",
+      "siteId": null,
+      "category": "rent",
+      "amount": 1200,
+      "date": "2026-12-17",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "City Sand",
+      "payMode": "credit"
+    },
+    {
+      "id": "x17",
+      "siteId": "s6",
+      "category": "other",
+      "amount": 3000,
+      "date": "2026-12-19",
+      "note": "",
+      "billable": false,
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "payMode": "credit"
+    },
+    {
+      "id": "x18",
+      "siteId": "s1",
+      "category": "vehicle",
+      "amount": 4500.75,
+      "date": "2026-11-28",
+      "note": "",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x19",
+      "siteId": "gone1",
+      "category": "material",
+      "amount": 3000,
+      "date": "2026-12-20",
+      "note": "cement bags",
+      "billable": true,
+      "supplier": "Ahmed Cements",
+      "payMode": "cash"
+    },
+    {
+      "id": "x20",
+      "siteId": "s3",
+      "category": "utility",
+      "amount": 4500.75,
+      "date": "2026-12-03",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x21",
+      "siteId": "s3",
+      "category": "vehicle",
+      "amount": 12000,
+      "date": "2026-12-17",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "City Sand",
+      "payMode": "credit"
+    },
+    {
+      "id": "x22",
+      "siteId": null,
+      "category": "vehicle",
+      "amount": 500,
+      "date": "2026-11-12",
+      "note": "",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x23",
+      "siteId": "gone1",
+      "category": "other",
+      "amount": 4500.75,
+      "date": "2026-12-13",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x24",
+      "siteId": "s1",
+      "category": "vehicle",
+      "amount": 25000,
+      "date": "2026-11-10",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "Ahmed Cements",
+      "payMode": "cash"
+    },
+    {
+      "id": "x25",
+      "siteId": "s6",
+      "category": "material",
+      "amount": 12000,
+      "date": "2026-11-01",
+      "note": "cement bags",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x26",
+      "siteId": "s1",
+      "category": "other",
+      "amount": 500,
+      "date": "2026-12-12",
+      "note": "",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x27",
+      "siteId": "s4",
+      "category": "material",
+      "amount": 12000,
+      "date": "2026-11-03",
+      "note": "",
+      "billable": true,
+      "supplier": "City Sand",
+      "payMode": "credit"
+    },
+    {
+      "id": "x28",
+      "siteId": "s4",
+      "category": "utility",
+      "amount": 500,
+      "date": "2026-11-28",
+      "note": "",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x29",
+      "siteId": "s5",
+      "category": "other",
+      "amount": 25000,
+      "date": "2026-12-09",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "Kerala Steel",
+      "payMode": "credit"
+    },
+    {
+      "id": "x30",
+      "siteId": null,
+      "category": "utility",
+      "amount": 3000,
+      "date": "2026-11-25",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "City Sand",
+      "payMode": "cash"
+    },
+    {
+      "id": "x31",
+      "siteId": null,
+      "category": "material",
+      "amount": 25000,
+      "date": "2026-12-20",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "City Sand",
+      "payMode": "cash"
+    },
+    {
+      "id": "x32",
+      "siteId": "gone1",
+      "category": "material",
+      "amount": 500,
+      "date": "2026-12-16",
+      "note": "",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x33",
+      "siteId": "s5",
+      "category": "utility",
+      "amount": 1200,
+      "date": "2026-11-29",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x34",
+      "siteId": "s5",
+      "category": "rent",
+      "amount": 4500.75,
+      "date": "2026-11-24",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "City Sand",
+      "payMode": "credit"
+    },
+    {
+      "id": "x35",
+      "siteId": "s7",
+      "category": "vehicle",
+      "amount": 12000,
+      "date": "2026-11-21",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "Kerala Steel",
+      "payMode": "cash"
+    },
+    {
+      "id": "x36",
+      "siteId": "s3",
+      "category": "material",
+      "amount": 1200,
+      "date": "2026-11-26",
+      "note": "",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x37",
+      "siteId": "s5",
+      "category": "material",
+      "amount": 3000,
+      "date": "2026-12-03",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "Ahmed Cements",
+      "payMode": "cash"
+    },
+    {
+      "id": "x38",
+      "siteId": "s1",
+      "category": "material",
+      "amount": 500,
+      "date": "2026-11-04",
+      "note": "",
+      "billable": false,
+      "supplier": "Kerala Steel",
+      "payMode": "credit"
+    },
+    {
+      "id": "x39",
+      "siteId": "s2",
+      "category": "rent",
+      "amount": 12000,
+      "date": "2026-11-02",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "Nair Hardware",
+      "payMode": "cash"
+    },
+    {
+      "id": "x40",
+      "siteId": "s1",
+      "category": "utility",
+      "amount": 4500.75,
+      "date": "2026-12-01",
+      "note": "cement bags",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x41",
+      "siteId": "s1",
+      "category": "rent",
+      "amount": 1200,
+      "date": "2026-11-06",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x42",
+      "siteId": null,
+      "category": "material",
+      "amount": 500,
+      "date": "2026-12-18",
+      "note": "cement bags",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x43",
+      "siteId": null,
+      "category": "material",
+      "amount": 12000,
+      "date": "2026-11-28",
+      "note": "",
+      "billable": true,
+      "supplier": "Nair Hardware",
+      "payMode": "credit"
+    },
+    {
+      "id": "x44",
+      "siteId": "s2",
+      "category": "material",
+      "amount": 1200,
+      "date": "2026-12-06",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x45",
+      "siteId": "s5",
+      "category": "utility",
+      "amount": 500,
+      "date": "2026-11-09",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x46",
+      "siteId": "s7",
+      "category": "other",
+      "amount": 500,
+      "date": "2026-12-18",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "Ahmed Cements",
+      "payMode": "cash"
+    },
+    {
+      "id": "x47",
+      "siteId": "s3",
+      "category": "vehicle",
+      "amount": 25000,
+      "date": "2026-12-08",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "payMode": "cash"
+    },
+    {
+      "id": "x48",
+      "siteId": "s5",
+      "category": "material",
+      "amount": 500,
+      "date": "2026-11-09",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "Kerala Steel",
+      "payMode": "credit"
+    },
+    {
+      "id": "x49",
+      "siteId": "s5",
+      "category": "material",
+      "amount": 500,
+      "date": "2026-11-09",
+      "note": "fuel",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x50",
+      "siteId": "s4",
+      "category": "other",
+      "amount": 99.5,
+      "date": "2026-12-17",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "payMode": "credit"
+    },
+    {
+      "id": "x51",
+      "siteId": "s7",
+      "category": "material",
+      "amount": 99.5,
+      "date": "2026-11-03",
+      "note": "",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x52",
+      "siteId": "s7",
+      "category": "other",
+      "amount": 99.5,
+      "date": "2026-12-09",
+      "note": "cement bags",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x53",
+      "siteId": null,
+      "category": "material",
+      "amount": 12000,
+      "date": "2026-12-16",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "Kerala Steel",
+      "payMode": "cash"
+    },
+    {
+      "id": "x54",
+      "siteId": "s2",
+      "category": "material",
+      "amount": 500,
+      "date": "2026-11-20",
+      "note": "",
+      "billable": false,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "x55",
+      "siteId": "s6",
+      "category": "rent",
+      "amount": 3000,
+      "date": "2026-12-05",
+      "note": "cement bags",
+      "billable": true,
+      "supplier": "Nair Hardware",
+      "payMode": "cash"
+    },
+    {
+      "id": "x56",
+      "siteId": "s2",
+      "category": "material",
+      "amount": 4500.75,
+      "date": "2026-11-26",
+      "note": "fuel",
+      "billable": true,
+      "supplier": "",
+      "payMode": "cash"
+    },
+    {
+      "id": "xs",
+      "siteId": null,
+      "category": "other",
+      "amount": 1500,
+      "date": "2026-12-05",
+      "note": "",
+      "billable": false,
+      "supplier": "Padded Name",
+      "payMode": "credit"
+    }
+  ],
+  "supplierPayments": [
+    {
+      "id": "sp1",
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "amount": 5000,
+      "date": "2026-12-01",
+      "note": "cheque"
+    },
+    {
+      "id": "sp2",
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "amount": 750.5,
+      "date": "2026-12-17",
+      "note": "cheque"
+    },
+    {
+      "id": "sp3",
+      "supplier": "City Sand",
+      "amount": 750.5,
+      "date": "2026-12-19",
+      "note": ""
+    },
+    {
+      "id": "sp4",
+      "supplier": "Nair Hardware",
+      "amount": 750.5,
+      "date": "2026-11-06",
+      "note": ""
+    },
+    {
+      "id": "sp5",
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "amount": 1000,
+      "date": "2026-11-12",
+      "note": "cheque"
+    },
+    {
+      "id": "sp6",
+      "supplier": "City Sand",
+      "amount": 5000,
+      "date": "2026-11-17",
+      "note": "cheque"
+    },
+    {
+      "id": "sp7",
+      "supplier": "Ahmed Cements",
+      "amount": 1000,
+      "date": "2026-11-18",
+      "note": ""
+    },
+    {
+      "id": "sp8",
+      "supplier": "Ahmed Cements",
+      "amount": 20000,
+      "date": "2026-12-01",
+      "note": "cheque"
+    },
+    {
+      "id": "sp9",
+      "supplier": "ഗ്രീൻ പെയിന്റ്സ്",
+      "amount": 750.5,
+      "date": "2026-12-01",
+      "note": "cheque"
+    },
+    {
+      "id": "sp10",
+      "supplier": "Kerala Steel",
+      "amount": 5000,
+      "date": "2026-11-11",
+      "note": "cheque"
+    }
+  ],
+  "estimates": [
+    {
+      "id": "q1",
+      "siteId": "s3",
+      "no": "MANUAL-1",
+      "title": "Quotation",
+      "date": "2026-12-19",
+      "preparedBy": "Contractor",
+      "phone": "",
+      "clientName": "Client",
+      "clientPhone": "",
+      "notes": "",
+      "materials": [],
+      "contractItems": [
+        {
+          "kind": "labour",
+          "name": "Tiling",
+          "qty": 2,
+          "amount": 1234.5
+        },
+        {
+          "kind": "work",
+          "name": "Tiling",
+          "qty": 5,
+          "amount": 5000
+        },
+        {
+          "kind": "work",
+          "name": "Plastering",
+          "qty": 2,
+          "amount": 5000
+        }
+      ],
+      "contractLump": null,
+      "createdAt": "2026-11-27"
+    },
+    {
+      "id": "q2",
+      "siteId": "s5",
+      "no": "",
+      "title": "",
+      "date": "2026-12-18",
+      "preparedBy": "Contractor",
+      "phone": "",
+      "clientName": "Client",
+      "clientPhone": "",
+      "notes": "Valid 15 days\nGST extra",
+      "materials": [
+        {
+          "name": "Bricks",
+          "qty": 3,
+          "unit": "bag",
+          "rate": 55.5
+        },
+        {
+          "name": "Sand",
+          "qty": 100,
+          "unit": "nos",
+          "rate": 55.5
+        },
+        {
+          "name": "Bricks",
+          "qty": 2.5,
+          "unit": "bag",
+          "rate": 400
+        },
+        {
+          "name": "Sand",
+          "qty": 100,
+          "unit": "bag",
+          "rate": 400
+        }
+      ],
+      "contractItems": [
+        {
+          "kind": "labour",
+          "name": "Tiling",
+          "qty": 5,
+          "amount": 5000
+        },
+        {
+          "kind": "other",
+          "name": "Tiling",
+          "qty": null,
+          "amount": 1234.5
+        }
+      ],
+      "contractLump": null,
+      "createdAt": "2026-12-15"
+    },
+    {
+      "id": "q3",
+      "siteId": "s6",
+      "no": "MANUAL-1",
+      "title": "",
+      "date": "2026-11-30",
+      "preparedBy": "Contractor",
+      "phone": "",
+      "clientName": "Client",
+      "clientPhone": "",
+      "notes": "",
+      "materials": [
+        {
+          "name": "Cement",
+          "qty": 10,
+          "unit": "weird",
+          "rate": 7
+        }
+      ],
+      "contractItems": [
+        {
+          "kind": "work",
+          "name": "Tiling",
+          "qty": null,
+          "amount": null
+        },
+        {
+          "kind": "labour",
+          "name": "Labour",
+          "qty": 2,
+          "amount": 1234.5
+        },
+        {
+          "kind": "work",
+          "name": "Plastering",
+          "qty": 5,
+          "amount": 5000
+        },
+        {
+          "kind": "other",
+          "name": "Labour",
+          "qty": 5,
+          "amount": 1234.5
+        }
+      ],
+      "contractLump": 25000.5,
+      "createdAt": "2026-11-25"
+    },
+    {
+      "id": "q4",
+      "siteId": "s2",
+      "no": "MANUAL-1",
+      "title": "",
+      "date": "2026-12-10",
+      "preparedBy": "Contractor",
+      "phone": "",
+      "clientName": "Client",
+      "clientPhone": "",
+      "notes": "",
+      "materials": [
+        {
+          "name": "Paint",
+          "qty": null,
+          "unit": "bag",
+          "rate": 7
+        },
+        {
+          "name": "Cement",
+          "qty": null,
+          "unit": "nos",
+          "rate": null
+        }
+      ],
+      "contractItems": [
+        {
+          "kind": "labour",
+          "name": "Labour",
+          "qty": 2,
+          "amount": 5000
+        }
+      ],
+      "contractLump": 8000,
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": "q5",
+      "siteId": "s5",
+      "no": "MANUAL-1",
+      "title": "Quotation",
+      "date": "2026-11-23",
+      "preparedBy": "Contractor",
+      "phone": "",
+      "clientName": "Client",
+      "clientPhone": "",
+      "notes": "Valid 15 days\nGST extra",
+      "materials": [
+        {
+          "name": "Paint",
+          "qty": 3,
+          "unit": "kg",
+          "rate": null
+        },
+        {
+          "name": "Bricks",
+          "qty": null,
+          "unit": "bag",
+          "rate": 400
+        },
+        {
+          "name": "Sand",
+          "qty": 2.5,
+          "unit": "nos",
+          "rate": null
+        },
+        {
+          "name": "Sand",
+          "qty": 100,
+          "unit": "weird",
+          "rate": 55.5
+        },
+        {
+          "name": "Cement",
+          "qty": 2.5,
+          "unit": "kg",
+          "rate": 7
+        }
+      ],
+      "contractItems": [
+        {
+          "kind": "other",
+          "name": "Labour",
+          "qty": 2,
+          "amount": null
+        }
+      ],
+      "contractLump": null,
+      "createdAt": "2026-12-08"
+    }
+  ]
+}
