@@ -19,11 +19,13 @@ import '../../../core/widgets/staggered_list.dart';
 import '../../../data/repositories/sitepay_repository.dart';
 import '../../../data/models/site.dart';
 import '../../../domain/filters.dart';
+import '../../../domain/lists.dart';
 import '../viewmodel/attendance_bloc.dart';
 import '../widgets/att_row.dart';
 import '../widgets/att_sheets.dart';
 import 'add_attendance_sheet.dart';
 import 'calendar_view.dart';
+import 'history_view.dart';
 
 /// Attendance tab. Deep links: `/attendance?date=YYYY-MM-DD&site=<id>&view=cal`.
 class AttendancePage extends StatelessWidget {
@@ -103,13 +105,21 @@ class _Body extends StatelessWidget {
                 children: [
                   SegmentedPills<String>(
                     semanticLabel: context.t('Attendance'),
-                    value: day ? 'day' : 'cal',
+                    value: switch (st.view) {
+                      AttView.day => 'day',
+                      AttView.calendar => 'cal',
+                      AttView.history => 'hist',
+                    },
                     expand: true,
-                    options: [('day', context.t('Day')), ('cal', context.t('Calendar'))],
+                    options: [('day', context.t('Day')), ('cal', context.t('Calendar')), ('hist', context.t('History'))],
                     onChanged: (v) => bloc.add(AttViewChanged(v)),
                   ),
                   const SizedBox(height: Space.lg),
-                  if (day) ..._dayChildren(context, st, bloc) else const CalendarView(),
+                  ...switch (st.view) {
+                    AttView.day => _dayChildren(context, st, bloc),
+                    AttView.calendar => const [CalendarView()],
+                    AttView.history => const [AttHistoryView()],
+                  },
                 ],
               );
             },
@@ -139,7 +149,8 @@ class _Body extends StatelessWidget {
     final showOpts = [('all', context.t('All')), ('unmarked', context.t('Unmarked')), ('present', context.t('Present')), ('absent', context.t('Absent'))];
     final showCur = showOpts.firstWhere((o) => o.$1 == f.show, orElse: () => showOpts.first).$2;
     final recMarkedStyle = tt.bodySmall;
-    final list = st.day.emps;
+    final list = st.openDay.emps;
+    void openHistory() => bloc.add(const AttViewChanged('hist'));
     return [
       Row(
         children: [
@@ -206,7 +217,7 @@ class _Body extends StatelessWidget {
         ],
       ),
       const SizedBox(height: Space.sm),
-      Text(context.t('{n} of {total} shown', {'n': list.length, 'total': st.day.allEmps.length}), style: recMarkedStyle?.copyWith(color: c.muted)),
+      Text(context.t('{n} of {total} shown', {'n': list.length, 'total': st.openDay.allEmps.length}), style: recMarkedStyle?.copyWith(color: c.muted)),
       const SizedBox(height: Space.md),
       AppDropdown<String>(
         label: context.t('Site for new ticks'),
@@ -215,14 +226,32 @@ class _Body extends StatelessWidget {
         onChanged: (v) => bloc.add(AttTopSiteChanged(v ?? '')),
       ),
       const SizedBox(height: Space.md),
-      _Stats(st: st),
+      _Stats(day: st.openDay),
       const SizedBox(height: Space.lg),
+      // someone is missing from the list because they are paid: say where they went
+      if (st.nPaidDay > 0 && st.openDay.allEmps.isNotEmpty)
+        Align(
+          alignment: AlignmentDirectional.centerStart,
+          child: TextButton.icon(
+            key: const ValueKey('att-paid-note'),
+            onPressed: openHistory,
+            icon: const Icon(Icons.history_rounded, size: 18),
+            label: Text(context.t('{n} paid, see History', {'n': st.nPaidDay})),
+          ),
+        ),
       if (st.day.allEmps.isEmpty)
         EmptyState(
           icon: Icons.groups_rounded,
           message: st.app.employees.isNotEmpty ? context.t('All staff are inactive.') : context.t('Add your staff first.'),
           actionLabel: context.t('Go to Staff'),
           onAction: () => context.go(Routes.staff),
+        )
+      else if (st.openDay.allEmps.isEmpty)
+        EmptyState(
+          icon: Icons.task_alt_rounded,
+          message: context.t('Everyone marked on this day is paid.'),
+          actionLabel: context.t('See History'),
+          onAction: openHistory,
         )
       else if (list.isEmpty)
         EmptyState(
@@ -276,8 +305,8 @@ class _StepButton extends StatelessWidget {
 }
 
 class _Stats extends StatelessWidget {
-  const _Stats({required this.st});
-  final AttendanceState st;
+  const _Stats({required this.day});
+  final AttendanceDayView day;
 
   @override
   Widget build(BuildContext context) {
@@ -314,8 +343,8 @@ class _Stats extends StatelessWidget {
                 context.t('Present'),
                 Row(
                   children: [
-                    count(st.day.recs.length, c.text),
-                    Text(' / ${st.day.activeCount}', style: big.copyWith(color: c.text)),
+                    count(day.recs.length, c.text),
+                    Text(' / ${day.activeCount}', style: big.copyWith(color: c.text)),
                   ],
                 ),
                 key: const ValueKey('att-stat-present'),
@@ -323,7 +352,7 @@ class _Stats extends StatelessWidget {
               const SizedBox(width: Space.md),
               box(
                 context.t('Day total'),
-                AnimatedCount(value: st.day.dayTotal, format: AnimatedCount.money, duration: Motion.slow, style: big),
+                AnimatedCount(value: day.dayTotal, format: AnimatedCount.money, duration: Motion.slow, style: big),
                 key: const ValueKey('att-stat-total'),
               ),
             ],
@@ -334,9 +363,9 @@ class _Stats extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              box(context.t('Absent'), count(st.day.nAbsent, c.danger), key: const ValueKey('att-stat-absent')),
+              box(context.t('Absent'), count(day.nAbsent, c.danger), key: const ValueKey('att-stat-absent')),
               const SizedBox(width: Space.md),
-              box(context.t('Unmarked'), count(st.day.nUnmarked, c.amber), key: const ValueKey('att-stat-unmarked')),
+              box(context.t('Unmarked'), count(day.nUnmarked, c.amber), key: const ValueKey('att-stat-unmarked')),
             ],
           ),
         ),

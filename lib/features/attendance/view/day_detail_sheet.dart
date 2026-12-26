@@ -35,7 +35,8 @@ class DayDetailBody extends StatelessWidget {
     final c = context.sp;
     final tt = Theme.of(context).textTheme;
     if (d.groups.isEmpty && d.absent.isEmpty) {
-      return EmptyState(icon: Icons.event_busy_rounded, message: context.t('No one is marked on this day.'), compact: true);
+      final anyPaid = dayDetail(st.app, date, st.calFilters.copyWith(status: 'paid')).groups.isNotEmpty;
+      return EmptyState(icon: Icons.event_busy_rounded, message: anyPaid ? context.t('Everyone marked on this day is paid.') : context.t('No one is marked on this day.'), compact: true);
     }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -121,7 +122,7 @@ class _SiteBlock extends StatelessWidget {
                 StatusBadge(context.t(SiteStatus.labelEn[site.effectiveStatus] ?? 'Active'), tone: StatusBadge.toneForSiteStatus(site.effectiveStatus)),
             ],
           ),
-          for (final r in group.recs) _RecLine(st: st, rec: r),
+          for (final r in group.recs) RecLine(st: st, rec: r),
           Padding(
             padding: const EdgeInsets.only(top: Space.sm),
             child: Row(
@@ -180,10 +181,14 @@ class _SiteBlock extends StatelessWidget {
   }
 }
 
-class _RecLine extends StatelessWidget {
-  const _RecLine({required this.st, required this.rec});
+/// One worked day of one person: name, badges, amount and how it adds up.
+class RecLine extends StatelessWidget {
+  const RecLine({super.key, required this.st, required this.rec, this.note});
   final AttendanceState st;
   final AttendanceRecord rec;
+
+  /// Extra line under the breakdown.
+  final String? note;
 
   @override
   Widget build(BuildContext context) {
@@ -217,6 +222,7 @@ class _RecLine extends StatelessWidget {
             ],
           ),
           Text(detail, style: tt.bodySmall?.copyWith(color: c.muted)),
+          if (note != null) Text(note!, style: tt.bodySmall?.copyWith(color: c.muted)),
         ],
       ),
     );

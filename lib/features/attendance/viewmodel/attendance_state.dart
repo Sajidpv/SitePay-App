@@ -20,7 +20,10 @@ class OwnSite extends Equatable {
   List<Object?> get props => [site, top];
 }
 
-enum AttView { day, calendar }
+enum AttView { day, calendar, history }
+
+/// Paid records shown at first and added by each "Show more".
+const int attHistoryPage = 50;
 
 class AttendanceState extends Equatable {
   AttendanceState({
@@ -37,6 +40,8 @@ class AttendanceState extends Equatable {
     this.addingExtra = const {},
     this.confirm,
     this.calInactive = false,
+    this.histQuery = '',
+    this.histLimit = attHistoryPage,
   }) : books = Books(app),
        openSites = app.sites.where((s) => s.isOpen).toList(),
        day = attendanceDay(app, date, filters),
@@ -70,11 +75,27 @@ class AttendanceState extends Equatable {
   /// "Include inactive staff" in the calendar's staff picker.
   final bool calInactive;
 
+  /// Name search and page size of the History view.
+  final String histQuery;
+  final int histLimit;
+
   // ---- derived (functions of the fields above; not part of equality) ------
   final Books books;
   final List<Site> openSites;
+
+  /// Everything marked on the day / in the month, paid or not.
   final AttendanceDayView day;
   final CalendarMonthData calendar;
+
+  /// What the Day and Calendar views show: attendance still to be paid.
+  late final AttendanceDayView openDay = unpaidDay(app, day);
+  late final CalendarMonthData openCalendar = calendarMonth(app, calFilters.copyWith(status: 'unpaid'), calYear, calMonth);
+
+  /// What the History view shows: paid attendance, newest first.
+  late final List<AttendanceRecord> history = paidAttendance(app, q: histQuery);
+
+  /// Paid records on the open day (they are in History, not in the list).
+  int get nPaidDay => day.recs.where((r) => r.isPaid).length;
 
   /// The selector value that is actually shown (a closed site falls back to
   /// "No site").
@@ -109,6 +130,8 @@ class AttendanceState extends Equatable {
     AttConfirm? confirm,
     bool clearConfirm = false,
     bool? calInactive,
+    String? histQuery,
+    int? histLimit,
   }) => AttendanceState(
     app: app ?? this.app,
     view: view ?? this.view,
@@ -123,8 +146,10 @@ class AttendanceState extends Equatable {
     addingExtra: addingExtra ?? this.addingExtra,
     confirm: clearConfirm ? null : (confirm ?? this.confirm),
     calInactive: calInactive ?? this.calInactive,
+    histQuery: histQuery ?? this.histQuery,
+    histLimit: histLimit ?? this.histLimit,
   );
 
   @override
-  List<Object?> get props => [app, view, date, topSite, filters, calFilters, calYear, calMonth, expanded, ownSites, addingExtra, confirm, calInactive];
+  List<Object?> get props => [app, view, date, topSite, filters, calFilters, calYear, calMonth, expanded, ownSites, addingExtra, confirm, calInactive, histQuery, histLimit];
 }

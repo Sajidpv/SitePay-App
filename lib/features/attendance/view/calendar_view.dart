@@ -19,7 +19,8 @@ import 'day_detail_sheet.dart';
 const List<String> _wdEn = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const List<String> _wdMl = ['ഞായർ', 'തിങ്കൾ', 'ചൊവ്വ', 'ബുധൻ', 'വ്യാഴം', 'വെള്ളി', 'ശനി'];
 
-/// Month grid of who worked which day (web `CalendarView`).
+/// Month grid of who worked which day (web `CalendarView`), attendance still
+/// to be paid only.
 class CalendarView extends StatelessWidget {
   const CalendarView({super.key});
 
@@ -30,7 +31,7 @@ class CalendarView extends StatelessWidget {
     final c = context.sp;
     final tt = Theme.of(context).textTheme;
     final f = st.calFilters;
-    final cal = st.calendar;
+    final cal = st.openCalendar;
     final single = f.empIds.length == 1;
     final ml = L10n.lang == AppLang.ml;
     final title = '${monthNames()[st.calMonth - 1]} ${st.calYear}';

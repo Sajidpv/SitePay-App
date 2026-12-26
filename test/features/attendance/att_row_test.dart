@@ -58,6 +58,19 @@ Future<void> scrollTo(WidgetTester t, Finder f) async {
   await t.pumpAndSettle();
 }
 
+/// Paid days are not in the day list; their (locked) card still shows in the
+/// Add attendance sheet.
+Future<void> openPaidCard(WidgetTester t) async {
+  expect(card('e5'), findsNothing);
+  await t.tap(find.byKey(const ValueKey('att-add-fab')));
+  await t.pumpAndSettle();
+  await t.tap(find.byKey(const ValueKey('add-att-emp')));
+  await t.pumpAndSettle();
+  await t.tap(find.text('Pete').last);
+  await t.pumpAndSettle();
+  expect(find.byKey(const ValueKey('att-header-e5')), findsOneWidget);
+}
+
 Future<void> commit(WidgetTester t) async {
   await t.testTextInput.receiveAction(TextInputAction.done);
   await t.pumpAndSettle();
@@ -73,7 +86,7 @@ void main() {
             (j['employees'] as List)[1]['name'] = 'അബ്ദുൽ റഹ്മാൻ കുട്ടി മേനോൻ';
             await pumpAtt(tester, json: j, dark: dark, lang: lang, size: Size(w, 900));
             // open every details panel
-            for (final e in ['e1', 'e3', 'e5']) {
+            for (final e in ['e1', 'e3']) {
               await scrollTo(tester, find.byKey(ValueKey('att-more-$e')));
               await tester.tap(find.byKey(ValueKey('att-more-$e')));
               await tester.pumpAndSettle();
@@ -88,6 +101,14 @@ void main() {
               expect(s.width, greaterThanOrEqualTo(48), reason: k);
               expect(s.height, greaterThanOrEqualTo(48), reason: k);
             }
+            // the paid card, expanded
+            await openPaidCard(tester);
+            await tester.ensureVisible(find.byKey(const ValueKey('att-more-e5')));
+            await tester.pumpAndSettle();
+            await tester.tap(find.byKey(const ValueKey('att-more-e5')));
+            await tester.pumpAndSettle();
+            expect(find.byKey(const ValueKey('att-details-e5')), findsOneWidget);
+            expect(tester.takeException(), isNull);
           });
         }
       }
@@ -112,8 +133,8 @@ void main() {
     expect(find.byKey(const ValueKey('att-site-e3')), findsNothing);
     expect(find.byKey(const ValueKey('att-absent-e3')), findsNothing);
     // paid: badge, no absent control
-    await scrollTo(tester, card('e5'));
-    expect(inCard('e5', find.text('Paid')), findsOneWidget);
+    await openPaidCard(tester);
+    expect(find.text('Paid'), findsOneWidget);
     expect(find.byKey(const ValueKey('att-absent-e5')), findsNothing);
     expect(h.repo.state.attendance.length, 8);
   });
@@ -215,7 +236,7 @@ void main() {
     testWidgets('locked (paid) and inactive cards ignore taps', (tester) async {
       final h = await pumpTall(tester, json: rowsJson());
       for (final e in ['e3', 'e5']) {
-        await scrollTo(tester, card(e));
+        e == 'e5' ? await openPaidCard(tester) : await scrollTo(tester, card(e));
         await tester.tap(find.byKey(ValueKey('att-header-$e')));
         await tester.pumpAndSettle();
         await tester.tap(find.byKey(ValueKey('att-check-$e')), warnIfMissed: false);
@@ -341,7 +362,7 @@ void main() {
       await tester.tap(find.byKey(const ValueKey('att-more-e1')));
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('att-add-allow-e1')), findsNothing);
-      await scrollTo(tester, find.byKey(const ValueKey('att-more-e5')));
+      await openPaidCard(tester);
       await tester.tap(find.byKey(const ValueKey('att-more-e5')));
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('att-add-allow-e5')), findsNothing);

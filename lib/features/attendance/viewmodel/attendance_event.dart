@@ -28,7 +28,7 @@ class AttSeeded extends AttendanceEvent {
 
 class AttViewChanged extends AttendanceEvent {
   const AttViewChanged(this.view);
-  final String view; // 'day' | 'cal'
+  final String view; // 'day' | 'cal' | 'hist'
   @override
   List<Object?> get props => [view];
 }
@@ -203,6 +203,19 @@ class AttExtraRemoved extends AttendanceEvent {
   final int index;
   @override
   List<Object?> get props => [recId, index];
+}
+
+// ---- history (paid attendance) ----
+
+class AttHistQueryChanged extends AttendanceEvent {
+  const AttHistQueryChanged(this.q);
+  final String q;
+  @override
+  List<Object?> get props => [q];
+}
+
+class AttHistMoreShown extends AttendanceEvent {
+  const AttHistMoreShown();
 }
 
 // ---- calendar ----

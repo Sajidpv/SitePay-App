@@ -78,6 +78,39 @@ AttendanceDayView attendanceDay(AppState state, String date, Filters f) {
   );
 }
 
+/// [day] without its paid records and the people they belong to: what is still
+/// open on the Attendance tab (paid days are listed by [paidAttendance]).
+AttendanceDayView unpaidDay(AppState state, AttendanceDayView day) {
+  final paidEmps = {for (final r in day.recs) if (r.isPaid) r.employeeId};
+  if (paidEmps.isEmpty) return day;
+  final books = Books(state);
+  bool open(Employee e) => !paidEmps.contains(e.id);
+  final recs = day.recs.where((r) => !r.isPaid).toList();
+  return AttendanceDayView(
+    date: day.date,
+    recs: recs,
+    recByEmp: {for (final r in recs) r.employeeId: r},
+    leaveByEmp: day.leaveByEmp,
+    allEmps: day.allEmps.where(open).toList(),
+    emps: day.emps.where(open).toList(),
+    activeCount: state.employees.where((e) => e.active && open(e)).length,
+    nAbsent: day.nAbsent,
+    nUnmarked: day.nUnmarked,
+    dayTotal: r2(recs.fold<double>(0, (s, r) => s + books.calc(r).total)),
+  );
+}
+
+/// Every paid record, newest day first, then by name. [q] searches the name.
+List<AttendanceRecord> paidAttendance(AppState state, {String q = ''}) {
+  final names = {for (final e in state.employees) e.id: e.name};
+  final needle = jsTrim(q).toLowerCase();
+  String name(AttendanceRecord r) => names[r.employeeId] ?? '';
+  return sortedStable(state.attendance.where((r) => r.isPaid && (needle.isEmpty || name(r).toLowerCase().contains(needle))), (a, b) {
+    final d = b.date.compareTo(a.date);
+    return d != 0 ? d : jsLocaleCompare(name(a), name(b));
+  });
+}
+
 // --------------------------------------------------------------- Calendar ----
 
 /// Colours per site used by the calendar dots / legend (web `SITE_COLORS`).

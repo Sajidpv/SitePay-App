@@ -16,7 +16,7 @@ export 'attendance_event.dart';
 export 'attendance_ops.dart' show AttConfirm, ConfirmKind;
 export 'attendance_state.dart';
 
-/// View-model of the Attendance tab (Day + Calendar), the add-attendance sheet
+/// View-model of the Attendance tab (Day + Calendar + History), the add-attendance sheet
 /// and the cards inside them. All writes go through the repository use-cases;
 /// every number shown comes from `lib/domain`.
 class AttendanceBloc extends Bloc<AttendanceEvent, AttendanceState> {
@@ -24,7 +24,13 @@ class AttendanceBloc extends Bloc<AttendanceEvent, AttendanceState> {
     _sub = _repo.stream.listen((s) => add(AttAppChanged(s)));
     on<AttAppChanged>((e, emit) => emit(_withApp(e.app)));
     on<AttSeeded>(_onSeeded);
-    on<AttViewChanged>((e, emit) => emit(state.copyWith(view: e.view == 'cal' ? AttView.calendar : AttView.day)));
+    on<AttViewChanged>((e, emit) => emit(state.copyWith(view: switch (e.view) {
+      'cal' => AttView.calendar,
+      'hist' => AttView.history,
+      _ => AttView.day,
+    })));
+    on<AttHistQueryChanged>((e, emit) => emit(state.copyWith(histQuery: e.q, histLimit: attHistoryPage)));
+    on<AttHistMoreShown>((e, emit) => emit(state.copyWith(histLimit: state.histLimit + attHistoryPage)));
     on<AttDateChanged>((e, emit) {
       if (dateOk(e.date) && e.date != state.date) emit(state.copyWith(date: e.date, expanded: const {}, addingExtra: const {}));
     });
@@ -190,8 +196,12 @@ class AttendanceBloc extends Bloc<AttendanceEvent, AttendanceState> {
     );
   }
 
-  /// Day detail of the calendar sheet for [date] (uses the `cal` filter).
-  DayDetailData dayDetailFor(String date) => dayDetail(state.app, date, state.calFilters);
+  /// Day detail of the calendar sheet for [date] (uses the `cal` filter):
+  /// attendance still to be paid, plus who was absent.
+  DayDetailData dayDetailFor(String date) {
+    final open = dayDetail(state.app, date, state.calFilters.copyWith(status: 'unpaid'));
+    return DayDetailData(groups: open.groups, total: open.total, nWork: open.nWork, absent: dayDetail(state.app, date, state.calFilters).absent);
+  }
 
   @override
   Future<void> close() {
