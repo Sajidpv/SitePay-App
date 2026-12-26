@@ -43,6 +43,7 @@ class SiteFigures {
     required this.pending,
     required this.over,
     required this.collect,
+    this.bonus = 0,
     this.contract,
     this.balance,
     this.expected,
@@ -60,7 +61,10 @@ class SiteFigures {
   final double allow;
   final double ot;
 
-  /// Labour cost = wages + allowances + OT.
+  /// Bonuses booked on this site.
+  final double bonus;
+
+  /// Labour cost = wages + allowances + OT + bonuses.
   final double staff;
   final double exp;
   final double expBill;
@@ -107,7 +111,8 @@ SiteFigures siteFigures(AppState state, CalcFn calc, Site site, Filters f, DateR
   wages = r2(wages);
   allow = r2(allow);
   ot = r2(ot);
-  final staff = r2(wages + allow + ot);
+  final bonus = r2(bonusesFor(state, f2, r, siteSet).where((p) => p.bonusSiteId == site.id).fold<double>(0, (s, p) => s + p.bonus));
+  final staff = r2(wages + allow + ot + bonus);
   var exp = 0.0, expBill = 0.0, allBill = 0.0;
   final byCat = <String, double>{for (final k in ExpCat.keys) k: 0};
   for (final e in state.expenses) {
@@ -141,6 +146,7 @@ SiteFigures siteFigures(AppState state, CalcFn calc, Site site, Filters f, DateR
     wages: wages,
     allow: allow,
     ot: ot,
+    bonus: bonus,
     staff: staff,
     exp: exp,
     expBill: expBill,
@@ -217,6 +223,9 @@ OverallFigures overallFigures(AppState state, CalcFn calc, Filters f, DateRange 
   if (showUn) {
     for (final rec in state.attendance) {
       if (recSite(rec.siteId, siteSet) == 'none' && recMatch(rec, f, r, siteSet)) unStaff += calc(rec).total;
+    }
+    for (final p in bonusesFor(state, f, r, siteSet)) {
+      if (recSite(p.bonusSiteId, siteSet) == 'none') unStaff += p.bonus;
     }
     final fe = f.copyWith(payBy: 'all', supKeys: const []);
     for (final e in state.expenses) {
@@ -335,7 +344,8 @@ SiteStats siteStats(AppState state, CalcFn calc, Site site) {
     if (e.billable) bill += num0(e.amount);
   }
   final received = r2(contractRecv + extraRecv);
-  final cost = r2(state.attendance.where((r) => r.siteId == site.id).fold<double>(0, (s, r) => s + calc(r).total));
+  final cost = r2(state.attendance.where((r) => r.siteId == site.id).fold<double>(0, (s, r) => s + calc(r).total) +
+      state.payouts.where((p) => p.bonusSiteId == site.id).fold<double>(0, (s, p) => s + p.bonus));
   final balance = site.isContract ? r2((site.contractAmount ?? 0) - contractRecv) : null;
   exp = r2(exp);
   final recoverRaw = r2(bill - extraRecv);

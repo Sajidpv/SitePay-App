@@ -220,6 +220,7 @@ class _CostCard extends StatelessWidget {
             KeyValueRow(label: context.t('Wages'), value: '${pctOf(d.wages, d.cost)}% · ${inr(d.wages)}'),
             KeyValueRow(label: context.t('Allowances'), value: '${pctOf(d.allowances, d.cost)}% · ${inr(d.allowances)}'),
             KeyValueRow(label: context.t('OT'), value: '${pctOf(d.ot, d.cost)}% · ${inr(d.ot)}'),
+            if (d.bonus > 0) KeyValueRow(label: context.t('Bonus'), value: '${pctOf(d.bonus, d.cost)}% · ${inr(d.bonus)}'),
             for (final k in ExpCat.keys) KeyValueRow(label: context.t(ExpCat.labelEn[k]!), value: '${pctOf(d.byCategory[k] ?? 0, d.cost)}% · ${inr(d.byCategory[k] ?? 0)}'),
           ] else
             Text(context.t('No money spent in this period.'), style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: c.muted)),

@@ -12,7 +12,7 @@ import '../viewmodel/attendance_bloc.dart';
 import 'day_detail_sheet.dart';
 
 /// Paid attendance, newest day first (read only). Undoing the payment in
-/// Pay > History moves the days back to the Day and Calendar views.
+/// Pay > History moves the days back to the Day view.
 class AttHistoryView extends StatelessWidget {
   const AttHistoryView({super.key});
 

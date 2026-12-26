@@ -17,13 +17,16 @@ class PayDay extends Equatable {
 }
 
 class PayRowState extends Equatable {
-  const PayRowState({required this.row, required this.days, required this.canOpenSite, required this.canOpenEmployee});
+  const PayRowState({required this.row, required this.days, required this.canOpenSite, required this.canOpenEmployee, this.bonusSite = ''});
   final HistRow row;
   final List<PayDay> days;
   final bool canOpenSite;
   final bool canOpenEmployee;
+
+  /// Name of the site the bonus is a cost of ('' = general).
+  final String bonusSite;
   @override
-  List<Object?> get props => [row.id, days, canOpenSite, canOpenEmployee];
+  List<Object?> get props => [row.id, days, canOpenSite, canOpenEmployee, bonusSite];
 }
 
 /// Detail of one history row (sheet): its figures, the days of a wage payout
@@ -45,6 +48,7 @@ class PayRowCubit extends Cubit<PayRowState> {
       days: days,
       canOpenSite: x.kind == HistKind.recv && x.receipt!.siteId.isNotEmpty && s.sites.any((e) => e.id == x.receipt!.siteId),
       canOpenEmployee: x.kind == HistKind.wage && x.emp != null,
+      bonusSite: s.siteById(x.payout?.bonusSiteId ?? '')?.name ?? '',
     );
   }
 

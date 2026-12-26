@@ -178,11 +178,15 @@ HomeData homeData(AppState state, {String range = 'month', String? today}) {
       list[i].count++;
     }
   }
+  for (final p in state.payouts) {
+    final i = p.bonus > 0 ? idx[p.createdAt] : null;
+    if (i != null) list[i].cost += p.bonus;
+  }
   for (final x in list) {
     x.cost = r2(x.cost);
   }
   final pr = range == 'all' ? DateRange.none : periodRange(fAll.copyWith(period: 'month'), today: td);
-  final paid = r2(state.payouts.where((p) => pr.contains(p.createdAt)).fold<double>(0, (s, p) => s + num0(p.amount)));
+  final paid = r2(state.payouts.where((p) => pr.contains(p.createdAt)).fold<double>(0, (s, p) => s + payAmt(p)));
   final due = wagesDue(state);
   final dueIds = due.keys.where((id) => due[id]! > 0).toList();
   final dueTotal = r2(dueIds.fold<double>(0, (s, id) => s + due[id]!));

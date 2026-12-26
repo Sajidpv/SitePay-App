@@ -23,6 +23,9 @@ class Payout extends Equatable {
     required this.due,
     required this.amount,
     required this.carry,
+    this.bonus = 0,
+    this.bonusNote = '',
+    this.bonusSiteId,
   });
 
   final String id;
@@ -42,6 +45,21 @@ class Payout extends Equatable {
   final double amount;
   final double carry;
 
+  /// Bonus / extra handed over on top of [amount]. It is a labour cost of its
+  /// own (dated [createdAt]) and never touches the balance: it is neither owed
+  /// nor an advance, so nothing is deducted from the next pay.
+  final double bonus;
+  final String bonusNote;
+
+  /// Site the bonus is a cost of; null = general labour cost.
+  final String? bonusSiteId;
+
+  /// All the money handed over: wages + bonus.
+  double get paidOut => r2(amount + bonus);
+
+  /// A bonus given on its own: covers no days and pays no wages.
+  bool get isBonusOnly => bonus > 0 && days == 0 && total == 0 && amount == 0;
+
   Map<String, Object?> toJson() => {
         'id': id,
         'employeeId': employeeId,
@@ -59,6 +77,8 @@ class Payout extends Equatable {
         'due': jn(due),
         'amount': jn(amount),
         'carry': jn(carry),
+        // only when there is one, so other payments keep the web app's format
+        if (bonus > 0) ...{'bonus': jn(bonus), 'bonusNote': bonusNote, 'bonusSiteId': bonusSiteId},
       };
 
   factory Payout.fromJson(Map<String, dynamic> j) => Payout(
@@ -78,11 +98,20 @@ class Payout extends Equatable {
         due: (j['due'] as num).toDouble(),
         amount: (j['amount'] as num).toDouble(),
         carry: (j['carry'] as num).toDouble(),
+        bonus: ((j['bonus'] as num?) ?? 0).toDouble(),
+        bonusNote: (j['bonusNote'] as String?) ?? '',
+        bonusSiteId: j['bonusSiteId'] as String?,
+      );
+
+  Payout withoutBonusSite() => Payout(
+        id: id, employeeId: employeeId, from: from, to: to, createdAt: createdAt, siteIds: siteIds, filterNote: filterNote,
+        attendanceIds: attendanceIds, days: days, wages: wages, allowances: allowances, ot: ot, total: total, due: due,
+        amount: amount, carry: carry, bonus: bonus, bonusNote: bonusNote,
       );
 
   @override
   List<Object?> get props => [
         id, employeeId, from, to, createdAt, siteIds, filterNote, attendanceIds, days, wages,
-        allowances, ot, total, due, amount, carry,
+        allowances, ot, total, due, amount, carry, bonus, bonusNote, bonusSiteId,
       ];
 }

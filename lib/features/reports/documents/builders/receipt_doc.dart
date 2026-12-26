@@ -42,15 +42,17 @@ DocModel buildReceiptDoc(PaymentReceiptData d, BusinessDetails business, {String
     }, d.kind == HistKind.recv ? (d.clientName.isNotEmpty ? d.clientName : r.name) : r.name),
     if (d.kind == HistKind.recv) DocField(t('Site'), r.name),
     DocField(t('Type'), d.typeLabel()),
-    if (d.kind == HistKind.wage && p != null) DocField(t('Period'), '${fmtDate(p.from)} – ${fmtDate(p.to)}\n${dayText(p.days)}'),
+    if (d.kind == HistKind.wage && p != null && !p.isBonusOnly) DocField(t('Period'), '${fmtDate(p.from)} – ${fmtDate(p.to)}\n${dayText(p.days)}'),
   ];
   final lines = <DocField>[];
-  if (d.kind == HistKind.wage && p != null) {
+  if (d.kind == HistKind.wage && p != null && !p.isBonusOnly) {
     if (p.due != p.total) lines.add(DocField(t('Wages for the period'), inr(p.total)));
     lines.add(DocField(t('Total due'), inr(p.due)));
+    if (p.bonus > 0) lines.add(DocField(t('Wages paid'), inr(p.amount)));
   }
+  if (p != null && p.bonus > 0) lines.add(DocField(p.bonusNote.isEmpty ? t('Bonus') : '${t('Bonus')} (${p.bonusNote})', inr(p.bonus)));
   lines.add(DocField(d.amountLabel(), paid, bold: true));
-  if (d.kind == HistKind.wage && p != null) {
+  if (d.kind == HistKind.wage && p != null && !p.isBonusOnly) {
     lines.add(
       DocField(
         p.carry > 0

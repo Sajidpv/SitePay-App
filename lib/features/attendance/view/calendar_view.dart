@@ -19,8 +19,8 @@ import 'day_detail_sheet.dart';
 const List<String> _wdEn = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const List<String> _wdMl = ['ഞായർ', 'തിങ്കൾ', 'ചൊവ്വ', 'ബുധൻ', 'വ്യാഴം', 'വെള്ളി', 'ശനി'];
 
-/// Month grid of who worked which day (web `CalendarView`), attendance still
-/// to be paid only.
+/// Month grid of who worked which day (web `CalendarView`): paid days
+/// green, unpaid days amber, partly paid days split.
 class CalendarView extends StatelessWidget {
   const CalendarView({super.key});
 
@@ -31,7 +31,7 @@ class CalendarView extends StatelessWidget {
     final c = context.sp;
     final tt = Theme.of(context).textTheme;
     final f = st.calFilters;
-    final cal = st.openCalendar;
+    final cal = st.calendar;
     final single = f.empIds.length == 1;
     final ml = L10n.lang == AppLang.ml;
     final title = '${monthNames()[st.calMonth - 1]} ${st.calYear}';
@@ -187,6 +187,26 @@ class CalendarView extends StatelessWidget {
             ],
           ),
         ),
+        if (cal.n > 0)
+          Padding(
+            padding: const EdgeInsets.only(top: Space.sm),
+            child: Wrap(
+              key: const ValueKey('cal-pay-legend'),
+              spacing: Space.md,
+              runSpacing: Space.xs,
+              children: [
+                for (final (pay, label) in [(CellPay.unpaid, context.t('Unpaid')), (CellPay.paid, context.t('Paid')), (CellPay.partly, context.t('Partly paid'))])
+                  Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Container(width: 16, height: 16, decoration: cellDecoration(c, pay, radius: BorderRadius.circular(5))),
+                      const SizedBox(width: 6),
+                      Text(label, style: tt.bodySmall),
+                    ],
+                  ),
+              ],
+            ),
+          ),
         if (legend.isNotEmpty)
           Padding(
             padding: const EdgeInsets.only(top: Space.sm),
@@ -260,6 +280,44 @@ Iterable<int> _firstCluster(String s) {
   return out;
 }
 
+/// Payment state of a calendar day.
+enum CellPay {
+  none,
+  unpaid,
+  partly,
+  paid;
+
+  static CellPay of(CalendarCell x) => x.n == 0
+      ? none
+      : x.nPaid == 0
+      ? unpaid
+      : x.nPaid == x.n
+      ? paid
+      : partly;
+}
+
+/// Amber = unpaid, green = paid, split = partly paid.
+BoxDecoration cellDecoration(SitePayColors c, CellPay pay, {BorderRadius? radius, bool today = false}) {
+  final amber = Color.alphaBlend(c.moneyOut.withValues(alpha: .24), c.card);
+  final green = Color.alphaBlend(c.moneyIn.withValues(alpha: .24), c.card);
+  final line = switch (pay) {
+    CellPay.none => c.line,
+    CellPay.unpaid => c.moneyOut.withValues(alpha: .7),
+    CellPay.paid || CellPay.partly => c.moneyIn.withValues(alpha: .7),
+  };
+  return BoxDecoration(
+    color: switch (pay) {
+      CellPay.none => c.card,
+      CellPay.unpaid => amber,
+      CellPay.paid => green,
+      CellPay.partly => null,
+    },
+    gradient: pay == CellPay.partly ? LinearGradient(begin: Alignment.topLeft, end: Alignment.bottomRight, colors: [amber, amber, green, green], stops: const [0, .5, .5, 1]) : null,
+    borderRadius: radius ?? Radii.rSm,
+    border: Border.all(color: today ? c.accent : line, width: today ? 2 : 1),
+  );
+}
+
 class _Cell extends StatelessWidget {
   const _Cell({required this.cell, required this.single, required this.colorOf, required this.today, required this.onTap});
   final CalendarCell cell;
@@ -273,6 +331,7 @@ class _Cell extends StatelessWidget {
     final c = context.sp;
     final tt = Theme.of(context).textTheme;
     final has = cell.n > 0;
+    final pay = CellPay.of(cell);
     final isToday = cell.ds == today;
     final label =
         '${fmtDate(cell.ds)}, ${single
@@ -281,7 +340,12 @@ class _Cell extends StatelessWidget {
             ? context.t('1 worker')
             : has
             ? context.t('{n} workers', {'n': cell.n})
-            : context.t('no one')}';
+            : context.t('no one')}${switch (pay) {
+          CellPay.none => '',
+          CellPay.unpaid => ', ${context.t('Unpaid')}',
+          CellPay.paid => ', ${context.t('Paid')}',
+          CellPay.partly => ', ${context.t('Partly paid')}',
+        }}';
     return Semantics(
       button: true,
       label: label,
@@ -291,11 +355,7 @@ class _Cell extends StatelessWidget {
         opacity: cell.inMonth ? 1 : .42,
         child: AnimatedContainer(
           duration: Motion.dur(context, Motion.base),
-          decoration: BoxDecoration(
-            color: has ? c.accentSoft : c.card,
-            borderRadius: Radii.rSm,
-            border: Border.all(color: isToday ? c.accent : (has ? c.accent.withValues(alpha: .35) : c.line), width: isToday ? 2 : 1),
-          ),
+          decoration: cellDecoration(c, pay, today: isToday),
           child: InkWell(
             key: ValueKey('cal-cell-${cell.ds}'),
             borderRadius: Radii.rSm,
@@ -312,7 +372,7 @@ class _Cell extends StatelessWidget {
                   if (has)
                     Text(
                       single ? '✓' : '${cell.n}',
-                      style: tt.titleSmall?.copyWith(color: c.isDark ? c.accent : c.accentInk, fontWeight: FontWeight.w800, height: 1.1),
+                      style: tt.titleSmall?.copyWith(color: c.text, fontWeight: FontWeight.w800, height: 1.1),
                     ),
                   if (has)
                     Padding(

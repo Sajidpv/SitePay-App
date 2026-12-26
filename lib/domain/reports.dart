@@ -28,13 +28,23 @@ class WorkRow {
   double wages = 0;
   double allow = 0;
   double ot = 0;
+
+  /// Bonuses: part of [total], and always paid.
+  double bonus = 0;
   double total = 0;
   double paid = 0;
   double balance = 0;
+  void addBonus(double v) {
+    bonus += v;
+    total += v;
+    paid += v;
+  }
+
   WorkRow finish() {
     wages = r2(wages);
     allow = r2(allow);
     ot = r2(ot);
+    bonus = r2(bonus);
     total = r2(total);
     paid = r2(paid);
     balance = r2(total - paid);
@@ -63,7 +73,7 @@ class WorkReportData {
   final int nEmps;
   final List<WorkChartItem> chart;
 
-  /// Number of matching attendance records (0 => "no match" screen).
+  /// Number of matching attendance records and bonuses (0 => "no match" screen).
   final int count;
 }
 
@@ -77,22 +87,26 @@ WorkReportData workReport(AppState state, Filters f, DateRange r, String group) 
   final gm = <String, WorkRow>{};
   final em = <String, ({double total, double paid})>{};
   final tt = WorkRow('', '');
+  WorkRow rowOf(String empId, String? siteId, String date) {
+    String key, label;
+    if (group == 'emp') {
+      key = empId;
+      final e = books.empMap[empId];
+      label = e != null ? (e.active ? e.name : t('{name} (Inactive)', {'name': e.name})) : t('Unknown');
+    } else if (group == 'site') {
+      key = recSite(siteId, siteSet);
+      label = key == 'none' ? t('No site') : (siteName[key] ?? '');
+    } else {
+      key = date;
+      label = fmtDate(date);
+    }
+    return gm.putIfAbsent(key, () => WorkRow(key, label));
+  }
+
   for (final rec in recs) {
     final a = books.calc(rec);
     final paid = paidOf(pinfo, rec, a);
-    String key, label;
-    if (group == 'emp') {
-      key = rec.employeeId;
-      final e = books.empMap[rec.employeeId];
-      label = e != null ? (e.active ? e.name : t('{name} (Inactive)', {'name': e.name})) : t('Unknown');
-    } else if (group == 'site') {
-      key = recSite(rec.siteId, siteSet);
-      label = key == 'none' ? t('No site') : (siteName[key] ?? '');
-    } else {
-      key = rec.date;
-      label = fmtDate(rec.date);
-    }
-    final x = gm.putIfAbsent(key, () => WorkRow(key, label));
+    final x = rowOf(rec.employeeId, rec.siteId, rec.date);
     for (final o in [x, tt]) {
       o.days++;
       o.wages += a.wage;
@@ -103,6 +117,13 @@ WorkReportData workReport(AppState state, Filters f, DateRange r, String group) 
     }
     final y = em[rec.employeeId] ?? (total: 0.0, paid: 0.0);
     em[rec.employeeId] = (total: y.total + a.total, paid: y.paid + paid);
+  }
+  final bonuses = bonusesFor(state, f, r, siteSet).toList();
+  for (final p in bonuses) {
+    rowOf(p.employeeId, p.bonusSiteId, p.createdAt).addBonus(p.bonus);
+    tt.addBonus(p.bonus);
+    final y = em[p.employeeId] ?? (total: 0.0, paid: 0.0);
+    em[p.employeeId] = (total: y.total + p.bonus, paid: y.paid + p.bonus);
   }
   var rows = gm.values.map((o) => o.finish()).toList();
   if (group == 'day') {
@@ -122,7 +143,7 @@ WorkReportData workReport(AppState state, Filters f, DateRange r, String group) 
     final rest = byTotal.skip(15).fold<double>(0, (s, x) => s + x.total);
     chart.add(WorkChartItem(t('Others'), r2(rest)));
   }
-  return WorkReportData(rows: rows, tot: tt.finish(), nFull: nFull, nEmps: em.length, chart: chart, count: recs.length);
+  return WorkReportData(rows: rows, tot: tt.finish(), nFull: nFull, nEmps: em.length, chart: chart, count: recs.length + bonuses.length);
 }
 
 // -------------------------------------------------------------- Expenses ----
@@ -285,6 +306,10 @@ List<WeekRow> weeklyReport(AppState state, Filters f, {String? today}) {
       final a = books.calc(rec);
       m[rec.employeeId] = (earned: g.earned + a.total, paid: g.paid + paidOf(pinfo, rec, a));
     }
+    for (final p in bonusesFor(state, fw, wr, books.siteSet)) {
+      final g = m[p.employeeId] ?? (earned: 0.0, paid: 0.0);
+      m[p.employeeId] = (earned: g.earned + p.bonus, paid: g.paid + p.bonus);
+    }
     final rows = m.values.toList();
     final earned = r2(rows.fold<double>(0, (s, x) => s + x.earned));
     final paid = r2(rows.fold<double>(0, (s, x) => s + x.paid));
@@ -357,15 +382,20 @@ SiteReportData siteReport(AppState state, Site site, Filters f, DateRange r, {bo
   if (full) {
     final f2 = f.copyWith(siteIds: const [], payBy: 'all', supKeys: const []);
     final m = <String, LabelAmount>{};
+    LabelAmount worker(String id) => m.putIfAbsent(id, () => LabelAmount(id, books.empMap[id]?.name ?? t('Unknown')));
     for (final rec in state.attendance) {
       if (rec.siteId != site.id || !recMatch(rec, f2, r, siteSet)) continue;
       final a = books.calc(rec);
-      final e = books.empMap[rec.employeeId];
-      final x = m.putIfAbsent(rec.employeeId, () => LabelAmount(rec.employeeId, e != null ? e.name : t('Unknown')));
+      final x = worker(rec.employeeId);
       x.days++;
       x.total += a.total;
       wDays++;
       wTotal += a.total;
+    }
+    for (final p in bonusesFor(state, f2, r, siteSet)) {
+      if (p.bonusSiteId != site.id) continue;
+      worker(p.employeeId).total += p.bonus;
+      wTotal += p.bonus;
     }
     for (final x in m.values) {
       x.total = r2(x.total);
@@ -469,12 +499,18 @@ class EmployeeReportData {
     required this.balance,
     required this.toPay,
     required this.unpaidAmt,
+    this.bonus = 0,
   });
   final List<Leave> leaves;
   final List<EmpDayRow> rows;
   final List<EmpSiteRow> bySite;
   final List<Payout> pays;
+
+  /// Money handed over in the period, bonuses included.
   final double paid;
+
+  /// Bonuses given in the period (not part of [earned]).
+  final double bonus;
   final double earned;
   final double wages;
   final double allow;
@@ -527,7 +563,7 @@ EmployeeReportData employeeReport(AppState state, Employee emp, DateRange r) {
     state.payouts.where((p) => p.employeeId == emp.id && r.contains(p.createdAt)).toList().reversed,
     (a, b) => b.createdAt.compareTo(a.createdAt),
   );
-  final paid = r2(pays.fold<double>(0, (s, p) => s + p.amount));
+  final paid = r2(pays.fold<double>(0, (s, p) => s + p.paidOut));
   final leaves = sortedStable(
     state.leaves.where((l) => l.employeeId == emp.id && r.contains(l.date)),
     (a, b) => b.date.compareTo(a.date),
@@ -541,6 +577,7 @@ EmployeeReportData employeeReport(AppState state, Employee emp, DateRange r) {
     bySite: bySite,
     pays: pays,
     paid: paid,
+    bonus: r2(pays.fold<double>(0, (s, p) => s + p.bonus)),
     earned: r2(earned),
     wages: r2(wSum),
     allow: r2(alSum),

@@ -132,7 +132,7 @@ class PaymentReceiptData {
 
   /// Heading of the type line: `Wages paid` / `Suppliers paid` / `Received · Contract`.
   String typeLabel() => switch (kind) {
-    HistKind.wage => t('Wages paid'),
+    HistKind.wage => row.payout?.isBonusOnly ?? false ? t('Bonus') : t('Wages paid'),
     HistKind.sup => t('Suppliers paid'),
     HistKind.recv => '${t('Received')} · ${row.receipt!.kind == 'extra' ? t('Extra work') : t('Contract')}',
   };
@@ -149,10 +149,11 @@ class PaymentReceiptData {
   List<ReceiptLine> lines() {
     final p = row.payout;
     final out = <ReceiptLine>[ReceiptLine(t('Date'), fmtDate(date)), ReceiptLine(t('Type'), typeLabel()), ReceiptLine(partyLabel(), partyName)];
-    if (kind == HistKind.wage && p != null) {
+    if (kind == HistKind.wage && p != null && !p.isBonusOnly) {
       out.add(ReceiptLine(t('Period'), '${fmtDate(p.from)} – ${fmtDate(p.to)} (${dayText(p.days)})'));
       if (p.due != p.total) out.add(ReceiptLine(t('Wages for the period'), inr(p.total)));
       out.add(ReceiptLine(t('Total due'), inr(p.due)));
+      if (p.bonus > 0) out.add(ReceiptLine(t('Wages paid'), inr(p.amount)));
       out.add(
         ReceiptLine(
           p.carry > 0
@@ -164,6 +165,10 @@ class PaymentReceiptData {
           warn: p.carry > 0,
         ),
       );
+    }
+    if (p != null && p.bonus > 0) {
+      out.add(ReceiptLine(t('Bonus'), inr(p.bonus)));
+      if (p.bonusNote.isNotEmpty) out.add(ReceiptLine(t('Bonus note'), p.bonusNote));
     }
     if (kind == HistKind.sup && supStill != null) {
       final s = supStill!, a = supAdvance ?? 0;
@@ -218,7 +223,7 @@ String histBalanceText(HistRow x) {
 
 /// Second line of a report row (web `detail`).
 String histDetail(HistRow x) =>
-    x.kind == HistKind.wage ? '${t('{from} – {to}', {'from': fmtDate(x.payout!.from), 'to': fmtDate(x.payout!.to)})} · ${dayText(x.payout!.days)}' : x.note;
+    x.kind == HistKind.wage ? payoutDetail(x.payout!) : x.note;
 
 /// One day of the By-date grouping.
 class HistDayGroup {

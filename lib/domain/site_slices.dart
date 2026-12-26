@@ -12,6 +12,7 @@ import 'calc.dart';
 import 'filters.dart';
 import 'reports.dart' show WorkRow;
 import 'suppliers.dart';
+import 'wages.dart';
 
 /// Labour of one site: per worker and total.
 class SiteLabourData {
@@ -30,14 +31,14 @@ SiteLabourData siteLabour(AppState state, Site site, Filters f, DateRange r) {
   final m = <String, WorkRow>{};
   final tot = WorkRow('', '');
   var unpaid = 0.0;
+  WorkRow rowOf(String empId) => m.putIfAbsent(empId, () {
+        final e = books.empMap[empId];
+        return WorkRow(empId, e != null ? (e.active ? e.name : t('{name} (Inactive)', {'name': e.name})) : t('Unknown'));
+      });
   for (final rec in state.attendance) {
     if (rec.siteId != site.id || !recMatch(rec, f2, r, siteSet)) continue;
     final a = books.calc(rec);
-    final e = books.empMap[rec.employeeId];
-    final x = m.putIfAbsent(
-      rec.employeeId,
-      () => WorkRow(rec.employeeId, e != null ? (e.active ? e.name : t('{name} (Inactive)', {'name': e.name})) : t('Unknown')),
-    );
+    final x = rowOf(rec.employeeId);
     for (final o in [x, tot]) {
       o.days++;
       o.wages += a.wage;
@@ -46,6 +47,11 @@ SiteLabourData siteLabour(AppState state, Site site, Filters f, DateRange r) {
       o.total += a.total;
     }
     if (rec.payoutId == null || rec.payoutId!.isEmpty) unpaid += a.total;
+  }
+  for (final p in bonusesFor(state, f2, r, siteSet)) {
+    if (p.bonusSiteId != site.id) continue;
+    rowOf(p.employeeId).addBonus(p.bonus);
+    tot.addBonus(p.bonus);
   }
   final rows = sortedStable(m.values.map((x) => x.finish()), (a, b) {
     final c = cmpNum(b.total, a.total);

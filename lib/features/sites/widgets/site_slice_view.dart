@@ -110,6 +110,7 @@ class _SliceBody extends StatelessWidget {
               StatTile(label: context.t('Wages'), value: d.tot.wages),
               StatTile(label: context.t('Allowances'), value: d.tot.allow),
               StatTile(label: context.t('Overtime'), value: d.tot.ot),
+              if (d.tot.bonus > 0) StatTile(label: context.t('Bonus'), value: d.tot.bonus),
               StatTile(label: context.t('Total labour cost'), value: d.tot.total),
               StatTile(label: context.t('Wages to pay'), value: d.unpaid, tone: d.unpaid > 0 ? MoneyTone.warn : MoneyTone.normal),
             ]),
@@ -131,9 +132,9 @@ class _SliceBody extends StatelessWidget {
             AppCard(
               child: Column(
                 children: [
-                  for (final x in d.rows) _WorkerRow(label: x.label, days: x.days, wages: x.wages, allow: x.allow, ot: x.ot, total: x.total),
+                  for (final x in d.rows) _WorkerRow(label: x.label, days: x.days, wages: x.wages, allow: x.allow, ot: x.ot, bonus: x.bonus, total: x.total),
                   const Divider(),
-                  _WorkerRow(label: context.t('Total'), days: d.tot.days, wages: d.tot.wages, allow: d.tot.allow, ot: d.tot.ot, total: d.tot.total, bold: true),
+                  _WorkerRow(label: context.t('Total'), days: d.tot.days, wages: d.tot.wages, allow: d.tot.allow, ot: d.tot.ot, bonus: d.tot.bonus, total: d.tot.total, bold: true),
                 ],
               ),
             ),
@@ -228,10 +229,10 @@ class _Tiles extends StatelessWidget {
 }
 
 class _WorkerRow extends StatelessWidget {
-  const _WorkerRow({required this.label, required this.days, required this.wages, required this.allow, required this.ot, required this.total, this.bold = false});
+  const _WorkerRow({required this.label, required this.days, required this.wages, required this.allow, required this.ot, required this.bonus, required this.total, this.bold = false});
   final String label;
   final int days;
-  final double wages, allow, ot, total;
+  final double wages, allow, ot, bonus, total;
   final bool bold;
 
   @override
@@ -249,7 +250,7 @@ class _WorkerRow extends StatelessWidget {
             Text(inr(total), style: tt.titleSmall),
           ]),
           Text(
-            '${days == 1 ? t('1 day') : t('{n} days', {'n': days})} · ${context.t('Wages')} ${inr(wages)} · ${context.t('Allow.')} ${inr(allow)} · ${context.t('OT')} ${inr(ot)}',
+            '${days == 1 ? t('1 day') : t('{n} days', {'n': days})} · ${context.t('Wages')} ${inr(wages)} · ${context.t('Allow.')} ${inr(allow)} · ${context.t('OT')} ${inr(ot)}${bonus > 0 ? ' · ${context.t('Bonus')} ${inr(bonus)}' : ''}',
             style: tt.bodySmall?.copyWith(color: c.muted),
           ),
         ],

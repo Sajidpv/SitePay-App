@@ -83,13 +83,13 @@ class AttendanceState extends Equatable {
   final Books books;
   final List<Site> openSites;
 
-  /// Everything marked on the day / in the month, paid or not.
+  /// Everything marked on the day / in the month, paid or not (the Calendar
+  /// shows all of it and colours paid and unpaid days).
   final AttendanceDayView day;
   final CalendarMonthData calendar;
 
-  /// What the Day and Calendar views show: attendance still to be paid.
+  /// What the Day view shows: attendance still to be paid.
   late final AttendanceDayView openDay = unpaidDay(app, day);
-  late final CalendarMonthData openCalendar = calendarMonth(app, calFilters.copyWith(status: 'unpaid'), calYear, calMonth);
 
   /// What the History view shows: paid attendance, newest first.
   late final List<AttendanceRecord> history = paidAttendance(app, q: histQuery);

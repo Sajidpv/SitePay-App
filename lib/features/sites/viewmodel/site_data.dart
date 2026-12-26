@@ -21,6 +21,7 @@ class SiteMoney extends Equatable {
     required this.wages,
     required this.allow,
     required this.ot,
+    this.bonus = 0,
     required this.expenses,
     required this.expensesBilled,
     required this.byCat,
@@ -40,6 +41,9 @@ class SiteMoney extends Equatable {
   final double wages;
   final double allow;
   final double ot;
+
+  /// Bonuses booked on the site (part of [labour]).
+  final double bonus;
   final double expenses;
   final double expensesBilled;
   final Map<String, double> byCat;
@@ -71,6 +75,7 @@ class SiteMoney extends Equatable {
       wages: g.wages,
       allow: g.allow,
       ot: g.ot,
+      bonus: g.bonus,
       expenses: g.exp,
       expensesBilled: g.expBill,
       byCat: Map.unmodifiable(g.byCat),
@@ -93,6 +98,7 @@ class SiteMoney extends Equatable {
     wages,
     allow,
     ot,
+    bonus,
     expenses,
     expensesBilled,
     byCat,

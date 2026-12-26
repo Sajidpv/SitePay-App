@@ -173,8 +173,8 @@ void main() {
     testWidgets('semantic label of a cell reads date and number of workers', (tester) async {
       final handle = tester.ensureSemantics();
       await pumpCal(tester);
-      expect(find.bySemanticsLabel('16 Dec 2026, 2 workers'), findsOneWidget);
-      expect(find.bySemanticsLabel('14 Dec 2026, 1 worker'), findsOneWidget);
+      expect(find.bySemanticsLabel('16 Dec 2026, 2 workers, Unpaid'), findsOneWidget);
+      expect(find.bySemanticsLabel('14 Dec 2026, 1 worker, Unpaid'), findsOneWidget);
       expect(find.bySemanticsLabel('11 Dec 2026, no one'), findsOneWidget);
       handle.dispose();
     });

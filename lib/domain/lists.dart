@@ -118,13 +118,16 @@ const List<int> siteColors = [0xFF2563EB, 0xFF16A34A, 0xFFD97706, 0xFF9333EA, 0x
 const int noSiteColor = 0xFF9CA3AF;
 
 class CalendarCell {
-  const CalendarCell({required this.ds, required this.day, required this.inMonth, required this.n, required this.sites});
+  const CalendarCell({required this.ds, required this.day, required this.inMonth, required this.n, required this.sites, this.nPaid = 0});
   final String ds;
   final int day;
   final bool inMonth;
 
   /// Workers present (filtered).
   final int n;
+
+  /// How many of [n] are already paid.
+  final int nPaid;
 
   /// Distinct site keys ('none' for no site) in order of appearance.
   final List<String> sites;
@@ -175,6 +178,7 @@ CalendarMonthData calendarMonth(AppState state, Filters f, int year, int month) 
       day: int.parse(ds.substring(8)),
       inMonth: ds.substring(0, 7) == '$year-${pad2(month)}',
       n: recs.length,
+      nPaid: recs.where((r) => r.isPaid).length,
       sites: sites,
     ));
   }

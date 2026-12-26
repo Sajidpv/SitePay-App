@@ -90,8 +90,9 @@ class _RowView extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
+            p.isBonusOnly ? context.t('The bonus of {amt} to {name} will be removed from history.', {'amt': inr(p.bonus), 'name': name}) :
             context.t('The payment of {amt} to {name} ({from} – {to}, {days}) will be removed from history.', {
-              'amt': inr(p.amount),
+              'amt': inr(p.paidOut),
               'name': name,
               'from': fmtDate(p.from),
               'to': fmtDate(p.to),
@@ -99,7 +100,8 @@ class _RowView extends StatelessWidget {
             }),
             style: tt.bodyMedium,
           ),
-          muted(
+          if (p.bonus > 0 && !p.isBonusOnly) muted(context.t('This includes the bonus of {amt}.', {'amt': inr(p.bonus)})),
+          if (!p.isBonusOnly) muted(
             context.t(
               "Those days become unpaid again and show in Pay. Wages are recalculated from the employee's current rates. If you really paid cash, it is not returned by this app.",
             ),
@@ -170,10 +172,18 @@ class _RowView extends StatelessWidget {
             const SizedBox(height: Space.sm),
             line(x.kind == HistKind.recv ? context.t('Received on') : context.t('Paid on'), fmtDate(x.date)),
             if (x.kind == HistKind.wage && p != null) ...[
-              line(context.t('Period'), '${fmtDate(p.from)} – ${fmtDate(p.to)}'),
-              line(context.t('Days'), dayText(p.days)),
-              if (p.due != p.total) line(context.t('Wages for the period'), inr(p.total)),
-              line(context.t('Total due'), inr(p.due)),
+              if (!p.isBonusOnly) ...[
+                line(context.t('Period'), '${fmtDate(p.from)} – ${fmtDate(p.to)}'),
+                line(context.t('Days'), dayText(p.days)),
+                if (p.due != p.total) line(context.t('Wages for the period'), inr(p.total)),
+                line(context.t('Total due'), inr(p.due)),
+              ],
+              if (p.bonus > 0) ...[
+                if (!p.isBonusOnly) line(context.t('Wages paid'), inr(p.amount)),
+                line(context.t('Bonus'), inr(p.bonus)),
+                if (p.bonusNote.isNotEmpty) line(context.t('Bonus note'), p.bonusNote),
+                line(context.t('Bonus is a cost of'), s.bonusSite.isEmpty ? context.t('General (no site)') : s.bonusSite),
+              ],
               line(context.t('Paid'), inr(x.amount), bold: true),
               if (p.carry != 0) line(p.carry > 0 ? context.t('Balance left') : context.t('Extra paid (advance)'), inr(p.carry.abs()), color: p.carry > 0 ? c.amber : c.text),
               if (p.filterNote.isNotEmpty)

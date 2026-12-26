@@ -16,8 +16,26 @@ import 'calc.dart';
 import 'filters.dart';
 import 'suppliers.dart';
 
-/// Money actually handed over for a payout (`amount`, or `total` for old data).
-double payAmt(Payout p) => num0(p.amount);
+/// Money actually handed over for a payout: wages (`amount`) + bonus.
+double payAmt(Payout p) => num0(p.paidOut);
+
+/// "Bonus ₹500 (Onam)" of a payout that has one.
+String bonusText(Payout p) => '${t('Bonus {amt}', {'amt': inr(p.bonus)})}${p.bonusNote.isEmpty ? '' : ' (${p.bonusNote})'}';
+
+/// What a payout was for: its period, days and bonus.
+String payoutDetail(Payout p) => [
+      if (!p.isBonusOnly) '${t('{from} – {to}', {'from': fmtDate(p.from), 'to': fmtDate(p.to)})} · ${dayText(p.days)}',
+      if (p.bonus > 0) bonusText(p),
+    ].join(' · ');
+
+/// Payouts whose bonus is a labour cost matching the filters. A bonus counts on
+/// the day it was given, at its own site ('none' = general), and is always paid.
+Iterable<Payout> bonusesFor(AppState state, Filters f, DateRange r, Set<String> siteSet) => state.payouts.where((p) =>
+    p.bonus > 0 &&
+    r.contains(p.createdAt) &&
+    siteOk(p.bonusSiteId, f, siteSet) &&
+    (f.empIds.isEmpty || f.empIds.contains(p.employeeId)) &&
+    f.status != 'unpaid');
 
 /// web `payDelta`: total - amount (>0 still owed, <0 advance).
 double payDelta(Payout p) => r2(p.total - p.amount);
@@ -224,6 +242,7 @@ class ToPayView {
 /// does a wage payout belong to the chosen sites? (web `payoutSiteOk`)
 bool payoutSiteOk(Payout p, Filters f, Set<String> siteSet, Map<String, List<AttendanceRecord>> byPayout) {
   if (f.siteIds.isEmpty) return true;
+  if (p.bonus > 0 && siteOk(p.bonusSiteId, f, siteSet)) return true;
   final recs = byPayout[p.id];
   return (recs != null && recs.isNotEmpty)
       ? recs.any((x) => siteOk(x.siteId, f, siteSet))
@@ -359,9 +378,15 @@ ToPayView toPayView(AppState state, Filters f, {bool sortByDue = true, String? t
 /// Result of validating the "Amount paying now" input (web `PayDialog.ok`).
 bool payAmountOk(PayGroup g, double v) => v.isFinite && (v > 0 || (g.toPay == 0 && v == 0 && g.recs.isNotEmpty));
 
+bool bonusOk(double v) => v.isFinite && v >= 0 && v <= 1e9;
+
+/// No wages are paid, only a bonus: the days of [g] stay unpaid.
+bool isBonusOnlyPay(PayGroup g, double paid, double bonus) => paid == 0 && bonus > 0 && !payAmountOk(g, paid);
+
 /// Create the payout for [g] paying [paid] now, freezing the records' wage /
 /// OT rate / allowance amounts (web `PayDialog.markPaid`). Returns the new
-/// state, or the same state when the employee no longer exists.
+/// state, or the same state when the employee no longer exists. [bonus] is
+/// stored beside the wages and changes neither `due` nor `carry`.
 AppState applyPayout(
   AppState s,
   PayGroup g,
@@ -370,9 +395,14 @@ AppState applyPayout(
   required String note,
   String? payoutId,
   String? today,
+  double bonus = 0,
+  String bonusNote = '',
+  String? bonusSiteId,
 }) {
   final pid = payoutId ?? Ids.next();
-  final ids = g.recs.map((r) => r.id).toSet();
+  final only = isBonusOnlyPay(g, paid, bonus);
+  final recs = only ? const <AttendanceRecord>[] : g.recs;
+  final ids = recs.map((r) => r.id).toSet();
   final emp = s.employeeById(g.emp.id);
   if (emp == null) return s;
   final attendance = s.attendance.map((r) {
@@ -391,25 +421,28 @@ AppState applyPayout(
     );
   }).toList();
   final prev = balanceMap(s)[emp.id] ?? 0;
-  final due = r2(g.total + prev);
+  final due = only ? 0.0 : r2(g.total + prev);
   final td = today ?? todayStr();
   final payout = Payout(
     id: pid,
     employeeId: emp.id,
-    from: g.recs.isNotEmpty ? g.from : td,
-    to: g.recs.isNotEmpty ? g.to : td,
+    from: recs.isNotEmpty ? g.from : td,
+    to: recs.isNotEmpty ? g.to : td,
     createdAt: td,
-    siteIds: List<String>.of(siteIds),
-    filterNote: note,
-    attendanceIds: g.recs.map((r) => r.id).toList(),
-    days: g.recs.length,
-    wages: g.wages,
-    allowances: g.allowTotal,
-    ot: g.ot,
-    total: g.total,
+    siteIds: only ? const [] : List<String>.of(siteIds),
+    filterNote: only ? '' : note,
+    attendanceIds: recs.map((r) => r.id).toList(),
+    days: recs.length,
+    wages: only ? 0 : g.wages,
+    allowances: only ? 0 : g.allowTotal,
+    ot: only ? 0 : g.ot,
+    total: only ? 0 : g.total,
     due: due,
     amount: paid,
     carry: r2(due - paid),
+    bonus: bonus,
+    bonusNote: bonus > 0 ? bonusNote : '',
+    bonusSiteId: bonus > 0 ? bonusSiteId : null,
   );
   return s.copyWith(attendance: attendance, payouts: [...s.payouts, payout]);
 }

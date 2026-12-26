@@ -196,12 +196,8 @@ class AttendanceBloc extends Bloc<AttendanceEvent, AttendanceState> {
     );
   }
 
-  /// Day detail of the calendar sheet for [date] (uses the `cal` filter):
-  /// attendance still to be paid, plus who was absent.
-  DayDetailData dayDetailFor(String date) {
-    final open = dayDetail(state.app, date, state.calFilters.copyWith(status: 'unpaid'));
-    return DayDetailData(groups: open.groups, total: open.total, nWork: open.nWork, absent: dayDetail(state.app, date, state.calFilters).absent);
-  }
+  /// Day detail of the calendar sheet for [date] (uses the `cal` filter).
+  DayDetailData dayDetailFor(String date) => dayDetail(state.app, date, state.calFilters);
 
   @override
   Future<void> close() {

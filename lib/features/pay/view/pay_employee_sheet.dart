@@ -108,6 +108,7 @@ class _PickStep extends StatelessWidget {
                     padding: const EdgeInsets.only(top: 4),
                     child: Text(context.t('Anything you pay now will be kept as advance.'), style: tt.bodySmall),
                   ),
+                if (s.owed == 0) Text(context.t('To give a bonus instead, use the Bonus field on the next step.'), style: tt.bodySmall),
               ],
             ),
           ),

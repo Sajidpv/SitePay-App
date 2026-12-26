@@ -268,6 +268,8 @@ SanitizeResult sanitizeState(Object? raw) {
     final dueIn = x['due'];
     final prevRaw = (dueIn is num && dueIn.isFinite) ? dueIn : null;
     final due = (prevRaw != null && prevRaw >= -1e9 && prevRaw <= 2e9) ? r2(prevRaw) : total;
+    final bonus = _n(x['bonus']);
+    final bonusSite = safeId(x['bonusSiteId']);
     return Payout(
       id: id,
       employeeId: employeeId,
@@ -285,6 +287,9 @@ SanitizeResult sanitizeState(Object? raw) {
       due: due,
       amount: amount,
       carry: r2(due - amount),
+      bonus: bonus,
+      bonusNote: bonus > 0 ? trimS(x['bonusNote'], 200) : '',
+      bonusSiteId: (bonus > 0 && bonusSite != null && siteIds.contains(bonusSite)) ? bonusSite : null,
     );
   }, (e) => e.id);
   final payIds = payouts.map((p) => p.id).toSet();

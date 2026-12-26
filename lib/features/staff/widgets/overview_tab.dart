@@ -91,6 +91,7 @@ class OverviewTab extends StatelessWidget {
           tiles: [
             MetricSpec(context.t('Days worked'), d.daysWorked, money: false, id: 'days'),
             MetricSpec(context.t('Total earned'), f.earned, id: 'earned'),
+            if (f.bonus > 0) MetricSpec(context.t('Bonus'), f.bonus, id: 'bonus'),
             MetricSpec(context.t('Paid so far'), f.paid, id: 'paid'),
             MetricSpec(d.balanceLabel, f.balance.abs(), tone: f.balance > 0 ? MoneyTone.warn : MoneyTone.normal, id: 'balance'),
             MetricSpec(context.t('Wages to pay now'), f.toPay, tone: f.toPay > 0 ? MoneyTone.warn : MoneyTone.normal, full: true, id: 'topay'),

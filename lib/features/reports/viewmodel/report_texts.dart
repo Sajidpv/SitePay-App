@@ -60,6 +60,7 @@ String _labour(LabourReport d, String gen) {
   return [
     ..._head(t('SitePay – Wages'), d.filterText, gen),
     t('Total {total}, Paid {paid}, Balance {bal}', {'total': inr(w.tot.total), 'paid': inr(w.tot.paid), 'bal': inr(w.tot.balance)}),
+    if (w.tot.bonus > 0) t('Bonus {amt}', {'amt': inr(w.tot.bonus)}),
     t('Employees fully paid {n} of {m}', {'n': w.nFull, 'm': w.nEmps}),
     '',
     for (final x in w.rows) '${t('{label}: {days}, total {total}, paid {paid}', {'label': x.label, 'days': dayText(x.days), 'total': inr(x.total), 'paid': inr(x.paid)})}, ${_balText(x.balance)}',

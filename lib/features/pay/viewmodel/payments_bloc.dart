@@ -13,13 +13,18 @@ sealed class PaymentsEvent extends Equatable {
 
 /// Record a wage payment of [amount] for the days of [group] (web `PayDialog.markPaid`).
 class WagePayRequested extends PaymentsEvent {
-  const WagePayRequested(this.group, this.amount, {this.siteIds = const [], this.note = ''});
+  const WagePayRequested(this.group, this.amount, {this.siteIds = const [], this.note = '', this.bonus = 0, this.bonusNote = '', this.bonusSiteId});
   final PayGroup group;
   final double amount;
   final List<String> siteIds;
   final String note;
+
+  /// Bonus on top of [amount] and the site it is a cost of (null = general).
+  final double bonus;
+  final String bonusNote;
+  final String? bonusSiteId;
   @override
-  List<Object?> get props => [group, amount, siteIds, note];
+  List<Object?> get props => [group, amount, siteIds, note, bonus, bonusNote, bonusSiteId];
 }
 
 /// Undo one wage payment (days become unpaid again).
@@ -72,7 +77,7 @@ class PaymentsState extends Equatable {
 class PaymentsBloc extends Bloc<PaymentsEvent, PaymentsState> {
   PaymentsBloc(this._repo) : super(const PaymentsState()) {
     on<WagePayRequested>((e, emit) {
-      final r = _repo.markPaid(e.group, e.amount, siteIds: e.siteIds, note: e.note);
+      final r = _repo.markPaid(e.group, e.amount, siteIds: e.siteIds, note: e.note, bonus: e.bonus, bonusNote: e.bonusNote, bonusSiteId: e.bonusSiteId);
       emit(_out(PaymentsKind.wagePaid, r.error, r.errorVars));
     });
     on<PayoutUndoRequested>((e, emit) {

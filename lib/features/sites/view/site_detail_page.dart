@@ -445,15 +445,16 @@ class _LabourCard extends StatelessWidget {
         children: [
           SectionHeader(title: context.t('Labour'), icon: Icons.engineering_outlined),
           const SizedBox(height: Space.md),
-          if (a.days == 0)
+          if (a.days == 0 && m.bonus == 0)
             Text(context.t('No attendance on this site yet.'), style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: context.sp.muted))
           else ...[
             KeyValueRow(label: context.t('Days booked'), value: '${a.days}'),
             KeyValueRow(label: context.t('Workers'), value: '${a.workers}'),
-            KeyValueRow(label: context.t('Last attendance'), value: fmtDate(a.lastDate)),
+            if (a.days > 0) KeyValueRow(label: context.t('Last attendance'), value: fmtDate(a.lastDate)),
             KeyValueRow(label: context.t('Wages'), value: inr(m.wages)),
             if (m.allow > 0) KeyValueRow(label: context.t('Allowances'), value: inr(m.allow)),
             if (m.ot > 0) KeyValueRow(label: context.t('OT'), value: inr(m.ot)),
+            if (m.bonus > 0) KeyValueRow(label: context.t('Bonus'), value: inr(m.bonus)),
             KeyValueRow(label: context.t('Labour cost booked'), value: inr(m.labour), bold: true),
           ],
         ],

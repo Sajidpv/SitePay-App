@@ -33,6 +33,7 @@ class PaymentsTab extends StatelessWidget {
         const SizedBox(height: Space.md),
         TileGrid(
           tiles: [
+            if (f.bonus > 0) MetricSpec(context.t('Bonus'), f.bonus, id: 'bonus'),
             MetricSpec(context.t('Paid so far'), f.paid, id: 'paid'),
             MetricSpec(d.balanceLabel, f.balance.abs(), tone: f.balance > 0 ? MoneyTone.warn : (f.balance < 0 ? MoneyTone.income : MoneyTone.normal), id: 'balance'),
             MetricSpec(context.t('Wages to pay now'), f.toPay, tone: f.toPay > 0 ? MoneyTone.warn : MoneyTone.normal, full: true, id: 'topay'),
@@ -60,15 +61,12 @@ class PaymentsTab extends StatelessWidget {
                     children: [
                       Row(
                         children: [
-                          Expanded(child: Text(context.t('Paid {amt}', {'amt': moneyStr(f.pays[i].amount)}), style: tt.titleMedium)),
+                          Expanded(child: Text(context.t('Paid {amt}', {'amt': moneyStr(f.pays[i].paidOut)}), style: tt.titleMedium)),
                           Text(fmtDate(f.pays[i].createdAt), style: tt.bodySmall),
                         ],
                       ),
                       const SizedBox(height: 2),
-                      Text(
-                        context.t('{from} – {to} · {days}', {'from': fmtDate(f.pays[i].from), 'to': fmtDate(f.pays[i].to), 'days': dayText(f.pays[i].days)}),
-                        style: tt.bodySmall,
-                      ),
+                      Text(payoutDetail(f.pays[i]), style: tt.bodySmall),
                       if (f.pays[i].carry != 0)
                         Padding(
                           padding: const EdgeInsets.only(top: Space.xs),

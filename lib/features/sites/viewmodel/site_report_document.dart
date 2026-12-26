@@ -87,6 +87,7 @@ class SiteReportDocument extends Equatable {
     required this.wages,
     required this.allowances,
     required this.ot,
+    this.bonus = 0,
     required this.expenses,
     required this.byCategory,
     required this.cost,
@@ -126,6 +127,9 @@ class SiteReportDocument extends Equatable {
   final double wages;
   final double allowances;
   final double ot;
+
+  /// Bonuses booked on this site (part of [labour]).
+  final double bonus;
   final double expenses;
   final Map<String, double> byCategory;
   final double cost;
@@ -171,6 +175,7 @@ class SiteReportDocument extends Equatable {
       wages: g.wages,
       allowances: g.allow,
       ot: g.ot,
+      bonus: g.bonus,
       expenses: g.exp,
       byCategory: Map.unmodifiable(g.byCat),
       cost: g.cost,
@@ -210,6 +215,7 @@ class SiteReportDocument extends Equatable {
     wages,
     allowances,
     ot,
+    bonus,
     expenses,
     byCategory,
     cost,
@@ -241,6 +247,7 @@ String buildSiteReportText(SiteReportDocument d) {
     '',
     t('Received {amt}', {'amt': inr(d.received)}),
     t('Labour cost {amt} (Wages {wages}, Allowances {allow}, OT {ot})', {'amt': inr(d.labour), 'wages': inr(d.wages), 'allow': inr(d.allowances), 'ot': inr(d.ot)}),
+    if (d.bonus > 0) t('Bonus {amt}', {'amt': inr(d.bonus)}),
     '${t('Expenses {amt}', {'amt': inr(d.expenses)})} (${ExpCat.keys.map((k) => '${catLabel(k)} ${inr(d.byCategory[k] ?? 0)}').join(', ')})',
     t('Total cost {amt}', {'amt': inr(d.cost)}),
     plText(d.profit),

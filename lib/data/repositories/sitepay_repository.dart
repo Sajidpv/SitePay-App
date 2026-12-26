@@ -363,6 +363,7 @@ class SitePayRepository {
         expenses: s.expenses.where((x) => x.siteId != id).toList(),
         estimates: s.estimates.where((x) => x.siteId != id).toList(),
         attendance: s.attendance.map((a) => a.siteId == id ? a.copyWith(siteId: null) : a).toList(),
+        payouts: s.payouts.map((p) => p.bonusSiteId == id ? p.withoutBonusSite() : p).toList(),
       ));
 
   /// Change status (active | onhold | completed | cancelled). Nothing changes
@@ -569,10 +570,14 @@ class SitePayRepository {
   // ---------------------------------------------------------- payouts ----
 
   /// Record a payment of [paid] rupees for the days in [g] (see
-  /// `allUnpaidGroup` / `toPayView`). Returns an error text key when the amount is invalid.
-  Result<void> markPaid(PayGroup g, double paid, {List<String> siteIds = const [], String note = ''}) {
-    if (!payAmountOk(g, paid)) return const Result.fail('Enter an amount more than 0 (up to 1,000,000,000).');
-    update((s) => applyPayout(s, g, r2(paid), siteIds: siteIds, note: note));
+  /// `allUnpaidGroup` / `toPayView`), with an optional [bonus] on top (a labour
+  /// cost of [bonusSiteId], or general). No wages + a bonus = the bonus alone.
+  /// Returns an error text key when an amount is invalid.
+  Result<void> markPaid(PayGroup g, double paid, {List<String> siteIds = const [], String note = '', double bonus = 0, String bonusNote = '', String? bonusSiteId}) {
+    if (!bonusOk(bonus)) return const Result.fail('Enter a bonus of 0 or more (up to 1,000,000,000).');
+    if (!payAmountOk(g, paid) && !isBonusOnlyPay(g, paid, bonus)) return const Result.fail('Enter an amount more than 0 (up to 1,000,000,000).');
+    final site = _state.siteById(bonusSiteId ?? '') == null ? null : bonusSiteId;
+    update((s) => applyPayout(s, g, r2(paid), siteIds: siteIds, note: note, bonus: r2(bonus), bonusNote: _cut(jsTrim(bonusNote), 200), bonusSiteId: site));
     return const Result.ok(null);
   }
 

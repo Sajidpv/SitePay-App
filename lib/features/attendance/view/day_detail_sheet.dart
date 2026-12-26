@@ -35,8 +35,7 @@ class DayDetailBody extends StatelessWidget {
     final c = context.sp;
     final tt = Theme.of(context).textTheme;
     if (d.groups.isEmpty && d.absent.isEmpty) {
-      final anyPaid = dayDetail(st.app, date, st.calFilters.copyWith(status: 'paid')).groups.isNotEmpty;
-      return EmptyState(icon: Icons.event_busy_rounded, message: anyPaid ? context.t('Everyone marked on this day is paid.') : context.t('No one is marked on this day.'), compact: true);
+      return EmptyState(icon: Icons.event_busy_rounded, message: context.t('No one is marked on this day.'), compact: true);
     }
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -214,7 +213,7 @@ class RecLine extends StatelessWidget {
                   children: [
                     Text(emp?.name ?? '—', style: tt.bodyLarge),
                     if (emp != null && !emp.active) StatusBadge(context.t('Inactive')),
-                    if (rec.isPaid) StatusBadge(context.t('Paid'), tone: PillTone.ok),
+                    rec.isPaid ? StatusBadge(context.t('Paid'), tone: PillTone.ok) : StatusBadge(context.t('Unpaid'), tone: PillTone.warn),
                   ],
                 ),
               ),

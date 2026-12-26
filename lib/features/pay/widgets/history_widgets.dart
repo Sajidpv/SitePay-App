@@ -153,7 +153,7 @@ class HistoryRowTile extends StatelessWidget {
     final p = x.payout;
     final sub = <String>[
       if (x.kind == HistKind.wage)
-        '${t('{from} – {to}', {'from': fmtDate(p!.from), 'to': fmtDate(p.to)})} · ${dayText(p.days)}'
+        payoutDetail(p!)
       else if (x.kind == HistKind.recv) ...[
         x.receipt!.kind == 'extra' ? t('Extra work') : t('Contract'),
         if (x.note.isNotEmpty) x.note,

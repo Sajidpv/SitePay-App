@@ -85,7 +85,7 @@ class ReportTab extends StatelessWidget {
                     for (final p in f.pays)
                       [
                         fmtDate(p.createdAt),
-                        moneyStr(p.amount),
+                        p.bonus > 0 ? '${moneyStr(p.paidOut)}\n${context.t('Bonus {amt}', {'amt': moneyStr(p.bonus)})}' : moneyStr(p.amount),
                         p.carry == 0 ? '–' : (p.carry > 0 ? moneyStr(p.carry) : context.t('Extra {amt}', {'amt': moneyStr(-p.carry)})),
                       ],
                   ],

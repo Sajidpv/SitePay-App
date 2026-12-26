@@ -3,7 +3,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' show TextField;
 import 'package:sitepay/core/l10n/l10n.dart';
 import 'package:sitepay/data/repositories/sitepay_repository.dart';
+import 'package:sitepay/domain/lists.dart';
 import 'package:sitepay/features/attendance/attendance_routes.dart';
+import 'package:sitepay/features/attendance/view/calendar_view.dart';
 import 'package:sitepay/features/attendance/viewmodel/attendance_bloc.dart';
 
 import '../pay/pay_support.dart' show groupOf;
@@ -117,7 +119,7 @@ void main() {
       expect(open.allEmps.map((e) => e.id), ['e2']);
     });
 
-    test('calendar and day detail exclude paid records but keep absent staff', () async {
+    test('calendar and day detail keep paid records, marked as paid', () async {
       final j = stJson();
       j['leaves'] = [
         {'id': 'lv_2026-12-14_e2', 'employeeId': 'e2', 'date': '2026-12-14', 'createdAt': '2026-12-14'},
@@ -125,27 +127,41 @@ void main() {
       final repo = await openRepo(j);
       final bloc = AttendanceBloc(repo, date: '2026-12-16', calendar: true);
       addTearDown(bloc.close);
-      expect(bloc.state.openCalendar.n, 5);
+      CalendarCell cell(String ds) => bloc.state.calendar.cells.firstWhere((c) => c.ds == ds);
+      expect(bloc.state.calendar.n, 5);
+      expect(CellPay.of(cell('2026-12-14')), CellPay.unpaid);
 
       pay(repo, 'e1');
       await pumpEventQueue();
-      final cal = bloc.state.openCalendar;
-      expect(cal.n, 3);
-      int n(String ds) => cal.cells.firstWhere((c) => c.ds == ds).n;
-      expect(n('2026-12-14'), 0);
-      expect(n('2026-12-16'), 1);
+      // paying hides nothing: the days only change colour
+      expect(bloc.state.calendar.n, 5);
+      expect(CellPay.of(cell('2026-12-14')), CellPay.paid);
+      expect((cell('2026-12-16').n, cell('2026-12-16').nPaid), (2, 1));
+      expect(CellPay.of(cell('2026-12-16')), CellPay.partly);
+      expect(CellPay.of(cell('2026-12-15')), CellPay.unpaid);
+      expect(CellPay.of(cell('2026-12-11')), CellPay.none);
 
       final d16 = bloc.dayDetailFor('2026-12-16');
-      expect(d16.nWork, 1);
-      expect(d16.total, 875);
-      expect(d16.groups.expand((g) => g.recs).map((r) => r.employeeId), ['e2']);
-
+      expect(d16.nWork, 2);
+      expect(d16.total, 1675);
       final d14 = bloc.dayDetailFor('2026-12-14');
-      expect(d14.groups, isEmpty);
-      expect(d14.nWork, 0);
-      expect(d14.total, 0);
+      expect(d14.nWork, 1);
       expect(d14.absent.map((e) => e.id), ['e2']);
     });
+  });
+
+  testWidgets('Calendar tells paid, unpaid and partly paid days apart', (tester) async {
+    final h = await pumpAtt(tester, location: attendanceLink(date: '2026-12-16', calendar: true), size: const Size(390, 1500));
+    pay(h.repo, 'e1');
+    await tester.pumpAndSettle();
+    BoxDecoration deco(String ds) => tester.widget<AnimatedContainer>(find.ancestor(of: find.byKey(ValueKey('cal-cell-$ds')), matching: find.byType(AnimatedContainer)).first).decoration! as BoxDecoration;
+    expect(deco('2026-12-14').color, isNot(deco('2026-12-15').color));
+    expect(deco('2026-12-16').gradient, isNotNull);
+    expect(find.byKey(const ValueKey('cal-pay-legend')), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('cal-cell-2026-12-16')));
+    await tester.pumpAndSettle();
+    expect(find.text('Paid'), findsNWidgets(2)); // legend + Raju
+    expect(find.text('Unpaid'), findsNWidgets(2)); // legend + Biju
   });
 
   group('History', () {

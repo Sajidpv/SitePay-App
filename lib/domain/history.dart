@@ -81,7 +81,7 @@ HistResult histRows(AppState state, Filters f, {String? today}) {
       final emp = books.empMap[p.employeeId];
       final name = emp != null ? emp.name : t('Unknown');
       final amount = payAmt(p);
-      if (!qOk([name, amount, inr(amount)])) continue;
+      if (!qOk([name, amount, inr(amount), p.bonusNote])) continue;
       rows.add(HistRow(id: 'w${p.id}', kind: HistKind.wage, date: p.createdAt, amount: amount, name: name, payout: p, emp: emp, ord: ord));
     }
   }
@@ -129,16 +129,22 @@ String receiptText(HistRow x) {
       t('SitePay – Payment receipt'),
       t('Employee: {name}', {'name': x.name}),
       t('Paid on: {date}', {'date': fmtDate(p.createdAt)}),
-      t('Period: {from} – {to} ({days})', {'from': fmtDate(p.from), 'to': fmtDate(p.to), 'days': dayText(p.days)}),
+      if (!p.isBonusOnly) t('Period: {from} – {to} ({days})', {'from': fmtDate(p.from), 'to': fmtDate(p.to), 'days': dayText(p.days)}),
     ]);
-    if (p.due != p.total) lines.add(t('Wages for the period: {amt}', {'amt': inr(p.total)}));
-    lines.add(t('Total due: {amt}', {'amt': inr(p.due)}));
+    if (!p.isBonusOnly) {
+      if (p.due != p.total) lines.add(t('Wages for the period: {amt}', {'amt': inr(p.total)}));
+      lines.add(t('Total due: {amt}', {'amt': inr(p.due)}));
+      if (p.bonus > 0) lines.add(t('Wages paid {amt}', {'amt': inr(p.amount)}));
+    }
+    if (p.bonus > 0) lines.add(bonusText(p));
     lines.add(t('Amount paid: {amt}', {'amt': inr(x.amount)}));
-    lines.add(p.carry > 0
-        ? t('Balance left: {amt}', {'amt': inr(p.carry)})
-        : p.carry < 0
-            ? t('Extra paid (advance): {amt}', {'amt': inr(-p.carry)})
-            : t('Fully paid'));
+    if (!p.isBonusOnly) {
+      lines.add(p.carry > 0
+          ? t('Balance left: {amt}', {'amt': inr(p.carry)})
+          : p.carry < 0
+              ? t('Extra paid (advance): {amt}', {'amt': inr(-p.carry)})
+              : t('Fully paid'));
+    }
   } else if (x.kind == HistKind.sup) {
     lines.addAll([
       t('SitePay – Payment receipt'),

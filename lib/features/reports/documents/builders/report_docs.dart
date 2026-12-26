@@ -115,13 +115,14 @@ List<DocBlock> _labour(LabourReport d) {
         DocColumn(t('Wages'), flex: 1.35, align: DocAlign.right),
         DocColumn(t('Allow.'), flex: 1.2, align: DocAlign.right),
         DocColumn(t('OT'), flex: 1.1, align: DocAlign.right),
+        if (w.tot.bonus > 0) DocColumn(t('Bonus'), flex: 1.2, align: DocAlign.right),
         DocColumn(t('Total'), flex: 1.4, align: DocAlign.right),
         DocColumn(t('Paid'), flex: 1.4, align: DocAlign.right),
         DocColumn(t('Balance'), flex: 1.4, align: DocAlign.right),
       ],
       rows: [
         for (final x in w.rows)
-          [DocCell(x.label), DocCell('${x.days}'), DocCell(inr(x.wages)), DocCell(inr(x.allow)), DocCell(inr(x.ot)), DocCell(inr(x.total)), DocCell(inr(x.paid)), DocCell(_bal(x.balance), bold: true, tone: _balTone(x.balance))],
+          [DocCell(x.label), DocCell('${x.days}'), DocCell(inr(x.wages)), DocCell(inr(x.allow)), DocCell(inr(x.ot)), if (w.tot.bonus > 0) DocCell(inr(x.bonus)), DocCell(inr(x.total)), DocCell(inr(x.paid)), DocCell(_bal(x.balance), bold: true, tone: _balTone(x.balance))],
       ],
       footer: [
         DocCell(t('Total'), bold: true),
@@ -129,6 +130,7 @@ List<DocBlock> _labour(LabourReport d) {
         DocCell(inr(w.tot.wages), bold: true),
         DocCell(inr(w.tot.allow), bold: true),
         DocCell(inr(w.tot.ot), bold: true),
+        if (w.tot.bonus > 0) DocCell(inr(w.tot.bonus), bold: true),
         DocCell(inr(w.tot.total), bold: true),
         DocCell(inr(w.tot.paid), bold: true),
         DocCell(_bal(w.tot.balance), bold: true),

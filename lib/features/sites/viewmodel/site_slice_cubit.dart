@@ -87,6 +87,7 @@ class SiteSliceCubit extends Cubit<SiteSliceState> {
         t('Generated {date}', {'date': fmtDate(todayStr())}),
         '',
         t('Days worked {days}, Wages {wages}, Allowances {allow}, Overtime {ot}', {'days': d.tot.days, 'wages': inr(d.tot.wages), 'allow': inr(d.tot.allow), 'ot': inr(d.tot.ot)}),
+        if (d.tot.bonus > 0) t('Bonus {amt}', {'amt': inr(d.tot.bonus)}),
         t('Total labour cost {total}, Wages to pay {unpaid}', {'total': inr(d.tot.total), 'unpaid': inr(d.unpaid)}),
         '',
         for (final x in d.rows) t('{label}: {days}, {amt}', {'label': x.label, 'days': dayText(x.days), 'amt': inr(x.total)}),

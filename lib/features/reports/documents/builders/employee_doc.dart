@@ -68,9 +68,9 @@ DocModel buildEmployeeDoc(EmployeeReportData d, BusinessDetails business, {Strin
           for (final p in f.pays)
             [
               DocCell(fmtDate(p.createdAt)),
-              DocCell('${fmtDate(p.from)} – ${fmtDate(p.to)}', sub: dayText(p.days)),
+              p.isBonusOnly ? DocCell(bonusText(p)) : DocCell('${fmtDate(p.from)} – ${fmtDate(p.to)}', sub: '${dayText(p.days)}${p.bonus > 0 ? ' · ${bonusText(p)}' : ''}'),
               DocCell(p.carry == 0 ? '—' : (p.carry > 0 ? inr(p.carry) : t('Extra {amt}', {'amt': inr(-p.carry)})), tone: p.carry > 0 ? DocTone.warn : DocTone.muted),
-              DocCell(inr(p.amount), bold: true),
+              DocCell(inr(p.paidOut), bold: true),
             ],
         ],
         footer: [DocCell(t('Total paid'), bold: true), const DocCell(''), const DocCell(''), DocCell(inr(f.paid), bold: true)],
@@ -79,6 +79,7 @@ DocModel buildEmployeeDoc(EmployeeReportData d, BusinessDetails business, {Strin
     if (f.leaves.isNotEmpty) DocParagraph('${t('Absent days')}: ${f.leaves.map((l) => fmtDate(l.date)).join(', ')}', tone: DocTone.muted),
     DocTotals([
       DocField(t('Total earned'), inr(f.earned)),
+      if (f.bonus > 0) DocField(t('Bonus'), inr(f.bonus)),
       DocField(t('Paid so far'), inr(f.paid)),
       if (f.balance != 0) DocField(d.balanceLabel, inr(f.balance.abs()), tone: f.balance > 0 ? DocTone.warn : DocTone.normal),
       DocField(t('Wages to pay now'), inr(f.toPay), bold: true, tone: f.toPay > 0 ? DocTone.warn : DocTone.normal),

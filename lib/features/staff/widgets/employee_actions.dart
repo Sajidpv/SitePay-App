@@ -89,15 +89,16 @@ Future<void> confirmUndoPayout(BuildContext context, Payout p) async {
     title: t('Undo payment?'),
     confirmLabel: t('Undo payment'),
     danger: true,
-    body: t('The payment of {amt} to {name} ({from} – {to}, {days}) will be removed from history.', {
-      'amt': moneyStr(p.amount),
+    body: p.isBonusOnly ? t('The bonus of {amt} to {name} will be removed from history.', {'amt': moneyStr(p.bonus), 'name': name}) : t('The payment of {amt} to {name} ({from} – {to}, {days}) will be removed from history.', {
+      'amt': moneyStr(p.paidOut),
       'name': name,
       'from': fmtDate(p.from),
       'to': fmtDate(p.to),
       'days': dayText(p.days),
     }),
     content: _paras([
-      t("Those days become unpaid again and show in Pay. Wages are recalculated from the employee's current rates. If you really paid cash, it is not returned by this app."),
+      if (p.bonus > 0 && !p.isBonusOnly) t('This includes the bonus of {amt}.', {'amt': moneyStr(p.bonus)}),
+      if (!p.isBonusOnly) t("Those days become unpaid again and show in Pay. Wages are recalculated from the employee's current rates. If you really paid cash, it is not returned by this app."),
       if (p.carry != 0) t('The balance of {name} goes back to what it was before this payment.', {'name': name}),
     ]),
   );

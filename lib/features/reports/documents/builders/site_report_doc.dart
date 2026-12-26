@@ -36,6 +36,7 @@ DocModel buildSiteReportDoc(SiteReportDocument d, BusinessDetails business, {Str
         [DocCell(t('Wages')), DocCell(inr(d.wages))],
         [DocCell(t('Allowances')), DocCell(inr(d.allowances))],
         [DocCell(t('OT')), DocCell(inr(d.ot))],
+        if (d.bonus > 0) [DocCell(t('Bonus')), DocCell(inr(d.bonus))],
         [DocCell(t('Labour cost'), bold: true), DocCell(inr(d.labour), bold: true)],
         for (final k in ExpCat.keys) [DocCell('${t('Expenses')} · ${catLabel(k)}'), DocCell(inr(d.byCategory[k] ?? 0))],
         [DocCell(t('Expenses'), bold: true), DocCell(inr(d.expenses), bold: true)],
